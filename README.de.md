@@ -32,7 +32,7 @@ Starte deinen Agenten im eingebauten Terminal, öffne die Dateien, mit denen er 
 - Vertausche Terminal und Projektansicht (⌃⌘T), um links ein Terminal über die gesamte Höhe anzuzeigen. Mit ⇧⌘↩ maximierst du das Terminal.
 - Dateien werden nach einer Schreibpause von 500 ms und vor dem Schließen automatisch gesichert. Bei externen Änderungen oder fehlgeschlagenem Sichern bleiben deine Bearbeitungen im Tab erhalten; du kannst eine Kopie sichern.
 - Das Schließen eines Terminals mit laufenden Befehlen erfordert eine Bestätigung. Das gilt auch für Hintergrundaufträge und das Beenden der App. Beim Ausblenden des Bereichs laufen die Sitzungen weiter.
-- Terminals verwenden standardmäßig Metal; unter Darstellung gibt es den Schalter „GPU-Darstellung“. Mit ⌘F durchsuchst du die Ausgabe; neue Tabs übernehmen das aktuelle Arbeitsverzeichnis.
+- Mit ⌘F durchsuchst du die Ausgabe; neue Tabs übernehmen das aktuelle Arbeitsverzeichnis.
 - Shift+Enter ermöglicht mehrzeilige Eingaben für Prompts. Du kannst mehrzeiligen Text, Dateien und Bilder einsetzen. Bilder werden als temporäre PNGs gespeichert und als Pfade in Anführungszeichen eingefügt.
 - Markdown- und HTML-Vorschau neben dem Text, beim Schreiben aktualisiert (⇧⌘V oder die Tasten oben rechts im Tab).
   Markdown wird mit cmark-gfm dargestellt, das auch GitHub verwendet: Tabellen, Aufgabenlisten, durchgestrichener Text und automatische Links.
@@ -111,4 +111,4 @@ Fehlermeldungen, Korrekturen und Übersetzungen sind willkommen. Lies [CONTRIBUT
 
 ## Lizenz
 
-MIT. Sumi enthält SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) und den Sprachkatalog von GitHub Linguist (MIT); siehe [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi enthält libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) und den Sprachkatalog von GitHub Linguist (MIT); siehe [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

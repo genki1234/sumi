@@ -32,7 +32,7 @@ Ekzekutoni agjentin në terminalin e integruar, klikoni skedarët që ai ndrysho
 - Ndërroni vendet e terminalit dhe pamjes së projektit (⌃⌘T) për një terminal majtas në gjithë lartësinë. Maksimizojeni me ⇧⌘↩.
 - Skedarët ruhen automatikisht pas një pushimi shtypjeje prej 500 ms dhe para mbylljes. Ndryshimet e jashtme dhe dështimet e ruajtjes i mbajnë redaktimet në skedë, me mundësi për të ruajtur një kopje.
 - Mbyllja e një terminali me komanda aktive kërkon konfirmim, përfshirë punët në sfond dhe daljen nga aplikacioni. Fshehja e panelit i lë seancat aktive.
-- Terminalet përdorin Metal si parazgjedhje; çelësi Renderim me GPU është te Pamje. Kërkoni në dalje me ⌘F; skedat e reja trashëgojnë dosjen aktuale të punës.
+- Kërkoni në dalje me ⌘F; skedat e reja trashëgojnë dosjen aktuale të punës.
 - Shift+Enter ruan futjen e kërkesave me shumë rreshta. Ngjitja mbështet tekst me shumë rreshta, skedarë dhe figura; figurat ruhen si PNG të përkohshme dhe shtigjet e tyre futen në thonjëza.
 - Parapamja Markdown dhe HTML shfaqet pranë tekstit dhe përditësohet gjatë shtypjes (⇧⌘V ose butonat lart djathtas në skedë). Markdown paraqitet me cmark-gfm që përdor GitHub: tabela, lista detyrash, tekst i vijëzuar dhe lidhje automatike.
 - Kërko kudo: shtypni Shift dy herë për të gjetur çdo skedar në projekt me përputhje të përafërt të emrit. Skeda e tij Veprime (⇧⌘A) ekzekuton çdo komandë të menysë sipas emrit, ndërsa skeda Tekst (⇧⌘F) kërkon në tekstin e çdo skedari të projektit.
@@ -109,4 +109,4 @@ Mirëpriten raportet e gabimeve, rregullimet dhe përkthimet. Lexoni [CONTRIBUTI
 
 ## Licenca
 
-MIT. Sumi përfshin SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) dhe katalogun e gjuhëve GitHub Linguist (MIT); shihni [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi përfshin libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) dhe katalogun e gjuhëve GitHub Linguist (MIT); shihni [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

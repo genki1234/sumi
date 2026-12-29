@@ -32,7 +32,7 @@ Keyrðu fulltrúann í innbyggða skjáherminum, smelltu á skrárnar sem hann b
 - Víxlaðu skjáhermi og verkefnistré (⌃⌘T) til að hafa skjáhermi í fullri hæð vinstra megin. Hámarkaðu hann með ⇧⌘↩.
 - Skrár vistast sjálfkrafa eftir 500 ms hlé á innslætti og áður en þeim er lokað. Við ytri breytingar eða vistunarvillu haldast breytingarnar þínar í flipanum og þú getur vistað afrit.
 - Staðfestingar er krafist þegar skjáhermi með keyrandi skipunum er lokað, þar á meðal vegna bakgrunnsverka og þegar hætt er í forritinu. Lotur halda áfram þegar spjaldið er falið.
-- Skjáhermar nota sjálfgefið Metal, með rofanum GPU-teikning í valmyndinni Skoða. Leitaðu í úttaki með ⌘F; nýir flipar erfa núverandi vinnumöppu.
+- Leitaðu í úttaki með ⌘F; nýir flipar erfa núverandi vinnumöppu.
 - Shift+Enter varðveitir margra lína innslátt fyrirmæla. Líming styður margra lína texta, skrár og myndir; myndir geymast sem tímabundnar PNG-skrár og eru settar inn sem slóðir innan gæsalappa.
 - Forskoðun Markdown og HTML við hlið textans uppfærist meðan þú skrifar (⇧⌘V eða hnapparnir efst til hægri í flipanum). Markdown er birt með cmark-gfm, sama birtingarvél og GitHub notar: töflur, verkefnalistar, yfirstrikun og sjálfvirkir tenglar.
 - Leita alls staðar: ýttu tvisvar á Shift til að finna hvaða skrá sem er í verkefninu með ónákvæmri nafnaleit. Flipinn Aðgerðir (⇧⌘A) keyrir hvaða valmyndarskipun sem er eftir heiti og flipinn Texti (⇧⌘F) leitar í texta allra skráa verkefnisins.
@@ -109,4 +109,4 @@ Villutilkynningar, lagfæringar og þýðingar eru velkomnar. Lestu [CONTRIBUTIN
 
 ## Leyfi
 
-MIT. Sumi inniheldur SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) og tungumálaskrá GitHub Linguist (MIT); sjá [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi inniheldur libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) og tungumálaskrá GitHub Linguist (MIT); sjá [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

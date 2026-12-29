@@ -32,7 +32,7 @@ Kouri ajan ou nan tèminal entegre a, klike sou fichye li manyen yo pou ouvri yo
 - Chanje plas tèminal la ak afichaj pwojè a (⌃⌘T) pou mete yon tèminal tout wotè sou bò gòch. Maksimize l ak ⇧⌘↩.
 - Fichye yo anrejistre otomatikman apre yon poz 500 ms nan sezisman epi anvan yo fèmen. Si gen chanjman deyò oswa anrejistreman an echwe, modifikasyon ou yo rete nan onglet la, avèk yon opsyon pou anrejistre yon kopi.
 - Lè w ap fèmen yon tèminal ki gen kòmand k ap mache, li mande konfimasyon; sa gen ladan travay an aryè-plan ak lè w ap kite aplikasyon an. Kache panèl la pa sispann sesyon yo.
-- Tèminal yo sèvi ak Metal pa defo, avèk opsyon Desen ak GPU nan meni Afichaj. Chèche nan sòti a ak ⌘F; nouvo onglet yo eritye repètwa travay aktyèl la.
+- Chèche nan sòti a ak ⌘F; nouvo onglet yo eritye repètwa travay aktyèl la.
 - Shift+Enter kenbe antre enstriksyon sou plizyè liy. Kole sipòte tèks sou plizyè liy, fichye ak imaj; imaj yo rete kòm PNG tanporè epi yo antre kòm chemen ant gimè.
 - Apèsi Markdown ak HTML bò kote tèks la mete ajou pandan w ap ekri (⇧⌘V oswa bouton anwo adwat onglet la). Markdown sèvi ak cmark-gfm, motè rann GitHub sèvi avè l la: tablo, lis travay, tèks bare ak lyen otomatik.
 - Chèche tout kote: peze Shift de fwa pou jwenn nenpòt fichye nan pwojè a ak yon rechèch non ki aksepte matche apwoksimatif. Onglet Aksyon li (⇧⌘A) lanse nenpòt kòmand meni pa non l, epi onglet Tèks li (⇧⌘F) chèche nan tèks tout fichye pwojè a.
@@ -109,4 +109,4 @@ Rapò ensèk, koreksyon ak tradiksyon byenveni. Li [CONTRIBUTING.md](CONTRIBUTIN
 
 ## Lisans
 
-MIT. Sumi gen ladan SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) ak katalòg lang GitHub Linguist la (MIT); gade [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi gen ladan libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) ak katalòg lang GitHub Linguist la (MIT); gade [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

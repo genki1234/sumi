@@ -61,7 +61,6 @@
 "Terminal" = "Τερματικό";
 "Swap Terminal and Project" = "Εναλλαγή θέσεων τερματικού και έργου";
 "Maximize Terminal" = "Μεγιστοποίηση τερματικού";
-"GPU Rendering" = "Απόδοση με GPU";
 "Soft-Wrap" = "Αναδίπλωση γραμμών";
 "Toggle Preview" = "Εμφάνιση/απόκρυψη προεπισκόπησης";
 "Increase Font Size" = "Αύξηση μεγέθους γραμματοσειράς";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Μεταφορά όλων των παραθύρων μπροστά";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Τοπικό";
-"Local (%ld)" = "Τοπικό (%ld)";
 "Hide Terminal" = "Απόκρυψη τερματικού";
 "Close" = "Κλείσιμο";
+"Local" = "Τοπικό";
+"Local (%ld)" = "Τοπικό (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Να κλείσουν οι ενεργές συνεδρίες τερματικού;";

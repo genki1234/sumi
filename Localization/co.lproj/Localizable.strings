@@ -61,7 +61,6 @@
 "Terminal" = "Terminale";
 "Swap Terminal and Project" = "Scambià terminale è prughjettu";
 "Maximize Terminal" = "Ingrandisce u terminale";
-"GPU Rendering" = "Disegnu cù GPU";
 "Soft-Wrap" = "Ripiegà e linee";
 "Toggle Preview" = "Mustrà/piattà l'anteprima";
 "Increase Font Size" = "Ingrandisce i caratteri";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Purtà tutte e finestre davanti";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Lucale";
-"Local (%ld)" = "Lucale (%ld)";
 "Hide Terminal" = "Piattà u terminale";
 "Close" = "Chjode";
+"Local" = "Lucale";
+"Local (%ld)" = "Lucale (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Chjode e sessioni di terminale in corsu?";

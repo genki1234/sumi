@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Terminal bilen taslamanyň ýerini çalyş";
 "Maximize Terminal" = "Terminaly ulalt";
-"GPU Rendering" = "GPU bilen şekillendiriş";
 "Soft-Wrap" = "Setirleri giňlige görä eple";
 "Toggle Preview" = "Öňünden görnüşi aç ýa-da gizle";
 "Increase Font Size" = "Harpy ulalt";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Ähli penjireleri öňe getir";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Ýerli";
-"Local (%ld)" = "Ýerli (%ld)";
 "Hide Terminal" = "Terminaly gizle";
 "Close" = "Ýap";
+"Local" = "Ýerli";
+"Local (%ld)" = "Ýerli (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Işleýän terminal sessiýalary ýapylsynmy?";

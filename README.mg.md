@@ -32,7 +32,7 @@ Alefaso ao amin'ny terminal anatiny ny mpiasanao, tsindrio ny rakitra novainy ha
 - Ampifamadiho ny terminal sy ny hazon'ny tetikasa (⌃⌘T) mba ho feno haavo eo ankavia ny terminal. Ampitomboy hatrany amin'ny ⇧⌘↩ izy.
 - Voatahiry ho azy ny rakitra rehefa miato manoratra mandritra ny 500 ms sy alohan'ny fanakatonana. Raha misy fanovana avy any ivelany na tsy fahombiazan'ny fitahirizana, mijanona ao amin'ny kiheba ny fanovanao ary azo tehirizina ny dika mitovy.
 - Mitaky fanamafisana ny fanakatonana terminal misy baiko mandeha, anisan'izany ny asa any aoriana sy ny fialana amin'ny rindranasa. Mbola mandeha ny fotoam-piasana rehefa afenina ny takelaka.
-- Metal no ampiasain'ny terminal raha tsy ovaina, miaraka amin'ny safidy Fanehoana amin'ny GPU ao amin'ny Fijery. Karohy amin'ny ⌘F ny vokatra; mandova ny lahatahiry fiasana ankehitriny ny kiheba vaovao.
+- Karohy amin'ny ⌘F ny vokatra; mandova ny lahatahiry fiasana ankehitriny ny kiheba vaovao.
 - Ny Shift+Enter dia mitazona ny fampidirana toromarika misy andalana maro. Azo apetaka ny lahatsoratra maro andalana, rakitra ary sary; tehirizina ho PNG vonjimaika ny sary ary ampidirina ho lalana ao anaty farango sosona.
 - Miseho eo akaikin'ny lahatsoratra ny topi-maso Markdown sy HTML, havaozina rehefa manoratra (⇧⌘V na ireo bokotra eo ambony ankavanan'ny kiheba). cmark-gfm, izay ampiasain'ny GitHub, no maneho Markdown: tabilao, lisitry ny asa, soratra voatsipika ary rohy mandeha ho azy.
 - Karohy Eny Rehetra: tsindrio indroa ny Shift hitadiavana rakitra rehetra ao amin'ny tetikasa amin'ny anarana mitovitovy. Ny kiheba Asa (⇧⌘A) dia manatanteraka izay baiko rehetra ao amin'ny menio amin'ny alalan'ny anarany, ary ny kiheba Lahatsoratra (⇧⌘F) dia mitady ao amin'ny lahatsoratry ny rakitra rehetra ao amin'ny tetikasa.
@@ -109,4 +109,4 @@ Raisina ny tatitra olana, fanitsiana ary fandikan-teny. Vakio ny [CONTRIBUTING.m
 
 ## Fahazoan-dalana
 
-MIT. Ahitana SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) ary ny katalaogin'ny fiteny GitHub Linguist (MIT) i Sumi; jereo [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Ahitana libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) ary ny katalaogin'ny fiteny GitHub Linguist (MIT) i Sumi; jereo [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

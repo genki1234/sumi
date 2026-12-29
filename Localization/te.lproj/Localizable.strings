@@ -61,7 +61,6 @@
 "Terminal" = "టెర్మినల్";
 "Swap Terminal and Project" = "టెర్మినల్, ప్రాజెక్ట్ స్థానాలు మార్చు";
 "Maximize Terminal" = "టెర్మినల్‌ను పెద్దదిచేయి";
-"GPU Rendering" = "GPU రెండరింగ్";
 "Soft-Wrap" = "వెడల్పుకు అనుగుణంగా పంక్తులు మడుచు";
 "Toggle Preview" = "ముందస్తు వీక్షణ చూపు లేదా దాచు";
 "Increase Font Size" = "అక్షర పరిమాణం పెంచు";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "అన్ని విండోలను ముందుకు తెచ్చు";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "స్థానిక";
-"Local (%ld)" = "స్థానిక (%ld)";
 "Hide Terminal" = "టెర్మినల్ దాచు";
 "Close" = "మూసివేయి";
+"Local" = "స్థానిక";
+"Local (%ld)" = "స్థానిక (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "నడుస్తున్న టెర్మినల్ సెషన్లు మూసివేయాలా?";

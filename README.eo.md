@@ -32,7 +32,7 @@ Rulu vian agenton en la enkonstruita terminalo, alklaku la dosierojn kun kiuj ĝ
 - Interŝanĝu la terminalon kaj projektan vidon (⌃⌘T) por meti plenaltan terminalon maldekstre. Maksimumigu la terminalon per ⇧⌘↩.
 - Dosieroj aŭtomate konserviĝas post tajpopaŭzo de 500 ms kaj antaŭ fermo. Ĉe eksteraj ŝanĝoj aŭ malsukcesa konservado, viaj redaktoj restas en la langeto kun eblo konservi kopion.
 - Fermi terminalon kun rulantaj komandoj postulas konfirmon, inkluzive de fonaj taskoj kaj eliro el la aplikaĵo. Kaŝi la panelon lasas la seancojn funkcii.
-- Terminaloj defaŭlte uzas Metal, kun ŝaltilo «Bildigo per GPU» en Vido. Serĉu en la eligo per ⌘F; novaj langetoj heredas la nunan labordosierujon.
+- Serĉu en la eligo per ⌘F; novaj langetoj heredas la nunan labordosierujon.
 - Shift+Enter ebligas plurlinian enigon de instrukcioj. Algluo subtenas plurlinian tekston, dosierojn kaj bildojn; bildoj konserviĝas kiel provizoraj PNG-dosieroj kaj enmetiĝas kiel vojoj inter citiloj.
 - Antaŭrigardo de Markdown kaj HTML apud la teksto, ĝisdatigata dum tajpado (⇧⌘V aŭ la butonoj supre dekstre de la langeto).
   Markdown bildiĝas per cmark-gfm, la ilo uzata de GitHub: tabeloj, taskolistoj, trastrekita teksto kaj aŭtomataj ligiloj.
@@ -111,4 +111,4 @@ Bonvenas cimraportoj, korektoj kaj tradukoj. Legu [CONTRIBUTING.md](CONTRIBUTING
 
 ## Permesilo
 
-MIT. Sumi inkluzivas SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) kaj la lingvokatalogon GitHub Linguist (MIT); vidu [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi inkluzivas libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) kaj la lingvokatalogon GitHub Linguist (MIT); vidu [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

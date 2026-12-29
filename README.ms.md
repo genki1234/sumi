@@ -32,7 +32,7 @@ Jalankan ejen anda dalam terminal terbina dalam, klik fail yang diubahnya untuk 
 - Tukar kedudukan terminal dan paparan projek (⌃⌘T) untuk mendapatkan terminal setinggi penuh di sebelah kiri. Maksimumkan terminal dengan ⇧⌘↩.
 - Fail disimpan secara automatik selepas jeda menaip selama 500 ms dan sebelum ditutup. Jika berlaku perubahan luaran atau kegagalan menyimpan, suntingan anda kekal dalam tab dan anda boleh menyimpan salinan.
 - Menutup terminal yang mempunyai arahan sedang berjalan memerlukan pengesahan, termasuk kerja latar belakang dan ketika keluar daripada aplikasi. Menyembunyikan panel membiarkan sesi terus berjalan.
-- Terminal menggunakan Metal secara lalai, dengan pilihan Pemaparan GPU dalam menu Paparan. Cari dalam output dengan ⌘F; tab baharu mewarisi direktori kerja semasa.
+- Cari dalam output dengan ⌘F; tab baharu mewarisi direktori kerja semasa.
 - Shift+Enter membolehkan input berbilang baris dalam prom. Penampalan menyokong teks berbilang baris, fail dan imej; imej disimpan sebagai PNG sementara dan laluannya dimasukkan dalam tanda petikan.
 - Pratonton Markdown dan HTML dipaparkan bersebelahan teks dan dikemas kini semasa anda menaip (⇧⌘V atau butang di penjuru kanan atas tab).
   Markdown dipaparkan dengan cmark-gfm, enjin yang digunakan GitHub, dengan sokongan jadual, senarai tugasan, teks bergaris potong dan pautan automatik.
@@ -111,4 +111,4 @@ Laporan pepijat, pembetulan dan terjemahan dialu-alukan. Baca [CONTRIBUTING.md](
 
 ## Lesen
 
-MIT. Sumi menyertakan SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) dan katalog bahasa GitHub Linguist (MIT); lihat [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi menyertakan libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) dan katalog bahasa GitHub Linguist (MIT); lihat [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

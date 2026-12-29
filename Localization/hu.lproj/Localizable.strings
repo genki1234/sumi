@@ -61,7 +61,6 @@
 "Terminal" = "Terminál";
 "Swap Terminal and Project" = "Terminál és projekt helyének felcserélése";
 "Maximize Terminal" = "Terminál maximalizálása";
-"GPU Rendering" = "GPU-s megjelenítés";
 "Soft-Wrap" = "Sortördelés";
 "Toggle Preview" = "Előnézet megjelenítése/elrejtése";
 "Increase Font Size" = "Betűméret növelése";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Összes ablak előtérbe hozása";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Helyi";
-"Local (%ld)" = "Helyi (%ld)";
 "Hide Terminal" = "Terminál elrejtése";
 "Close" = "Bezárás";
+"Local" = "Helyi";
+"Local (%ld)" = "Helyi (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Bezárja a futó terminál-munkameneteket?";

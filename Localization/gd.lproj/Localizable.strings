@@ -61,7 +61,6 @@
 "Terminal" = "Tèirmineal";
 "Swap Terminal and Project" = "Dèan iomlaid air an tèirmineal is am pròiseact";
 "Maximize Terminal" = "Meudaich an tèirmineal";
-"GPU Rendering" = "Tarraing le GPU";
 "Soft-Wrap" = "Paisg loidhnichean";
 "Toggle Preview" = "Seall/falaich an ro-shealladh";
 "Increase Font Size" = "Meudaich an cruth-clò";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Thoir gach uinneag air beulaibh";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Ionadail";
-"Local (%ld)" = "Ionadail (%ld)";
 "Hide Terminal" = "Falaich an tèirmineal";
 "Close" = "Dùin";
+"Local" = "Ionadail";
+"Local (%ld)" = "Ionadail (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "An dùin thu na seiseanan tèirmineil a tha a' ruith?";

@@ -32,7 +32,7 @@ Execute o seu agente no terminal integrado, abra com um clique os ficheiros que 
 - Troque o terminal e a árvore do projeto (⌃⌘T) para colocar um terminal com toda a altura à esquerda. Maximize o terminal com ⇧⌘↩.
 - Os ficheiros são guardados automaticamente após uma pausa de 500 ms na escrita e antes de fechar. Se houver alterações externas ou falhas ao guardar, as suas edições ficam no separador e pode guardar uma cópia.
 - Fechar um terminal com comandos em execução pede confirmação, incluindo tarefas em segundo plano e ao sair da aplicação. Ocultar o painel mantém as sessões em execução.
-- Os terminais usam Metal por predefinição, com a opção Renderização por GPU no menu Visualização. Pesquise na saída com ⌘F; os novos separadores herdam a pasta de trabalho atual.
+- Pesquise na saída com ⌘F; os novos separadores herdam a pasta de trabalho atual.
 - Shift+Enter permite introduzir quebras de linha no pedido. Pode colar texto com várias linhas, ficheiros e imagens; as imagens são mantidas como PNG temporários e inseridas como caminhos entre aspas.
 - A pré-visualização de Markdown e HTML aparece ao lado do texto e é atualizada à medida que escreve (⇧⌘V ou os botões no canto superior direito do separador).
   O Markdown é apresentado com cmark-gfm, o motor utilizado pelo GitHub, com tabelas, listas de tarefas, texto rasurado e ligações automáticas.
@@ -111,4 +111,4 @@ São bem-vindos relatos de problemas, correções e traduções. Leia [CONTRIBUT
 
 ## Licença
 
-MIT. O Sumi inclui SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) e o catálogo de linguagens do GitHub Linguist (MIT); consulte [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. O Sumi inclui libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) e o catálogo de linguagens do GitHub Linguist (MIT); consulte [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

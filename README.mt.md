@@ -32,7 +32,7 @@ Editur tat-test ħafif għal macOS, mibni biex jaħdem flimkien ma' aġenti tal-
 - Ibdel il-pożizzjonijiet tat-terminal u tas-siġra tal-proġett (⌃⌘T) biex ikollok terminal fl-għoli kollu fuq ix-xellug. Kabbru għall-massimu b'⇧⌘↩.
 - Il-fajls jiġu ssejvjati awtomatikament wara pawża ta' 500 ms fit-tajpjar u qabel jingħalqu. Bidliet esterni u fallimenti fis-sejvjar iħallu l-bidliet tiegħek fit-tab, bl-għażla li tissejvja kopja.
 - L-għeluq ta' terminal bi kmandi għaddejjin jitlob konferma, inklużi xogħlijiet fl-isfond u meta toħroġ mill-applikazzjoni. Meta taħbi l-panew, is-sessjonijiet jibqgħu għaddejjin.
-- It-terminals jużaw Metal b'mod predefinit, bis-swiċċ Tpinġija bil-GPU fil-menu Dehra. Fittex fl-output b'⌘F; tabs ġodda jirtu d-direttorju tax-xogħol attwali.
+- Fittex fl-output b'⌘F; tabs ġodda jirtu d-direttorju tax-xogħol attwali.
 - Shift+Enter iżomm l-input ta' struzzjonijiet fuq diversi linji. Tista' twaħħal test b'diversi linji, fajls u stampi; l-istampi jinżammu bħala PNG temporanji u jiddaħħlu bħala mogħdijiet bejn il-virgoletti.
 - Il-previżjoni ta' Markdown u HTML ħdejn it-test tiġġedded waqt it-tajpjar (⇧⌘V jew il-buttuni fuq il-lemin nett tat-tab). Markdown jintwera b'cmark-gfm, l-istess magna li juża GitHub: tabelli, listi ta' kompiti, test maqtugħ u links awtomatiċi.
 - Fittex Kullimkien: agħfas Shift darbtejn biex issib kwalunkwe fajl fil-proġett permezz ta' tqabbil approssimattiv tal-isem. It-tab Azzjonijiet tiegħu (⇧⌘A) tħaddem kwalunkwe kmand tal-menu bl-isem, u t-tab Test (⇧⌘F) tfittex fit-test ta' kull fajl tal-proġett.
@@ -109,4 +109,4 @@ Rapporti ta' żbalji, tiswijiet u traduzzjonijiet huma milqugħa. Aqra [CONTRIBU
 
 ## Liċenzja
 
-MIT. Sumi jinkludi SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) u l-katalgu tal-lingwi GitHub Linguist (MIT); ara [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi jinkludi libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) u l-katalgu tal-lingwi GitHub Linguist (MIT); ara [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

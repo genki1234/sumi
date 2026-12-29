@@ -32,7 +32,7 @@ Padagana ang imong agent sa built-in nga terminal, i-klik ang mga file nga iyang
 - Ibaylo ang terminal ug tan-aw sa proyekto (⌃⌘T) aron ibutang ang terminal sa wala nga mosakop sa tibuok gitas-on. Padak-a ang terminal gamit ang ⇧⌘↩.
 - Awtomatikong tipigan ang mga file human sa 500 ms nga paghunong sa pag-type ug sa dili pa isira. Kon adunay mga pag-usab gikan sa gawas o kapakyasan sa pagtipig, magpabilin ang imong mga pag-usab sa tab, uban sa kapilian nga magtipig og kopya.
 - Ang pagsira sa terminal nga adunay nagdagan nga mga sugo mangayo og kumpirmasyon, lakip ang mga trabaho sa background ug paggawas sa app. Kon tagoon ang panel, magpadayon ang mga sesyon.
-- Metal ang kasagarang gigamit sa terminal, ug adunay «Pagdrowing gamit ang GPU» nga switch sa Tan-aw. Pangitaa ang output gamit ang ⌘F; ang bag-ong mga tab mogamit sa kasamtangang working directory.
+- Pangitaa ang output gamit ang ⌘F; ang bag-ong mga tab mogamit sa kasamtangang working directory.
 - Ang Shift+Enter motugot sa prompt nga adunay daghang linya. Mahimong ipapilit ang teksto nga daghang linya, mga file ug hulagway; tipigan ang mga hulagway isip temporaryong PNG ug isulod ang ilang path nga naa sa mga marka sa kinutlo.
 - Ang preview sa Markdown ug HTML anaa tupad sa teksto ug mausab samtang nag-type (⇧⌘V, o ang mga buton sa ibabaw nga tuo sa tab).
   Ang Markdown gipakita gamit ang cmark-gfm, nga gigamit usab sa GitHub: mga lamesa, lista sa buluhaton, kinurit nga teksto ug awtomatikong mga link.
@@ -111,4 +111,4 @@ Gidawat ang mga report sa sayop, pag-ayo ug paghubad. Basaha ang [CONTRIBUTING.m
 
 ## Lisensiya
 
-MIT. Apil sa Sumi ang SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) ug ang katalogo sa pinulongan sa GitHub Linguist (MIT); tan-awa ang [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Apil sa Sumi ang libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) ug ang katalogo sa pinulongan sa GitHub Linguist (MIT); tan-awa ang [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

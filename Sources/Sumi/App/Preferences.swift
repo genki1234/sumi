@@ -45,12 +45,6 @@ enum Preferences {
         set { defaults.set(newValue, forKey: "consoleHidden") }
     }
 
-    /// GPU rendering is enabled unless explicitly disabled from the View menu.
-    static var terminalGPU: Bool {
-        get { defaults.object(forKey: "terminalGPU") as? Bool ?? true }
-        set { defaults.set(newValue, forKey: "terminalGPU") }
-    }
-
     /// Project folders that were open when the app last quit.
     static var openProjects: [String] {
         get { defaults.stringArray(forKey: "openProjects") ?? [] }

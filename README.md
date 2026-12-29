@@ -32,7 +32,7 @@ Run your agent in the built-in terminal, click the files it touches to open them
 - Swap the terminal and the Project view (⌃⌘T) to put a full-height terminal on the left. Maximize the terminal with ⇧⌘↩.
 - Files autosave after a 500 ms typing pause and before closing. External changes and save failures keep your edits in the tab, with an option to save a copy.
 - Closing a terminal with running commands asks for confirmation, including background jobs and application quit. Hiding the panel keeps sessions running.
-- Terminals use Metal by default, with a GPU Rendering switch in View. Search output with ⌘F; new tabs inherit the current working directory.
+- Search output with ⌘F; new tabs inherit the current working directory.
 - Shift+Enter preserves multiline prompt input. Paste supports multiline text, files, and images; images are kept as temporary PNGs and inserted as quoted paths.
 - Markdown and HTML preview next to the text, updated as you type (⇧⌘V, or the buttons at the top right of the tab).
   Markdown is rendered with cmark-gfm, the renderer GitHub uses: tables, task lists, strikethrough and autolinks.
@@ -111,4 +111,4 @@ Bug reports, fixes and translations are welcome. Read [CONTRIBUTING.md](CONTRIBU
 
 ## License
 
-MIT. Sumi includes SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) and the GitHub Linguist language catalog (MIT); see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi includes libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) and the GitHub Linguist language catalog (MIT); see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

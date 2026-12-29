@@ -61,7 +61,6 @@
 "Terminal" = "टर्मिनल";
 "Swap Terminal and Project" = "टर्मिनल आणि प्रकल्पाची जागा बदला";
 "Maximize Terminal" = "टर्मिनल पूर्ण मोठे करा";
-"GPU Rendering" = "GPU रेंडरिंग";
 "Soft-Wrap" = "ओळी गुंडाळा";
 "Toggle Preview" = "पूर्वावलोकन दाखवा/लपवा";
 "Increase Font Size" = "अक्षरांचा आकार वाढवा";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "सर्व विंडो पुढे आणा";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "स्थानिक";
-"Local (%ld)" = "स्थानिक (%ld)";
 "Hide Terminal" = "टर्मिनल लपवा";
 "Close" = "बंद करा";
+"Local" = "स्थानिक";
+"Local (%ld)" = "स्थानिक (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "सुरू असलेली टर्मिनल सत्रे बंद करायची?";

@@ -32,7 +32,7 @@ Uruchom agenta we wbudowanym terminalu, klikaj modyfikowane przez niego pliki, a
 - Zamień miejscami terminal i widok projektu (⌃⌘T), aby terminal zajmował całą wysokość po lewej stronie. Maksymalizuj terminal skrótem ⇧⌘↩.
 - Pliki zapisują się automatycznie po 500 ms przerwy w pisaniu oraz przed zamknięciem. Zewnętrzne zmiany i błędy zapisu pozostawiają Twoje edycje w karcie; możesz zapisać ich kopię.
 - Zamknięcie terminala z uruchomionymi poleceniami wymaga potwierdzenia. Dotyczy to także zadań w tle i zamykania aplikacji. Ukrycie panelu pozostawia sesje uruchomione.
-- Terminale domyślnie korzystają z Metal. Opcja Renderowanie przez GPU w menu Widok pozwala zmienić ten tryb. Przeszukuj wyjście skrótem ⌘F; nowe karty dziedziczą bieżący katalog roboczy.
+- Przeszukuj wyjście skrótem ⌘F; nowe karty dziedziczą bieżący katalog roboczy.
 - Shift+Enter umożliwia wpisywanie wielowierszowych poleceń. Wklejać można wielowierszowy tekst, pliki i obrazy; obrazy są przechowywane jako tymczasowe pliki PNG, a ich ścieżki wstawiane są w cudzysłowach.
 - Podgląd Markdown i HTML jest wyświetlany obok tekstu i aktualizowany podczas pisania (⇧⌘V lub przyciski w prawym górnym rogu karty).
   Markdown jest renderowany przez cmark-gfm, silnik używany przez GitHub: obsługuje tabele, listy zadań, przekreślenia i automatyczne odnośniki.
@@ -111,4 +111,4 @@ Zgłoszenia błędów, poprawki i tłumaczenia są mile widziane. Przeczytaj [CO
 
 ## Licencja
 
-MIT. Sumi zawiera SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) i katalog języków GitHub Linguist (MIT); zobacz [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi zawiera libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) i katalog języków GitHub Linguist (MIT); zobacz [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

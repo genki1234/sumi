@@ -32,7 +32,7 @@ Patakbuhin ang agent sa built-in na terminal, i-click ang mga file na binabago n
 - Pagpalitin ang terminal at view ng proyekto (⌃⌘T) para magkaroon ng terminal na buong taas sa kaliwa. Palakihin ang terminal gamit ang ⇧⌘↩.
 - Awtomatikong sine-save ang mga file pagkatapos ng 500 ms na paghinto sa pag-type at bago isara. Kapag may pagbabagong panlabas o nabigong pag-save, nananatili ang iyong mga edit sa tab, na may opsyong mag-save ng kopya.
 - Humihingi ng kumpirmasyon ang pagsasara ng terminal na may tumatakbong mga utos, kasama ang mga background job at paglabas sa app. Patuloy ang mga session kapag itinago ang panel.
-- Metal ang default ng mga terminal, na may switch na Pag-render gamit ang GPU sa Tingnan. Maghanap sa output gamit ang ⌘F; minamana ng mga bagong tab ang kasalukuyang working directory.
+- Maghanap sa output gamit ang ⌘F; minamana ng mga bagong tab ang kasalukuyang working directory.
 - Pinapanatili ng Shift+Enter ang pagpasok ng prompt na maraming linya. Maaaring i-paste ang tekstong maraming linya, file at larawan; iniingatan ang mga larawan bilang pansamantalang PNG at ipinapasok ang kanilang mga path sa panipi.
 - May Markdown at HTML preview sa tabi ng teksto na nag-a-update habang nagta-type (⇧⌘V o mga pindutan sa kanang itaas ng tab). Ginagamit ng Markdown ang cmark-gfm na gamit ng GitHub: mga talahanayan, listahan ng gawain, nakaguhit na teksto at awtomatikong link.
 - Maghanap saanman: pindutin ang Shift nang dalawang beses upang mahanap ang anumang file sa proyekto gamit ang tinatayang pagtugma ng pangalan. Ang tab nitong Mga aksyon (⇧⌘A) ay nagpapatakbo ng anumang command sa menu ayon sa pangalan, at ang tab nitong Teksto (⇧⌘F) ay naghahanap sa teksto ng bawat file ng proyekto.
@@ -109,4 +109,4 @@ Malugod na tinatanggap ang mga ulat ng bug, pag-aayos at salin. Basahin ang [CON
 
 ## Lisensya
 
-MIT. Kasama sa Sumi ang SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) at katalogo ng wika ng GitHub Linguist (MIT); tingnan ang [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Kasama sa Sumi ang libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) at katalogo ng wika ng GitHub Linguist (MIT); tingnan ang [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

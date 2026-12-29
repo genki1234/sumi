@@ -61,7 +61,6 @@
 "Terminal" = "Terminaal";
 "Swap Terminal and Project" = "Ruil terminaal en projek om";
 "Maximize Terminal" = "Maksimeer terminaal";
-"GPU Rendering" = "Teken met GPU";
 "Soft-Wrap" = "Vou reëls om";
 "Toggle Preview" = "Wys/versteek voorskou";
 "Increase Font Size" = "Vergroot lettergrootte";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Bring alle vensters na vore";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Plaaslik";
-"Local (%ld)" = "Plaaslik (%ld)";
 "Hide Terminal" = "Versteek terminaal";
 "Close" = "Sluit";
+"Local" = "Plaaslik";
+"Local (%ld)" = "Plaaslik (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Sluit lopende terminaalsessies?";

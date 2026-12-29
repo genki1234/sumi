@@ -32,7 +32,7 @@ Lit dyn agent yn de ynboude terminal rinne, iepenje de bestannen dêr't er oan w
 - Wikselje terminal en projektwerjefte om (⌃⌘T) foar in terminal oer de folsleine hichte oan de lofterkant. Maksimalisearje de terminal mei ⇧⌘↩.
 - Bestannen wurde automatysk bewarre nei in typpauze fan 500 ms en foar it sluten. By eksterne feroarings of opslachflaters bliuwe dyn bewurkingen yn de ljepper stean, mei de mooglikheid in kopy te bewarjen.
 - It sluten fan in terminal mei rinnende opdrachten freget befêstiging, ek foar eftergrûntaken en it ôfsluten fan de app. It ferbergjen fan it paniel lit sesjes trochrinne.
-- Terminals brûke standert Metal, mei de skeakel «Tekenje mei GPU» yn Werjefte. Sykje yn de útfier mei ⌘F; nije ljeppers nimme de aktive wurkmap oer.
+- Sykje yn de útfier mei ⌘F; nije ljeppers nimme de aktive wurkmap oer.
 - Shift+Enter makket ynfier fan opdrachten oer mear rigels mooglik. Plakke stipet tekst oer mear rigels, bestannen en ôfbyldingen; ôfbyldingen wurde as tydlike PNG's bewarre en as paden tusken oanhellingstekens ynfoege.
 - Foarbylden fan Markdown en HTML njonken de tekst wurde bywurke wylstst typst (⇧⌘V of de knoppen rjochtsboppe yn de ljepper).
   Markdown wurdt werjûn mei cmark-gfm, dat GitHub ek brûkt: tabellen, taaklisten, trochhelle tekst en automatyske keppelings.
@@ -111,4 +111,4 @@ Flaterrapporten, ferbetteringen en oersettingen binne wolkom. Lês [CONTRIBUTING
 
 ## Lisinsje
 
-MIT. Sumi befettet SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) en de taalkatalogus fan GitHub Linguist (MIT); sjoch [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi befettet libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) en de taalkatalogus fan GitHub Linguist (MIT); sjoch [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

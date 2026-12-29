@@ -61,7 +61,6 @@
 "Terminal" = "Itheminali";
 "Swap Terminal and Project" = "Tshintshanisa iindawo zetheminali neprojekthi";
 "Maximize Terminal" = "Yandisa itheminali";
-"GPU Rendering" = "Ukuzoba ngeGPU";
 "Soft-Wrap" = "Songela imigca kububanzi";
 "Toggle Preview" = "Bonisa okanye ufihle imboniselo yangaphambili";
 "Increase Font Size" = "Yandisa ubungakanani boonobumba";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Zisa zonke iifestile ngaphambili";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Kule khompyutha";
-"Local (%ld)" = "Kule khompyutha (%ld)";
 "Hide Terminal" = "Fihla itheminali";
 "Close" = "Vala";
+"Local" = "Kule khompyutha";
+"Local (%ld)" = "Kule khompyutha (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Kuvalwe iiseshoni zetheminali ezisebenzayo?";

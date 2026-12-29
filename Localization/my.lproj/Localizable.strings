@@ -61,7 +61,6 @@
 "Terminal" = "တာမီနယ်";
 "Swap Terminal and Project" = "တာမီနယ်နှင့် ပရောဂျက်နေရာ လဲရန်";
 "Maximize Terminal" = "တာမီနယ်ကို အကြီးဆုံးချဲ့ရန်";
-"GPU Rendering" = "GPU ဖြင့် ပုံဖော်ခြင်း";
 "Soft-Wrap" = "မြင်ကွင်းအကျယ်အလိုက် စာကြောင်းချိုးရန်";
 "Toggle Preview" = "အစမ်းမြင်ကွင်း ပြရန်/ဖျောက်ရန်";
 "Increase Font Size" = "စာလုံးအရွယ်အစား တိုးရန်";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "ဝင်းဒိုးအားလုံး ရှေ့သို့ယူရန်";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "ဤစက်ပေါ်";
-"Local (%ld)" = "ဤစက်ပေါ် (%ld)";
 "Hide Terminal" = "တာမီနယ်ကို ဖျောက်ရန်";
 "Close" = "ပိတ်ရန်";
+"Local" = "ဤစက်ပေါ်";
+"Local (%ld)" = "ဤစက်ပေါ် (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "လည်ပတ်နေသော တာမီနယ်ဆက်ရှင်များကို ပိတ်မလား။";

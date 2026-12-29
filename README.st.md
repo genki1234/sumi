@@ -32,7 +32,7 @@ Tsamaisa moemedi wa hao ho terminal e hahelletsweng, tobetsa difaele tseo a di f
 - Fapanyetsana terminal le pono ya projeke (⌃⌘T) ho beha terminal e tletseng bolelele ka leqeleng. Hodisa terminal ka ⇧⌘↩.
 - Difaele di ipoloka ka mora kgefutso ya ho thaepa ya 500 ms le pele di kwalwa. Diphetoho tsa kantle kapa ho hloleha ho boloka di siya diphetoho tsa hao thebong, ka kgetho ya ho boloka kopi.
 - Ho kwala terminal e nang le ditaelo tse ntseng di sebetsa ho kopa netefatso, ho kenyeletsa mesebetsi ya ka morao le ho tswa tshebedisong. Ho pata phanele ho siya diseshene di sebetsa.
-- Terminal di sebedisa Metal ka kamehla; switjhi ya ho taka ka GPU e ho Pono. Batla se hlahisitsweng ka ⌘F; dithebo tse ntjha di nka foldara ya mosebetsi ya hona jwale.
+- Batla se hlahisitsweng ka ⌘F; dithebo tse ntjha di nka foldara ya mosebetsi ya hona jwale.
 - Shift+Enter e boloka ho kenya ditaelo ka mela e mengata. Ho peista ho amohela mongolo wa mela e mengata, difaele le ditshwantsho; ditshwantsho di bewa e le PNG tsa nakwana mme ditsela tsa tsona di kenngwa ka matshwao a qotso.
 - Ponelopele ya Markdown le HTML e pela mongolo mme e ntjhafala ha o thaepa (⇧⌘V kapa dikonopo hodimo ka ho le letona la thebo). Markdown e sebedisa cmark-gfm ya GitHub: ditafole, manane a mesebetsi, mongolo o sehilweng le mahokelo a iketsang.
 - Batla hohle: tobetsa Shift habedi ho fumana faele efe kapa efe projekeng ka lebitso le batlang le tshwana. Thebo ya yona ya Diketso (⇧⌘A) e sebedisa taelo efe kapa efe ya menyu ka lebitso la yona, mme thebo ya Mongolo (⇧⌘F) e batla ka hara mongolo wa difaele tsohle tsa projeke.
@@ -109,4 +109,4 @@ Ditlaleho tsa diphoso, ditokiso le diphetolelo di a amohelwa. Bala [CONTRIBUTING
 
 ## Laesense
 
-MIT. Sumi e na le SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) le lenane la dipuo la GitHub Linguist (MIT); bona [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi e na le libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) le lenane la dipuo la GitHub Linguist (MIT); bona [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

@@ -32,7 +32,7 @@
 - 交换终端与项目的位置（⌃⌘T），可在左侧显示占满整个高度的终端。使用 ⇧⌘↩ 最大化终端。
 - 停止输入 500 ms 后以及关闭文件前会自动保存。遇到外部修改或保存失败时，编辑内容仍保留在标签页中，并可保存副本。
 - 关闭仍有命令在运行的终端时会要求确认，后台任务和退出应用时也会检查。隐藏面板不会中断会话。
-- 终端默认使用 Metal，可通过“显示”菜单中的“GPU 渲染”切换。使用 ⌘F 搜索输出，新标签页会沿用当前工作目录。
+- 使用 ⌘F 搜索输出，新标签页会沿用当前工作目录。
 - Shift+Enter 支持在提示输入中换行。支持粘贴多行文本、文件和图片；图片会保留为临时 PNG 文件，并插入带引号的文件路径。
 - Markdown 和 HTML 预览显示在文本旁边，随输入实时更新（⇧⌘V 或标签页右上角的按钮）。
   Markdown 使用 GitHub 采用的 cmark-gfm 渲染，支持表格、任务列表、删除线和自动链接。
@@ -111,4 +111,4 @@ open -a Sumi path/to/project
 
 ## 许可证
 
-MIT。Sumi 包含 SwiftTerm（MIT）、cmark-gfm（BSD-2-Clause）、Prism（MIT）及 GitHub Linguist 语言目录（MIT）；参见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+MIT。Sumi 包含 libghostty（MIT）、cmark-gfm（BSD-2-Clause）、Prism（MIT）及 GitHub Linguist 语言目录（MIT）；参见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

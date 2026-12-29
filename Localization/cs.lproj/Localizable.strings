@@ -61,7 +61,6 @@
 "Terminal" = "Terminál";
 "Swap Terminal and Project" = "Prohodit terminál a projekt";
 "Maximize Terminal" = "Maximalizovat terminál";
-"GPU Rendering" = "Vykreslování přes GPU";
 "Soft-Wrap" = "Zalamování řádků";
 "Toggle Preview" = "Zobrazit/skrýt náhled";
 "Increase Font Size" = "Zvětšit písmo";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Přenést všechna okna do popředí";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Místní";
-"Local (%ld)" = "Místní (%ld)";
 "Hide Terminal" = "Skrýt terminál";
 "Close" = "Zavřít";
+"Local" = "Místní";
+"Local (%ld)" = "Místní (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Zavřít běžící relace terminálu?";

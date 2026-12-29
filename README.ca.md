@@ -32,7 +32,7 @@ Executeu l'agent al terminal integrat, obriu amb un clic els fitxers amb què tr
 - Intercanvieu el terminal i la vista del projecte (⌃⌘T) per posar un terminal de tota l'alçada a l'esquerra. Maximitzeu el terminal amb ⇧⌘↩.
 - Els fitxers es desen automàticament després d'una pausa d'escriptura de 500 ms i abans de tancar-los. Els canvis externs i els errors en desar mantenen les modificacions a la pestanya, amb l'opció de desar-ne una còpia.
 - Tancar un terminal amb ordres en execució demana confirmació, incloent-hi les tasques en segon pla i la sortida de l'aplicació. Amagar el tauler manté les sessions en execució.
-- Els terminals fan servir Metal per defecte, amb l'opció «Renderització amb GPU» a Visualització. Cerqueu a la sortida amb ⌘F; les pestanyes noves hereten el directori de treball actual.
+- Cerqueu a la sortida amb ⌘F; les pestanyes noves hereten el directori de treball actual.
 - Shift+Enter permet introduir indicacions de diverses línies. Es poden enganxar textos de diverses línies, fitxers i imatges; les imatges es desen com a PNG temporals i s'insereixen com a camins entre cometes.
 - Previsualització de Markdown i HTML al costat del text, actualitzada mentre escriviu (⇧⌘V o els botons de la part superior dreta de la pestanya).
   El Markdown es representa amb cmark-gfm, el motor que fa servir GitHub: taules, llistes de tasques, text ratllat i enllaços automàtics.
@@ -111,4 +111,4 @@ Són benvinguts els informes d'errors, les correccions i les traduccions. Llegiu
 
 ## Llicència
 
-MIT. El Sumi inclou SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) i el catàleg de llenguatges del GitHub Linguist (MIT); vegeu [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. El Sumi inclou libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) i el catàleg de llenguatges del GitHub Linguist (MIT); vegeu [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

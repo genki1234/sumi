@@ -12,10 +12,8 @@ CONFIG=release
 if [[ "${1:-}" == "--debug" ]]; then CONFIG=debug; fi
 
 if [[ "$CONFIG" == release ]]; then
-    # One build per architecture with the native build system, joined with lipo. Building both architectures in
-    # one `swift build` uses the Xcode build system, which on Xcode 26 cannot resolve SwiftTerm's build plugin; the
-    # newer default build system compiles that plugin for the target architecture, so an Intel build cannot run it
-    # on Apple silicon. The native build system compiles plugins for the build machine.
+    scripts/build-ghostty.sh --universal
+    # One build per architecture with the native build system, joined with lipo.
     PARTS=()
     for arch in arm64 x86_64; do
         NATIVE=(-c release --build-system native --triple "$arch-apple-macosx")
@@ -26,6 +24,7 @@ if [[ "$CONFIG" == release ]]; then
     RESOURCE_DIR="$(dirname "${PARTS[0]}")"
     lipo -create -output "$BIN" "${PARTS[@]}"
 else
+    scripts/build-ghostty.sh
     swift build -c debug
     BIN="$(swift build -c debug --show-bin-path)/Sumi"
     RESOURCE_DIR="$(dirname "$BIN")"
@@ -48,7 +47,9 @@ rm -rf "$APP/Contents/Resources/Sumi_Sumi.bundle/_CodeSignature" \
 # Release builds set the version from the tag (SUMI_VERSION) and the build number from the CI run (SUMI_BUILD).
 if [[ -n "${SUMI_VERSION:-}" ]]; then /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString $SUMI_VERSION" "$APP/Contents/Info.plist"; fi
 if [[ -n "${SUMI_BUILD:-}" ]]; then /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $SUMI_BUILD" "$APP/Contents/Info.plist"; fi
-# The binary bundles SwiftTerm and cmark-gfm; their licenses ship with it.
+# The terminal engine finds its terminfo entry and shell integration next to each other in Resources.
+cp -R Frameworks/share/terminfo Frameworks/share/ghostty "$APP/Contents/Resources/"
+# The binary bundles libghostty and cmark-gfm; their licenses ship with it.
 cp LICENSE THIRD_PARTY_NOTICES.md "$APP/Contents/Resources/"
 
 # Every Localization/<code>.lproj becomes a UI language; CFBundleLocalizations is generated from the folders,
@@ -63,7 +64,7 @@ done
 SIGNING_ARGS=(--force --sign "${SUMI_SIGNING_IDENTITY:--}")
 if [[ -n "${SUMI_SIGNING_IDENTITY:-}" ]]; then
     # Prism executes in our JavaScriptCore context. Only the app needs its JIT
-    # entitlement; SwiftTerm launches external shells with forkpty/execve, and
+    # entitlement; the terminal launches shells as external processes, and
     # WebKit provides its own system processes. No sandbox or library exceptions.
     SIGNING_ARGS+=(--options runtime --timestamp --entitlements Resources/Sumi.entitlements)
     if [[ -n "${SUMI_SIGNING_KEYCHAIN:-}" ]]; then

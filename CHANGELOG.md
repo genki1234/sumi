@@ -13,7 +13,7 @@ Initial release candidate in preparation. This entry describes the candidate's c
 - Clickable file paths in terminal output, including line and column references.
 - Automatic saving after a 500 ms typing pause and before closing. Save conflicts and failures retain edits in the tab and offer saving a copy.
 - Confirmation before closing terminal sessions with running commands, including background jobs and application quit. Hiding a terminal panel leaves its sessions running.
-- Metal terminal rendering by default, a GPU rendering switch, output search, and new terminal tabs that inherit the working directory.
+- A terminal built on libghostty, drawn on the GPU, with full input method support, a scroll bar, shell integration, output search, and new terminal tabs that inherit the working directory. Hidden terminals stop drawing and free their GPU memory.
 - Multiline prompt input with Shift+Enter and pasting of text, files and images. Pasted images are temporary PNG files inserted as quoted paths.
 - Live Markdown and HTML previews beside the source text. Markdown uses cmark-gfm with tables, task lists, strikethrough and autolinks.
 - Project-wide fuzzy file search by pressing Shift twice.

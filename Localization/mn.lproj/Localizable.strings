@@ -61,7 +61,6 @@
 "Terminal" = "Терминал";
 "Swap Terminal and Project" = "Терминал ба төслийн байрыг солих";
 "Maximize Terminal" = "Терминалыг дээд хэмжээнд томруулах";
-"GPU Rendering" = "GPU дүрслэл";
 "Soft-Wrap" = "Мөр нугалах";
 "Toggle Preview" = "Урьдчилан харахыг харуулах/нуух";
 "Increase Font Size" = "Үсгийн хэмжээг томруулах";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Бүх цонхыг урд гаргах";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Дотоод";
-"Local (%ld)" = "Дотоод (%ld)";
 "Hide Terminal" = "Терминалыг нуух";
 "Close" = "Хаах";
+"Local" = "Дотоод";
+"Local (%ld)" = "Дотоод (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Ажиллаж буй терминалын сессүүдийг хаах уу?";

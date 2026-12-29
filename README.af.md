@@ -32,7 +32,7 @@ Laat jou agent in die ingeboude terminaal loop, klik op die lêers waarmee dit w
 - Ruil die terminaal en projekaansig om (⌃⌘T) om 'n terminaal oor die volle hoogte links te plaas. Maksimeer die terminaal met ⇧⌘↩.
 - Lêers word outomaties gestoor ná 'n tikpouse van 500 ms en voordat hulle toegemaak word. Eksterne veranderinge en stoorfoute laat jou wysigings in die oortjie behoue bly, met 'n opsie om 'n kopie te stoor.
 - Wanneer jy 'n terminaal met lopende opdragte sluit, word bevestiging gevra. Dit sluit agtergrondtake en die afsluit van die toepassing in. As jy die paneel versteek, bly die sessies loop.
-- Terminale gebruik standaard Metal. Die skakelaar Teken met GPU is in Aansig. Soek in uitvoer met ⌘F; nuwe oortjies neem die huidige werksgids oor.
+- Soek in uitvoer met ⌘F; nuwe oortjies neem die huidige werksgids oor.
 - Shift+Enter behou meerreëlige invoer vir jou opdrag. Jy kan meerreëlige teks, lêers en beelde plak. Beelde word as tydelike PNG-lêers gehou en as paaie tussen aanhalingstekens ingevoeg.
 - Voorskoue van Markdown en HTML verskyn langs die teks en werk by terwyl jy tik (⇧⌘V, of die knoppies regs bo in die oortjie).
   Markdown word met cmark-gfm vertoon, die weergawe-enjin wat GitHub gebruik: tabelle, taaklyste, deurgehaalde teks en outomatiese skakels.
@@ -111,4 +111,4 @@ Foutverslae, regstellings en vertalings is welkom. Lees [CONTRIBUTING.md](CONTRI
 
 ## Lisensie
 
-MIT. Sumi sluit SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) en die GitHub Linguist-taalkatalogus (MIT) in; sien [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi sluit libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) en die GitHub Linguist-taalkatalogus (MIT) in; sien [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

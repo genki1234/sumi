@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Hoʻololi i nā kūlana o ka terminal me ka papahana";
 "Maximize Terminal" = "Hoʻonui i ka terminal";
-"GPU Rendering" = "Kaha me ka GPU";
 "Soft-Wrap" = "Hoʻopili i nā lālani i ka laulā";
 "Toggle Preview" = "Hōʻike/hūnā i ka nānā mua";
 "Increase Font Size" = "Hoʻonui i ka nui o nā huapalapala";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Lawe i nā puka aniani a pau i mua";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Kūloko";
-"Local (%ld)" = "Kūloko (%ld)";
 "Hide Terminal" = "Hūnā i ka terminal";
 "Close" = "Pani";
+"Local" = "Kūloko";
+"Local (%ld)" = "Kūloko (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "E pani i nā kau terminal e holo nei?";

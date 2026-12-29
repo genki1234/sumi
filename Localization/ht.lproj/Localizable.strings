@@ -61,7 +61,6 @@
 "Terminal" = "Tèminal";
 "Swap Terminal and Project" = "Chanje plas tèminal la ak pwojè a";
 "Maximize Terminal" = "Maksimize tèminal la";
-"GPU Rendering" = "Desen ak GPU";
 "Soft-Wrap" = "Pliye liy yo sou lajè a";
 "Toggle Preview" = "Montre/kache apèsi a";
 "Increase Font Size" = "Ogmante gwosè polis la";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Mete tout fenèt yo devan";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Lokal";
-"Local (%ld)" = "Lokal (%ld)";
 "Hide Terminal" = "Kache tèminal la";
 "Close" = "Fèmen";
+"Local" = "Lokal";
+"Local (%ld)" = "Lokal (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Fèmen sesyon tèminal k ap mache yo?";

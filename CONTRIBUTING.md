@@ -30,7 +30,7 @@ You need macOS 14 or later and Xcode 26 or later (Swift 6.2), with the Xcode com
    make run
    ```
 
-   This builds and opens `build/Sumi.app`. Use a temporary project for checks that change files. Do not overwrite your clipboard during verification.
+   This builds and opens `build/Sumi.app`. The first build also downloads Zig and the Ghostty source and compiles the terminal engine (`scripts/build-ghostty.sh`), which takes several minutes and a few gigabytes of disk space; later builds reuse it. Use a temporary project for checks that change files. Do not overwrite your clipboard during verification.
 
 4. Reproduce the problem and exercise the changed behavior in the running app. Record the manual evidence described below. If release packaging or CPU architecture is affected, also build the universal release app:
 

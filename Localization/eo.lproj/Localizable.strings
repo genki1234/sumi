@@ -61,7 +61,6 @@
 "Terminal" = "Terminalo";
 "Swap Terminal and Project" = "Interŝanĝi terminalon kaj projekton";
 "Maximize Terminal" = "Maksimumigi terminalon";
-"GPU Rendering" = "Bildigo per GPU";
 "Soft-Wrap" = "Aŭtomata linifaldo";
 "Toggle Preview" = "Montri/kaŝi antaŭrigardon";
 "Increase Font Size" = "Pligrandigi tiparon";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Antaŭenigi ĉiujn fenestrojn";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Loka";
-"Local (%ld)" = "Loka (%ld)";
 "Hide Terminal" = "Kaŝi terminalon";
 "Close" = "Fermi";
+"Local" = "Loka";
+"Local (%ld)" = "Loka (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Ĉu fermi la aktivajn terminalajn seancojn?";

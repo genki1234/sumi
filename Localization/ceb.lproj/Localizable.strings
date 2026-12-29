@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Ibaylo ang terminal ug proyekto";
 "Maximize Terminal" = "Padak-a ang terminal";
-"GPU Rendering" = "Pagdrowing gamit ang GPU";
 "Soft-Wrap" = "Ipahiangay ang mga linya";
 "Toggle Preview" = "Ipakita/tagoa ang preview";
 "Increase Font Size" = "Padak-a ang letra";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Ipauna ang tanang bintana";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Lokal";
-"Local (%ld)" = "Lokal (%ld)";
 "Hide Terminal" = "Tagoa ang terminal";
 "Close" = "Sirad-i";
+"Local" = "Lokal";
+"Local (%ld)" = "Lokal (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Sirad-an ang nagdagan nga mga sesyon sa terminal?";

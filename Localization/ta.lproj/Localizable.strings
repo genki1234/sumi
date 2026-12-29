@@ -61,7 +61,6 @@
 "Terminal" = "முனையம்";
 "Swap Terminal and Project" = "முனையத்தையும் திட்டத்தையும் இடமாற்று";
 "Maximize Terminal" = "முனையத்தைப் பெரிதாக்கு";
-"GPU Rendering" = "GPU வரைதல்";
 "Soft-Wrap" = "அகலத்திற்கேற்ப வரிகளை மடக்கு";
 "Toggle Preview" = "முன்னோட்டத்தைக் காட்டு அல்லது மறை";
 "Increase Font Size" = "எழுத்தளவை அதிகரி";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "அனைத்து சாளரங்களையும் முன்னே கொண்டு வா";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "உள்ளூர்";
-"Local (%ld)" = "உள்ளூர் (%ld)";
 "Hide Terminal" = "முனையத்தை மறை";
 "Close" = "மூடு";
+"Local" = "உள்ளூர்";
+"Local (%ld)" = "உள்ளூர் (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "இயங்கும் முனைய அமர்வுகளை மூடவா?";

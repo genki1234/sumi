@@ -32,7 +32,7 @@ Yendetsani wothandizira mu terminal yomangidwamo, dinani mafayilo amene wasintha
 - Sinthanitsani terminal ndi mtengo wa pulojekiti (⌃⌘T) kuti terminal ikhale kutalika konse kumanzere. Ikulitseni mokwanira ndi ⇧⌘↩.
 - Mafayilo amasungidwa okha mukapuma kulemba kwa 500 ms komanso musanatseke. Kusintha kochokera kunja kapena kulephera kusunga kumasiya zomwe mwasintha mu tabu, ndi njira yosungira kope.
 - Kutseka terminal yomwe ikuyendetsa malamulo kumafunsa chitsimikizo, kuphatikiza ntchito zakumbuyo ndi potuluka mu pulogalamu. Kubisa gawo sikuyimitsa magawo a ntchito.
-- Ma terminal amagwiritsa ntchito Metal mwachizolowezi, ndi chosinthira Kujambula ndi GPU mu Maonekedwe. Sakani zotuluka ndi ⌘F; matabu atsopano amatenga foda yogwirira ntchito yomwe ilipo.
+- Sakani zotuluka ndi ⌘F; matabu atsopano amatenga foda yogwirira ntchito yomwe ilipo.
 - Shift+Enter imasunga kulemba malangizo pa mizere yambiri. Kumata kumathandiza mawu a mizere yambiri, mafayilo ndi zithunzi; zithunzi zimasungidwa ngati PNG zosakhalitsa ndipo zimalowetsedwa ngati njira m'zizindikiro za mawu.
 - Chithunzithunzi cha Markdown ndi HTML chili pafupi ndi mawu ndipo chimasintha mukamalemba (⇧⌘V kapena mabatani pamwamba kumanja kwa tabu). Markdown imawonetsedwa ndi cmark-gfm, imene GitHub imagwiritsa ntchito: matebulo, mindandanda ya ntchito, mawu ochotsedwa mzere ndi maulalo odzipanga okha.
 - Sakani Paliponse: dinani Shift kawiri kuti mupeze fayilo iliyonse mu pulojekiti ndi dzina lofanana pafupifupi. Tabu yake ya Zochita (⇧⌘A) imayendetsa lamulo lililonse la menyu potchula dzina lake, ndipo tabu ya Mawu (⇧⌘F) imasaka mawu m'mafayilo onse a pulojekiti.
@@ -109,4 +109,4 @@ Malipoti a zolakwika, kukonza ndi kumasulira zikulandiridwa. Werengani [CONTRIBU
 
 ## Layisensi
 
-MIT. Sumi ili ndi SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) ndi mndandanda wa zilankhulo wa GitHub Linguist (MIT); onani [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi ili ndi libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) ndi mndandanda wa zilankhulo wa GitHub Linguist (MIT); onani [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

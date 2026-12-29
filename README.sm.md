@@ -32,7 +32,7 @@ Faagaoioi lau sui i le terminal ua tuufaatasia, kiliki faila na te suia e tatala
 - Fesuiai le terminal ma le vaaiga o le poloketi (⌃⌘T) e tuu ai se terminal e atoa le maualuga i le agavale. Faatele le terminal i le ⇧⌘↩.
 - E teu otometi faila pe a malolo le taina mo le 500 ms ma a o lei tapunia. Pe a suia i fafo pe lē manuia le teu, e tumau au suiga i le itulau, ma e mafai ona teu se kopi.
 - O le tapunia o se terminal o loo faagaoioi ai faatonuga e fesili mo se faamaoniga, e aofia ai galuega i tua ma le tuua o le polokalame. O le nanaina o le vaega e lē taofia ai sauniga.
-- E faaaogā e terminal le Metal i le tulaga masani; o le ki o ata e faaaogā ai le GPU e i le Vaaiga. Saili i mea ua faaalia i le ⌘F; e maua e itulau fou le faila teu o loo galue ai nei.
+- Saili i mea ua faaalia i le ⌘F; e maua e itulau fou le faila teu o loo galue ai nei.
 - E taofi e le Shift+Enter le tusia o fesili i ni laina se tele. E mafai ona faapipii tusitusiga e tele laina, faila ma ata; e taofi ata o ni PNG lē tumau ma faaofi o latou ala i faailoga sii.
 - E faaali le muai vaaiga o Markdown ma HTML i tafatafa o le tusitusiga, ma toe suia a o e taina (⇧⌘V po o faamau i luga taumatau o le itulau). E faaaogā le cmark-gfm a GitHub mo Markdown: laulau, lisi o galuega, tusitusiga e kolosi ma sootaga otometi.
 - Saili i mea uma: oomi faalua le Shift e saili ai soo se faila o le poloketi i se igoa e latalata i ai. O lona itulau Gaoioiga (⇧⌘A) e faatino ai soo se poloaiga o le menu i lona igoa, ae o le itulau Tusitusiga (⇧⌘F) e saili ai tusitusiga o faila uma o le poloketi.
@@ -109,4 +109,4 @@ E talia lipoti o mea sese, faasa'oga ma faaliliuga. Faitau [CONTRIBUTING.md](CON
 
 ## Laisene
 
-MIT. E aofia i Sumi le SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) ma le lisi o gagana a GitHub Linguist (MIT); vaai [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. E aofia i Sumi le libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) ma le lisi o gagana a GitHub Linguist (MIT); vaai [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

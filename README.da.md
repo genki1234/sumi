@@ -32,7 +32,7 @@ Kør din agent i den indbyggede terminal, klik på de filer, den arbejder med, f
 - Byt terminalen og projektoversigten (⌃⌘T) for at placere en terminal i fuld højde til venstre. Maksimer terminalen med ⇧⌘↩.
 - Filer gemmes automatisk efter en skrivepause på 500 ms og inden lukning. Eksterne ændringer og fejl under lagring lader dine rettelser blive i fanen med mulighed for at gemme en kopi.
 - Lukning af en terminal med aktive kommandoer kræver bekræftelse, også for baggrundsjob og ved afslutning af appen. Skjuler du panelet, fortsætter sessionerne.
-- Terminaler bruger som standard Metal med en kontakt til GPU-gengivelse i Oversigt. Søg i output med ⌘F; nye faner overtager den aktuelle arbejdsmappe.
+- Søg i output med ⌘F; nye faner overtager den aktuelle arbejdsmappe.
 - Shift+Enter giver mulighed for at indtaste prompter over flere linjer. Du kan indsætte tekst med flere linjer, filer og billeder; billeder gemmes som midlertidige PNG-filer og indsættes som stier i anførselstegn.
 - Eksempelvisning af Markdown og HTML ved siden af teksten, opdateret mens du skriver (⇧⌘V eller knapperne øverst til højre i fanen).
   Markdown gengives med cmark-gfm, som GitHub også bruger: tabeller, opgavelister, gennemstreget tekst og automatiske links.
@@ -111,4 +111,4 @@ Fejlrapporter, rettelser og oversættelser er velkomne. Læs [CONTRIBUTING.md](C
 
 ## Licens
 
-MIT. Sumi indeholder SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) og sprogkataloget GitHub Linguist (MIT); se [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi indeholder libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) og sprogkataloget GitHub Linguist (MIT); se [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

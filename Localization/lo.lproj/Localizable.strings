@@ -61,7 +61,6 @@
 "Terminal" = "ເທີມິນອລ";
 "Swap Terminal and Project" = "ສະຫຼັບຕຳແໜ່ງເທີມິນອລແລະໂຄງການ";
 "Maximize Terminal" = "ຂະຫຍາຍເທີມິນອລໃຫ້ເຕັມ";
-"GPU Rendering" = "ວາດພາບດ້ວຍ GPU";
 "Soft-Wrap" = "ຕັດແຖວຕາມຄວາມກວ້າງ";
 "Toggle Preview" = "ສະແດງ/ເຊື່ອງຕົວຢ່າງ";
 "Increase Font Size" = "ເພີ່ມຂະໜາດຕົວອັກສອນ";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "ນຳທຸກປ່ອງຢ້ຽມມາດ້ານໜ້າ";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "ພາຍໃນເຄື່ອງ";
-"Local (%ld)" = "ພາຍໃນເຄື່ອງ (%ld)";
 "Hide Terminal" = "ເຊື່ອງເທີມິນອລ";
 "Close" = "ປິດ";
+"Local" = "ພາຍໃນເຄື່ອງ";
+"Local (%ld)" = "ພາຍໃນເຄື່ອງ (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "ປິດເຊດຊັນເທີມິນອລທີ່ກຳລັງເຮັດວຽກບໍ?";

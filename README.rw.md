@@ -32,7 +32,7 @@ Koresha umukozi wawe muri terminal yubatswemo, ukande dosiye ahindura kugira ngo
 - Hinduranya terminal n'igaragaza ry'umushinga (⌃⌘T) kugira ngo terminal ibe ibumoso ku burebure bwose. Agura terminal na ⇧⌘↩.
 - Dosiye zibikwa ubwazo nyuma ya 500 ms nta nyandiko wongeye kwandika no mbere yo gufunga. Iyo zahinduriwe ahandi cyangwa kubika byanze, ibyo wahinduye biguma mu gafishi, ushobora kubika kopi.
 - Gufunga terminal irimo amabwiriza akora bisaba kubyemeza, harimo ibikorwa byo inyuma no gusohoka muri porogaramu. Guhisha igice ntibihagarika terminal.
-- Terminal zikoresha Metal ku ikubitiro; uburyo bwo kwerekana hakoreshejwe GPU buri muri Reba. Shaka mu bisohoka ukoresheje ⌘F; udufishi dushya dukomora ububiko bwo gukoreramo ku dusanzwe.
+- Shaka mu bisohoka ukoresheje ⌘F; udufishi dushya dukomora ububiko bwo gukoreramo ku dusanzwe.
 - Shift+Enter igumisha inyandiko y'ibibazo ku mirongo myinshi. Ushobora gukomeka inyandiko y'imirongo myinshi, dosiye n'amashusho; amashusho abikwa nka PNG z'igihe gito, inzira zayo zigashyirwa mu twuguruzo n'utwugarizo.
 - Igaragaza ribanza rya Markdown na HTML riba iruhande rw'inyandiko kandi rigahinduka uko wandika (⇧⌘V cyangwa buto hejuru iburyo bw'agafishi). Markdown yerekanwa na cmark-gfm ikoreshwa na GitHub: imbonerahamwe, intonde z'imirimo, amagambo acishijwemo umurongo n'amahuza yikora.
 - Shaka hose: kanda Shift kabiri ushake dosiye iyo ari yo yose mu mushinga ukoresheje izina risa n'iryo wanditse. Agafishi kayo k'Ibikorwa (⇧⌘A) gakora itegeko iryo ari ryo ryose ryo muri menu ukoresheje izina ryaryo, naho agafishi k'Umwandiko (⇧⌘F) gashakisha mu mwandiko wa buri dosiye y'umushinga.
@@ -109,4 +109,4 @@ Amakuru y'amakosa, ibyakosowe n'ubuhinduzi biremewe. Soma [CONTRIBUTING.md](CONT
 
 ## Uruhushya
 
-MIT. Sumi irimo SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) n'urutonde rw'indimi rwa GitHub Linguist (MIT); reba [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi irimo libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) n'urutonde rw'indimi rwa GitHub Linguist (MIT); reba [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

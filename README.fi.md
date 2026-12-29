@@ -32,7 +32,7 @@ Käytä agenttiasi sisäänrakennetussa päätteessä, avaa sen muokkaamat tiedo
 - Vaihda päätteen ja projektinäkymän paikkoja (⌃⌘T), jolloin pääte täyttää vasemman reunan koko korkeudelta. Suurenna pääte painamalla ⇧⌘↩.
 - Tiedostot tallennetaan automaattisesti, kun kirjoittamisessa on 500 ms:n tauko, sekä ennen sulkemista. Ulkoisten muutosten tai tallennusvirheiden yhteydessä muokkaukset säilyvät välilehdessä, ja voit tallentaa niistä kopion.
 - Käynnissä olevia komentoja sisältävän päätteen sulkeminen pyytää vahvistuksen. Tämä koskee myös taustatöitä ja sovelluksen lopettamista. Paneelin kätkeminen jättää istunnot käyntiin.
-- Päätteet käyttävät oletusarvoisesti Metalia. Näytä-valikon GPU-piirto-asetuksella voit vaihtaa piirtotapaa. Hae tulosteesta painamalla ⌘F; uudet välilehdet perivät nykyisen työhakemiston.
+- Hae tulosteesta painamalla ⌘F; uudet välilehdet perivät nykyisen työhakemiston.
 - Shift+Enter säilyttää monirivisen kehotteen syötön. Voit liittää monirivistä tekstiä, tiedostoja ja kuvia; kuvat säilytetään väliaikaisina PNG-tiedostoina ja niiden polut lisätään lainausmerkeissä.
 - Markdownin ja HTML:n esikatselu näkyy tekstin vieressä ja päivittyy kirjoitettaessa (⇧⌘V tai välilehden oikean yläkulman painikkeet).
   Markdown esitetään GitHubinkin käyttämällä cmark-gfm:llä, joka tukee taulukoita, tehtäväluetteloita, yliviivausta ja automaattisia linkkejä.
@@ -111,4 +111,4 @@ Virheilmoitukset, korjaukset ja käännökset ovat tervetulleita. Lue [CONTRIBUT
 
 ## Lisenssi
 
-MIT. Sumi sisältää SwiftTermin (MIT), cmark-gfm:n (BSD-2-Clause), Prismin (MIT) ja GitHub Linguistin kieliluettelon (MIT); katso [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi sisältää libghosttyin (MIT), cmark-gfm:n (BSD-2-Clause), Prismin (MIT) ja GitHub Linguistin kieliluettelon (MIT); katso [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

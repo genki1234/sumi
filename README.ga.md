@@ -32,7 +32,7 @@ Rith do ghníomhaire sa teirminéal ionsuite, cliceáil na comhaid lena n-oibrí
 - Malartaigh an teirminéal agus amharc an tionscadail (⌃⌘T) chun teirminéal lán-airde a chur ar chlé. Uasmhéadaigh an teirminéal le ⇧⌘↩.
 - Sábháiltear comhaid go huathoibríoch tar éis sos clóscríofa 500 ms agus roimh dhúnadh. Má bhíonn athruithe seachtracha nó teip sábhála ann, fanann do chuid eagarthóireachta sa chluaisín, le rogha cóip a shábháil.
 - Iarrtar deimhniú agus teirminéal le horduithe ar siúl á dhúnadh, lena n-áirítear jabanna sa chúlra agus scor den fheidhmchlár. Leanann seisiúin ar aghaidh má fholaítear an painéal.
-- Úsáideann teirminéil Metal de réir réamhshocraithe, le lasc «Rindreáil le GPU» in Amharc. Cuardaigh san aschur le ⌘F; faigheann cluaisíní nua an chomhadlann oibre reatha.
+- Cuardaigh san aschur le ⌘F; faigheann cluaisíní nua an chomhadlann oibre reatha.
 - Ceadaíonn Shift+Enter ionchur leideanna thar línte éagsúla. Tacaítear le greamú téacs il-líne, comhad agus íomhánna; coinnítear íomhánna mar PNG sealadacha agus cuirtear isteach iad mar chonairí i gcomharthaí athfhriotail.
 - Réamhamharc Markdown agus HTML in aice leis an téacs, á nuashonrú agus tú ag clóscríobh (⇧⌘V nó na cnaipí ag barr ar dheis an chluaisín).
   Rindreáiltear Markdown le cmark-gfm, an t-inneall a úsáideann GitHub: táblaí, liostaí tascanna, téacs scriosta amach agus naisc uathoibríocha.
@@ -111,4 +111,4 @@ Cuirtear fáilte roimh thuairiscí fabhtanna, ceartúcháin agus aistriúcháin.
 
 ## Ceadúnas
 
-MIT. Cuimsíonn Sumi SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) agus catalóg teangacha GitHub Linguist (MIT); féach [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Cuimsíonn Sumi libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) agus catalóg teangacha GitHub Linguist (MIT); féach [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

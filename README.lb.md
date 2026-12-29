@@ -32,7 +32,7 @@ Start Ären Agent am agebauten Terminal, klickt op d'Dateien, déi e verännert,
 - Tauscht Terminal a Projetbam (⌃⌘T), fir en Terminal iwwer déi ganz Héicht lénks ze hunn. Maximéiert en mat ⇧⌘↩.
 - Dateie ginn no enger Tipppaus vu 500 ms a virum Zoumaachen automatesch gespäichert. Bei externen Ännerungen oder Späicherfeeler bleiwen Är Ännerungen am Tab, mat der Méiglechkeet eng Kopie ze späicheren.
 - D'Zoumaache vun engem Terminal mat lafende Befeeler freet no Bestätegung, och bei Hannergrondaarbechten a beim Verloosse vun der App. Wann Dir de Panew verstoppt, lafen d'Sessioune weider.
-- Terminaler benotze standardméisseg Metal, mam Schalter GPU-Duerstellung ënner Usiicht. Sicht am Output mat ⌘F; nei Tabs iwwerhuelen den aktuelle Schaffdossier.
+- Sicht am Output mat ⌘F; nei Tabs iwwerhuelen den aktuelle Schaffdossier.
 - Shift+Enter behält d'Agab vu Prompts iwwer méi Zeilen. Apeche ënnerstëtzt méizeilegen Text, Dateien a Biller; Biller ginn als temporär PNG-Dateie gehalen an als Weeër an Zitatzeechen agesat.
 - D'Virschau vu Markdown an HTML nieft dem Text gëtt beim Tippen aktualiséiert (⇧⌘V oder d'Knäppercher uewe riets am Tab). Markdown gëtt mat cmark-gfm duergestallt, deem selwechte Renderer wéi bei GitHub: Tabellen, Aufgabelëschten, duerchgestrachenen Text an automatesch Linken.
 - Iwwerall sichen: dréckt zweemol op Shift, fir all Datei am Projet mat enger ongeféierer Nummssich ze fannen. Säin Tab Aktiounen (⇧⌘A) féiert all Menübefeel no sengem Numm aus, a säin Tab Text (⇧⌘F) sicht am Text vun all Datei vum Projet.
@@ -109,4 +109,4 @@ Feelermeldungen, Korrekturen an Iwwersetzunge si wëllkomm. Liest [CONTRIBUTING.
 
 ## Lizenz
 
-MIT. Sumi enthält SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) an de Sproochekatalog vu GitHub Linguist (MIT); kuckt [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi enthält libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) an de Sproochekatalog vu GitHub Linguist (MIT); kuckt [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

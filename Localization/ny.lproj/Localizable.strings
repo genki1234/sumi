@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Sinthanitsani Malo a Terminal ndi Pulojekiti";
 "Maximize Terminal" = "Kulitsani Terminal Mokwanira";
-"GPU Rendering" = "Kujambula ndi GPU";
 "Soft-Wrap" = "Pindani Mizere";
 "Toggle Preview" = "Onetsani/Bisani Chithunzithunzi";
 "Increase Font Size" = "Kulitsani Zilembo";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Bweretsani Mazenera Onse Patsogolo";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Ya pa Kompyutayi";
-"Local (%ld)" = "Ya pa Kompyutayi (%ld)";
 "Hide Terminal" = "Bisani Terminal";
 "Close" = "Tsekani";
+"Local" = "Ya pa Kompyutayi";
+"Local (%ld)" = "Ya pa Kompyutayi (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Mutseke magawo a terminal omwe akugwira ntchito?";

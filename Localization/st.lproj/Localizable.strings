@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Fapanyetsana terminal le projeke";
 "Maximize Terminal" = "Hodisa terminal";
-"GPU Rendering" = "Ho taka ka GPU";
 "Soft-Wrap" = "Phuthela mela bophareng ba pono";
 "Toggle Preview" = "Bontsha kapa pata ponelopele";
 "Increase Font Size" = "Hodisa ditlhaku";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Tlisa difensetere tsohle ka pele";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Khomphuteng ena";
-"Local (%ld)" = "Khomphuteng ena (%ld)";
 "Hide Terminal" = "Pata terminal";
 "Close" = "Kwala";
+"Local" = "Khomphuteng ena";
+"Local (%ld)" = "Khomphuteng ena (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Na ho kwalwe diseshene tsa terminal tse sebetsang?";

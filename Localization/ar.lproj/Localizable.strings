@@ -61,7 +61,6 @@
 "Terminal" = "الطرفية";
 "Swap Terminal and Project" = "تبديل موضعي الطرفية والمشروع";
 "Maximize Terminal" = "تكبير الطرفية";
-"GPU Rendering" = "الرسم باستخدام GPU";
 "Soft-Wrap" = "التفاف الأسطر";
 "Toggle Preview" = "إظهار/إخفاء المعاينة";
 "Increase Font Size" = "زيادة حجم الخط";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "إحضار جميع النوافذ إلى المقدمة";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "محلي";
-"Local (%ld)" = "محلي (%ld)";
 "Hide Terminal" = "إخفاء الطرفية";
 "Close" = "إغلاق";
+"Local" = "محلي";
+"Local (%ld)" = "محلي (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "إغلاق جلسات الطرفية قيد التشغيل؟";

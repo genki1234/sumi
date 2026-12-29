@@ -32,7 +32,7 @@ Futtasd az ágenst a beépített terminálban, kattints az általa módosított 
 - Cseréld fel a terminál és a projektnézet helyét (⌃⌘T), így bal oldalon teljes magasságú terminált kapsz. A ⇧⌘↩ maximalizálja a terminált.
 - A fájlok 500 ms gépelési szünet után és bezárás előtt automatikusan mentődnek. Külső változás vagy sikertelen mentés esetén a szerkesztéseid megmaradnak a lapon, és másolatot menthetsz.
 - Futó parancsokat tartalmazó terminál bezárásakor megerősítést kér, a háttérfeladatokat és az alkalmazásból való kilépést is beleértve. A panel elrejtése nem állítja le a munkameneteket.
-- A terminálok alapértelmezésben Metalt használnak; a Nézet menü GPU-s megjelenítés kapcsolójával válthatsz. A kimenetben ⌘F-fel kereshetsz; az új lapok öröklik az aktuális munkakönyvtárat.
+- A kimenetben ⌘F-fel kereshetsz; az új lapok öröklik az aktuális munkakönyvtárat.
 - A Shift+Enter megőrzi a többsoros promptbevitelt. Többsoros szöveg, fájl és kép is beilleszthető; a képek ideiglenes PNG-ként tárolódnak, és idézőjeles útvonalként kerülnek a bevitelbe.
 - A szöveg mellett látható Markdown- és HTML-előnézet gépelés közben frissül (⇧⌘V vagy a lap jobb felső gombjai). A Markdown megjelenítését a GitHub által is használt cmark-gfm végzi: táblázatok, feladatlisták, áthúzás és automatikus hivatkozások.
 - Keresés mindenhol: nyomd meg kétszer a Shiftet a projekt bármely fájljának közelítő név szerinti kereséséhez. A Műveletek lapon (⇧⌘A) bármely menüparancs név szerint futtatható, a Szöveg lap (⇧⌘F) pedig a projekt összes fájljának szövegében keres.
@@ -109,4 +109,4 @@ Hibajelentéseket, javításokat és fordításokat is szívesen fogadunk. Olvas
 
 ## Licenc
 
-MIT. A Sumi tartalmazza a SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) összetevőket és a GitHub Linguist nyelvi katalógusát (MIT); lásd: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. A Sumi tartalmazza a libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) összetevőket és a GitHub Linguist nyelvi katalógusát (MIT); lásd: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

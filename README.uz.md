@@ -32,7 +32,7 @@ Agentni ichki terminalda ishga tushiring, u o‘zgartirgan fayllarni bosib ochin
 - Terminal va loyiha ko‘rinishining o‘rnini almashtiring (⌃⌘T), shunda terminal chapda to‘liq balandlikni egallaydi. Terminalni ⇧⌘↩ bilan kattalashtiring.
 - Fayllar yozishda 500 ms tanaffusdan so‘ng va yopilishdan oldin avtomatik saqlanadi. Tashqi o‘zgarishlar yoki saqlash xatosida tahrirlaringiz varaqda qoladi, nusxasini saqlash mumkin.
 - Buyruqlar ishlayotgan terminalni yopish tasdiq so‘raydi, jumladan fondagi ishlar va ilovadan chiqishda ham. Panelni yashirish seanslarni to‘xtatmaydi.
-- Terminallar odatda Metal ishlatadi; GPU orqali chizish kaliti Ko‘rinish menyusida. Chiqishda ⌘F bilan qidiring; yangi varaqlar joriy ish jildini oladi.
+- Chiqishda ⌘F bilan qidiring; yangi varaqlar joriy ish jildini oladi.
 - Shift+Enter ko‘p satrli so‘rov kiritishni saqlaydi. Ko‘p satrli matn, fayl va rasmlarni joylash mumkin; rasmlar vaqtincha PNG sifatida turadi, yo‘llari esa qo‘shtirnoqda kiritiladi.
 - Markdown va HTML oldindan ko‘rinishi matn yonida bo‘lib, yozganingizda yangilanadi (⇧⌘V yoki varaqning o‘ng yuqori tugmalari). Markdown GitHub ishlatadigan cmark-gfm bilan chiziladi: jadvallar, vazifa ro‘yxatlari, ustidan chizilgan matn va avtomatik havolalar.
 - Hamma joyda qidirish: Shift’ni ikki marta bosib, loyihadagi istalgan faylni taxminiy nom mosligi bilan toping. Uning Amallar varag‘i (⇧⌘A) istalgan menyu buyrug‘ini nomi bo‘yicha bajaradi, Matn varag‘i (⇧⌘F) esa loyihadagi barcha fayllar matnidan qidiradi.
@@ -109,4 +109,4 @@ Xato hisobotlari, tuzatishlar va tarjimalar qabul qilinadi. [CONTRIBUTING.md](CO
 
 ## Litsenziya
 
-MIT. Sumi tarkibida SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) va GitHub Linguist til katalogi (MIT) bor; [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)ni ko‘ring.
+MIT. Sumi tarkibida libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) va GitHub Linguist til katalogi (MIT) bor; [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)ni ko‘ring.

@@ -32,7 +32,7 @@ Endesha wakala wako katika terminal iliyojumuishwa, bofya faili anazobadilisha i
 - Badilishana nafasi za terminal na mwonekano wa mradi (⌃⌘T) ili terminal ijae urefu wote kushoto. Panua terminal kwa ⇧⌘↩.
 - Faili huhifadhiwa kiotomatiki baada ya pumziko la kuandika la 500 ms na kabla ya kufungwa. Mabadiliko ya nje au kushindwa kuhifadhi huacha mabadiliko yako kwenye kichupo, ukiwa na chaguo la kuhifadhi nakala.
 - Kufunga terminal yenye amri zinazoendelea huomba uthibitisho, ikiwemo kazi za nyuma na kuondoka kwenye programu. Kuficha paneli huacha vipindi vikiendelea.
-- Terminal hutumia Metal kwa chaguo-msingi; swichi ya Uchoraji kwa GPU iko kwenye Mwonekano. Tafuta katika matokeo kwa ⌘F; vichupo vipya hurithi folda ya kazi ya sasa.
+- Tafuta katika matokeo kwa ⌘F; vichupo vipya hurithi folda ya kazi ya sasa.
 - Shift+Enter huhifadhi uingizaji wa maombi ya mistari mingi. Kubandika kunaruhusu maandishi ya mistari mingi, faili na picha; picha huhifadhiwa kama PNG za muda, na njia zake huingizwa ndani ya alama za kunukuu.
 - Hakikisho la Markdown na HTML kando ya maandishi husasishwa unapoandika (⇧⌘V au vitufe juu kulia mwa kichupo). Markdown huonyeshwa kwa cmark-gfm inayotumiwa na GitHub: majedwali, orodha za kazi, maandishi yaliyopigwa mstari na viungo vya kiotomatiki.
 - Tafuta kila mahali: bonyeza Shift mara mbili kupata faili yoyote katika mradi kwa jina linalokaribiana. Kichupo chake cha Vitendo (⇧⌘A) huendesha amri yoyote ya menyu kwa jina lake, na kichupo cha Maandishi (⇧⌘F) hutafuta maandishi ya kila faili ya mradi.
@@ -109,4 +109,4 @@ Ripoti za hitilafu, marekebisho na tafsiri zinakaribishwa. Soma [CONTRIBUTING.md
 
 ## Leseni
 
-MIT. Sumi inajumuisha SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) na katalogi ya lugha ya GitHub Linguist (MIT); tazama [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi inajumuisha libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) na katalogi ya lugha ya GitHub Linguist (MIT); tazama [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

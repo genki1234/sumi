@@ -16,8 +16,11 @@ final class PanelSlotViewController: NSViewController {
 
     func setContent(_ controller: NSViewController) {
         guard controller !== content else { return }
-        content?.view.removeFromSuperview()
-        content?.removeFromParent()
+        // During a swap the other slot may already have taken this one's content.
+        if let content, content.parent === self {
+            content.view.removeFromSuperview()
+            content.removeFromParent()
+        }
         content = controller
         addChild(controller)
         controller.view.translatesAutoresizingMaskIntoConstraints = false

@@ -32,7 +32,7 @@ Ajanınızı yerleşik terminalde çalıştırın, değiştirdiği dosyaları t�
 - Sol tarafta tam yükseklikte bir terminal kullanmak için terminal ile proje görünümünün yerini değiştirin (⌃⌘T). ⇧⌘↩ ile terminali büyütün.
 - Dosyalar, yazmaya 500 ms ara verildiğinde ve kapatılmadan önce otomatik kaydedilir. Dışarıdan yapılan değişikliklerde veya kaydetme hatalarında düzenlemeleriniz sekmede kalır ve bir kopya kaydedebilirsiniz.
 - Çalışan komutlar bulunan terminali kapatmak onay gerektirir. Buna arka plan işleri ve uygulamadan çıkış da dahildir. Paneli gizlemek oturumları durdurmaz.
-- Terminaller varsayılan olarak Metal kullanır; Görünüm menüsündeki GPU ile İşleme seçeneğiyle değiştirilebilir. ⌘F ile çıktıda arama yapın; yeni sekmeler geçerli çalışma dizinini devralır.
+- ⌘F ile çıktıda arama yapın; yeni sekmeler geçerli çalışma dizinini devralır.
 - Shift+Enter, istem alanına birden fazla satır girmeyi sağlar. Çok satırlı metin, dosya ve görüntü yapıştırılabilir; görüntüler geçici PNG dosyaları olarak tutulur ve yolları tırnak içinde eklenir.
 - Markdown ve HTML önizlemesi metnin yanında görünür ve siz yazarken güncellenir (⇧⌘V veya sekmenin sağ üstündeki düğmeler).
   Markdown, GitHub’ın da kullandığı cmark-gfm ile işlenir; tabloları, görev listelerini, üstü çizili metni ve otomatik bağlantıları destekler.
@@ -111,4 +111,4 @@ Hata bildirimleri, düzeltmeler ve çeviriler memnuniyetle karşılanır. [CONTR
 
 ## Lisans
 
-MIT. Sumi; SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) ve GitHub Linguist dil kataloğunu (MIT) içerir. [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) dosyasına bakın.
+MIT. Sumi; libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) ve GitHub Linguist dil kataloğunu (MIT) içerir. [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) dosyasına bakın.

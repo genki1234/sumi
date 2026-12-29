@@ -61,7 +61,6 @@
 "Terminal" = "Терминал";
 "Swap Terminal and Project" = "Иваз кардани ҷойи терминал ва лоиҳа";
 "Maximize Terminal" = "Калон кардани терминал";
-"GPU Rendering" = "Расмкашӣ бо GPU";
 "Soft-Wrap" = "Печонидани сатрҳо аз рӯи паҳно";
 "Toggle Preview" = "Намоиш ё пинҳон кардани пешнамоиш";
 "Increase Font Size" = "Калон кардани ҳуруф";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Ба пеш овардани ҳамаи равзанаҳо";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Маҳаллӣ";
-"Local (%ld)" = "Маҳаллӣ (%ld)";
 "Hide Terminal" = "Пинҳон кардани терминал";
 "Close" = "Бастан";
+"Local" = "Маҳаллӣ";
+"Local (%ld)" = "Маҳаллӣ (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Сеансҳои фаъоли терминал баста шаванд?";

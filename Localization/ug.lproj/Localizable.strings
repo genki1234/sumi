@@ -61,7 +61,6 @@
 "Terminal" = "تېرمىنال";
 "Swap Terminal and Project" = "تېرمىنال بىلەن تۈرنىڭ ئورنىنى ئالماشتۇرۇش";
 "Maximize Terminal" = "تېرمىنالنى چوڭايتىش";
-"GPU Rendering" = "GPU ئارقىلىق سىزىش";
 "Soft-Wrap" = "قۇرلارنى كەڭلىككە ماس قاتلاش";
 "Toggle Preview" = "ئالدىن كۆرۈشنى كۆرسىتىش ياكى يوشۇرۇش";
 "Increase Font Size" = "خەتنى چوڭايتىش";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "بارلىق كۆزنەكلەرنى ئالدىغا چىقىرىش";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "يەرلىك";
-"Local (%ld)" = "يەرلىك (%ld)";
 "Hide Terminal" = "تېرمىنالنى يوشۇرۇش";
 "Close" = "تاقاش";
+"Local" = "يەرلىك";
+"Local (%ld)" = "يەرلىك (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "ئىشلەۋاتقان تېرمىنال سۆھبەتلىرى تاقالسۇنمۇ؟";

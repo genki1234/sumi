@@ -32,7 +32,7 @@ Exekutatu agentea terminal integratuan, ireki lantzen dituen fitxategiak klik eg
 - Trukatu terminalaren eta proiektuaren ikuspegiaren kokapenak (⌃⌘T), terminala ezkerrean altuera osoan jartzeko. Maximizatu terminala ⇧⌘↩ bidez.
 - Fitxategiak automatikoki gordetzen dira idazteari 500 ms utzi ondoren eta itxi aurretik. Kanpoko aldaketak edo gordetze-akatsak gertatuz gero, zure aldaketak fitxan geratzen dira, kopia gordetzeko aukerarekin.
 - Komandoak exekutatzen dituen terminala ixteak berrespena eskatzen du, baita atzeko planoko lanekin eta aplikaziotik irtetean ere. Panela ezkutatzean saioek martxan jarraitzen dute.
-- Terminalek Metal erabiltzen dute lehenespenez; Ikusi menuan «GPU bidez marraztea» etengailua dago. Bilatu irteeran ⌘F bidez; fitxa berriek uneko lan-direktorioa hartzen dute.
+- Bilatu irteeran ⌘F bidez; fitxa berriek uneko lan-direktorioa hartzen dute.
 - Shift+Enter bidez lerro anitzeko aginduak sar daitezke. Lerro anitzeko testua, fitxategiak eta irudiak itsats daitezke; irudiak aldi baterako PNG gisa mantentzen dira eta komatxo arteko bide gisa txertatzen dira.
 - Markdown eta HTML aurrebista testuaren alboan, idatzi ahala eguneratua (⇧⌘V edo fitxaren goiko eskuineko botoiak).
   Markdowna cmark-gfm bidez bistaratzen da, GitHubek erabiltzen duen motorrarekin: taulak, zeregin-zerrendak, testu marratua eta esteka automatikoak.
@@ -111,4 +111,4 @@ Ongi etorriak dira akats-txostenak, zuzenketak eta itzulpenak. Irakurri [CONTRIB
 
 ## Lizentzia
 
-MIT. Sumik SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) eta GitHub Linguisten hizkuntza-katalogoa (MIT) dakartza; ikusi [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumik libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) eta GitHub Linguisten hizkuntza-katalogoa (MIT) dakartza; ikusi [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

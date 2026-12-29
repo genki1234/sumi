@@ -61,7 +61,6 @@
 "Terminal" = "Терминал";
 "Swap Terminal and Project" = "Размени ги терминалот и проектот";
 "Maximize Terminal" = "Зголеми го терминалот до максимум";
-"GPU Rendering" = "Исцртување со GPU";
 "Soft-Wrap" = "Прекршување редови";
 "Toggle Preview" = "Прикажи/сокриј преглед";
 "Increase Font Size" = "Зголеми го фонтот";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Донеси ги сите прозорци напред";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Локален";
-"Local (%ld)" = "Локален (%ld)";
 "Hide Terminal" = "Сокриј терминал";
 "Close" = "Затвори";
+"Local" = "Локален";
+"Local (%ld)" = "Локален (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Да се затворат активните терминалски сесии?";

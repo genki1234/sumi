@@ -32,7 +32,7 @@ Ruith an t-àidseant agad san tèirmineal thogte a-steach, briog air na faidhlic
 - Dèan iomlaid air an tèirmineal agus sealladh a' phròiseict (⌃⌘T) gus tèirmineal làn-àirde a chur air an taobh chlì. Meudaich an tèirmineal le ⇧⌘↩.
 - Thèid faidhlichean a shàbhaladh gu fèin-obrachail an dèidh stad sgrìobhaidh de 500 ms agus mus dùinear iad. Ma thachras atharrachaidhean bhon taobh a-muigh no mearachdan sàbhalaidh, fanaidh na deasachaidhean agad san taba, le roghainn lethbhreac a shàbhaladh.
 - Iarraidh dùnadh tèirmineil le òrdughan a' ruith dearbhadh, a' gabhail a-steach obraichean sa chùlaibh agus fàgail na h-aplacaid. Cumaidh falach a' phanail na seiseanan a' ruith.
-- Cleachdaidh tèirminealan Metal mar bhun-roghainn, le suidse «Tarraing le GPU» ann an Sealladh. Lorg san às-chur le ⌘F; gheibh tabaichean ùra an t-eòlaire obrach làithreach.
+- Lorg san às-chur le ⌘F; gheibh tabaichean ùra an t-eòlaire obrach làithreach.
 - Leigidh Shift+Enter leat iarrtasan ioma-loidhne a chur a-steach. Gabhaidh teacsa ioma-loidhne, faidhlichean agus dealbhan a chur ann; thèid dealbhan a chumail mar PNG sealach agus an cur a-steach mar shlighean ann an comharran-labhairt.
 - Ro-shealladh Markdown is HTML ri taobh an teacsa, air ùrachadh fhad 's a sgrìobhas tu (⇧⌘V no na putanan aig mullach deas an taba).
   Thèid Markdown a shealltainn le cmark-gfm, an t-einnsean a chleachdas GitHub: clàran, liostaichean ghnìomhan, teacsa le loidhne troimhe agus ceanglaichean fèin-obrachail.
@@ -111,4 +111,4 @@ Tha fàilte air aithisgean mhearachdan, ceartachaidhean agus eadar-theangachaidh
 
 ## Ceadachas
 
-MIT. Tha SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) agus catalog chànanan GitHub Linguist (MIT) ann an Sumi; faic [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Tha libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) agus catalog chànanan GitHub Linguist (MIT) ann an Sumi; faic [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

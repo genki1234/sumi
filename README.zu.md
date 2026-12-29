@@ -32,7 +32,7 @@ Sebenzisa i-ejenti yakho kutheminali eyakhelwe ngaphakathi, chofoza amafayela ew
 - Shintshanisa itheminali nokubuka kwephrojekthi (⌃⌘T) ukuze itheminali ibe kwesobunxele ngobude obugcwele. Khulisa itheminali nge ⇧⌘↩.
 - Amafayela azigcina ngemva kwekhefu lokuthayipha le-500 ms nangaphambi kokuvala. Uma kunoshintsho lwangaphandle noma ukulondoloza kwehluleka, izinguquko zakho zisala kuthebhu, kunenketho yokulondoloza ikhophi.
 - Ukuvala itheminali enemiyalo esebenzayo kucela ukuqinisekiswa, kuhlanganise nemisebenzi engemuva nokuphuma kuhlelo. Ukufihla iphaneli kushiya amaseshini esebenza.
-- Amatheminali asebenzisa iMetal ngokuzenzakalelayo; iswishi yokudweba ngeGPU ikuUkubuka. Sesha kokukhishiwe nge⌘F; amathebhu amasha athola ifolda yokusebenza yamanje.
+- Sesha kokukhishiwe nge⌘F; amathebhu amasha athola ifolda yokusebenza yamanje.
 - I-Shift+Enter igcina ukufakwa kwezicelo ezinemigqa eminingi. Ukunamathisela kusekela umbhalo wemigqa eminingi, amafayela nezithombe; izithombe zigcinwa njengePNG yesikhashana, izindlela zazo zifakwe ezimpawini zokucaphuna.
 - Ukubuka kuqala kweMarkdown neHTML kuseceleni kombhalo futhi kuvuselelwa lapho uthayipha (⇧⌘V noma izinkinobho phezulu kwesokudla sethebhu). IMarkdown idwetshwa ngecmark-gfm esetshenziswa yiGitHub: amathebula, uhlu lwemisebenzi, umbhalo odwetshwe umugqa nezixhumanisi ezizenzakalelayo.
 - Sesha yonke indawo: cindezela iShift kabili ukuthola noma iliphi ifayela kuphrojekthi ngokufana kwegama okusondele. Ithebhu yayo ethi Izenzo (⇧⌘A) iqhuba noma imuphi umyalo wemenyu ngegama lawo, kanti ithebhu ethi Umbhalo (⇧⌘F) isesha umbhalo kuwo wonke amafayela ephrojekthi.
@@ -109,4 +109,4 @@ Imibiko yamaphutha, izilungiso nokuhumusha kwamukelekile. Funda [CONTRIBUTING.md
 
 ## Ilayisensi
 
-MIT. ISumi ihlanganisa SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) nekhathalogi yezilimi yeGitHub Linguist (MIT); bheka [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. ISumi ihlanganisa libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) nekhathalogi yezilimi yeGitHub Linguist (MIT); bheka [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

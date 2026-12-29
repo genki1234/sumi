@@ -61,7 +61,6 @@
 "Terminal" = "Tashar umarni";
 "Swap Terminal and Project" = "Musanya wuraren tashar umarni da aiki";
 "Maximize Terminal" = "Faɗaɗa tashar umarni";
-"GPU Rendering" = "Zanawa da GPU";
 "Soft-Wrap" = "Nannaɗe layuka";
 "Toggle Preview" = "Nuna/ɓoye samfoti";
 "Increase Font Size" = "Ƙara girman rubutu";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Kawo duk tagogi gaba";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Na gida";
-"Local (%ld)" = "Na gida (%ld)";
 "Hide Terminal" = "Ɓoye tashar umarni";
 "Close" = "Rufe";
+"Local" = "Na gida";
+"Local (%ld)" = "Na gida (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "A rufe zaman tashar umarni da ke gudana?";

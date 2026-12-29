@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Hinduranya terminal n'umushinga";
 "Maximize Terminal" = "Agura terminal";
-"GPU Rendering" = "Kwerekana hakoreshejwe GPU";
 "Soft-Wrap" = "Gabanya imirongo ku bugari";
 "Toggle Preview" = "Erekana cyangwa uhishe igaragaza ribanza";
 "Increase Font Size" = "Ongera ingano y'inyuguti";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Zana amadirishya yose imbere";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Kuri iyi mudasobwa";
-"Local (%ld)" = "Kuri iyi mudasobwa (%ld)";
 "Hide Terminal" = "Hisha terminal";
 "Close" = "Funga";
+"Local" = "Kuri iyi mudasobwa";
+"Local (%ld)" = "Kuri iyi mudasobwa (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Gufunga terminal zirimo gukora?";

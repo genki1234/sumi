@@ -32,7 +32,7 @@ Chạy tác nhân trong terminal tích hợp, bấm vào các tệp mà tác nh�
 - Đổi chỗ terminal và cây dự án (⌃⌘T) để đặt terminal cao hết cửa sổ ở bên trái. Phóng to terminal bằng ⇧⌘↩.
 - Tệp được lưu tự động sau khi ngừng gõ 500 ms và trước khi đóng. Khi có thay đổi từ bên ngoài hoặc lỗi lưu, các chỉnh sửa vẫn nằm trong thẻ và bạn có thể lưu một bản sao.
 - Khi đóng terminal đang chạy lệnh, ứng dụng yêu cầu xác nhận, kể cả với tác vụ chạy nền và khi thoát ứng dụng. Ẩn bảng vẫn giữ các phiên tiếp tục chạy.
-- Terminal mặc định dùng Metal, có thể chuyển bằng mục Kết xuất GPU trong menu Hiển thị. Tìm trong đầu ra bằng ⌘F; thẻ mới kế thừa thư mục làm việc hiện tại.
+- Tìm trong đầu ra bằng ⌘F; thẻ mới kế thừa thư mục làm việc hiện tại.
 - Shift+Enter cho phép nhập nhiều dòng trong lời nhắc. Có thể dán văn bản nhiều dòng, tệp và hình ảnh; hình ảnh được giữ dưới dạng PNG tạm thời, rồi chèn đường dẫn trong dấu ngoặc kép.
 - Bản xem trước Markdown và HTML hiện cạnh văn bản và cập nhật khi bạn gõ (⇧⌘V hoặc các nút ở góc trên bên phải của thẻ).
   Markdown được kết xuất bằng cmark-gfm, bộ kết xuất GitHub sử dụng, hỗ trợ bảng, danh sách công việc, chữ gạch ngang và liên kết tự động.
@@ -111,4 +111,4 @@ Hoan nghênh các báo lỗi, bản sửa và bản dịch. Đọc [CONTRIBUTING
 
 ## Giấy phép
 
-MIT. Sumi bao gồm SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) và danh mục ngôn ngữ GitHub Linguist (MIT); xem [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi bao gồm libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) và danh mục ngôn ngữ GitHub Linguist (MIT); xem [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

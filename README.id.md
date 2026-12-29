@@ -32,7 +32,7 @@ Jalankan agen di terminal bawaan, klik berkas yang disentuhnya untuk membukanya,
 - Tukar posisi terminal dan pohon proyek (⌃⌘T) untuk menempatkan terminal setinggi jendela di kiri. Maksimalkan terminal dengan ⇧⌘↩.
 - Berkas disimpan otomatis setelah jeda mengetik 500 ms dan sebelum ditutup. Perubahan eksternal dan kegagalan penyimpanan tetap mempertahankan edit Anda di tab, dengan pilihan menyimpan salinan.
 - Menutup terminal dengan perintah yang sedang berjalan memerlukan konfirmasi, termasuk tugas latar belakang dan saat keluar dari aplikasi. Menyembunyikan panel tetap membiarkan sesi berjalan.
-- Terminal memakai Metal secara bawaan, dengan sakelar Perenderan GPU di Tampilan. Cari keluaran dengan ⌘F; tab baru mewarisi direktori kerja saat ini.
+- Cari keluaran dengan ⌘F; tab baru mewarisi direktori kerja saat ini.
 - Shift+Enter mempertahankan masukan prompt multibaris. Penempelan mendukung teks multibaris, berkas, dan gambar; gambar disimpan sebagai PNG sementara dan disisipkan sebagai jalur di dalam tanda kutip.
 - Pratinjau Markdown dan HTML di samping teks diperbarui saat mengetik (⇧⌘V atau tombol di kanan atas tab). Markdown dirender dengan cmark-gfm, perender yang dipakai GitHub: tabel, daftar tugas, coretan, dan tautan otomatis.
 - Cari di Mana Saja: tekan Shift dua kali untuk menemukan berkas apa pun dalam proyek melalui pencocokan nama secara samar. Tab Tindakan (⇧⌘A) menjalankan perintah menu apa pun berdasarkan namanya, dan tab Teks (⇧⌘F) mencari teks di setiap berkas proyek.
@@ -109,4 +109,4 @@ Laporan bug, perbaikan, dan terjemahan disambut baik. Baca [CONTRIBUTING.md](CON
 
 ## Lisensi
 
-MIT. Sumi menyertakan SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT), dan katalog bahasa GitHub Linguist (MIT); lihat [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi menyertakan libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT), dan katalog bahasa GitHub Linguist (MIT); lihat [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

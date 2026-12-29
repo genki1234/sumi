@@ -61,7 +61,6 @@
 "Terminal" = "Ọnụ Iwu";
 "Swap Terminal and Project" = "Gbanwee Ọnọdụ Ọnụ Iwu na Ọrụ";
 "Maximize Terminal" = "Mee Ọnụ Iwu Kacha Nnukwu";
-"GPU Rendering" = "Jiri GPU See Ihe";
 "Soft-Wrap" = "Kechie Ahịrị";
 "Toggle Preview" = "Gosi/Zoo Nlele Mbụ";
 "Increase Font Size" = "Mee Mkpụrụedemede Nnukwu";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Weta Windo Niile n'Ihu";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Nke Ebe A";
-"Local (%ld)" = "Nke Ebe A (%ld)";
 "Hide Terminal" = "Zoo Ọnụ Iwu";
 "Close" = "Mechie";
+"Local" = "Nke Ebe A";
+"Local (%ld)" = "Nke Ebe A (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Mechie oge ọrụ ọnụ iwu ndị ka na-agba?";

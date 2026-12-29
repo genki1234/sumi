@@ -61,7 +61,6 @@
 "Terminal" = "ተርሚናል";
 "Swap Terminal and Project" = "ተርሚናልንና ፕሮጀክትን አቀያይር";
 "Maximize Terminal" = "ተርሚናልን አስፋ";
-"GPU Rendering" = "በGPU መሳል";
 "Soft-Wrap" = "መስመሮችን በማሳያው ስፋት ልክ አስማማ";
 "Toggle Preview" = "ቅድመ እይታን አሳይ/ደብቅ";
 "Increase Font Size" = "የፊደል መጠን ጨምር";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "ሁሉንም መስኮቶች ወደ ፊት አምጣ";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "አካባቢያዊ";
-"Local (%ld)" = "አካባቢያዊ (%ld)";
 "Hide Terminal" = "ተርሚናልን ደብቅ";
 "Close" = "ዝጋ";
+"Local" = "አካባቢያዊ";
+"Local (%ld)" = "አካባቢያዊ (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "እየሠሩ ያሉትን የተርሚናል ክፍለ ጊዜዎች ይዝጉ?";

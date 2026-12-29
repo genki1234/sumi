@@ -61,7 +61,6 @@
 "Terminal" = "ټرمینل";
 "Swap Terminal and Project" = "د ټرمینل او پروژې ځایونه بدل کړئ";
 "Maximize Terminal" = "ټرمینل تر ټولو لوی کړئ";
-"GPU Rendering" = "د GPU په وسیله انځورول";
 "Soft-Wrap" = "کرښې د پلنوالي سره تاوول";
 "Toggle Preview" = "مخکتنه وښایئ/پټه کړئ";
 "Increase Font Size" = "د لیک اندازه زیاته کړئ";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "ټولې کړکۍ مخې ته راوړئ";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "ځايي";
-"Local (%ld)" = "ځايي (%ld)";
 "Hide Terminal" = "ټرمینل پټ کړئ";
 "Close" = "وتړئ";
+"Local" = "ځايي";
+"Local (%ld)" = "ځايي (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "د ټرمینل روانې ناستې وتړل شي؟";

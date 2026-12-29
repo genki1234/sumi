@@ -32,7 +32,7 @@ Agentinizi daxili terminalda işə salın, işlədiyi fayllara klikləyərək on
 - Solda tam hündürlüklü terminal yerləşdirmək üçün terminal və layihə görünüşünün yerini dəyişin (⌃⌘T). Terminalı ⇧⌘↩ ilə böyüdün.
 - Yazmağa 500 ms fasilə verəndə və bağlamazdan əvvəl fayllar avtomatik saxlanılır. Xarici dəyişiklik və ya saxlama xətası baş verərsə, düzəlişləriniz vərəqdə qalır və nüsxə saxlamaq imkanı verilir.
 - Əmrlər işləyən terminalı bağlayarkən təsdiq tələb olunur. Bura arxa plan işləri və tətbiqdən çıxış da daxildir. Paneli gizlətmək seansları dayandırmır.
-- Terminallar standart olaraq Metal istifadə edir; Görünüş menyusunda «GPU ilə çəkmə» keçidi var. Çıxışda ⌘F ilə axtarın; yeni vərəqlər cari iş qovluğunu götürür.
+- Çıxışda ⌘F ilə axtarın; yeni vərəqlər cari iş qovluğunu götürür.
 - Shift+Enter çoxsətirli sorğu daxil etməyə imkan verir. Çoxsətirli mətn, fayl və şəkillər yapışdırıla bilər; şəkillər müvəqqəti PNG kimi saxlanılır və yolları dırnaq içində daxil edilir.
 - Markdown və HTML önizləməsi mətnin yanında göstərilir və yazdıqca yenilənir (⇧⌘V və ya vərəqin sağ yuxarısındakı düymələr).
   Markdown GitHub-un da istifadə etdiyi cmark-gfm ilə göstərilir: cədvəllər, tapşırıq siyahıları, üstündən xətt çəkilmiş mətn və avtomatik keçidlər.
@@ -111,4 +111,4 @@ Xəta hesabatları, düzəlişlər və tərcümələr qəbul olunur. [CONTRIBUTI
 
 ## Lisenziya
 
-MIT. Sumi-yə SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) və GitHub Linguist dil kataloqu (MIT) daxildir; [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) faylına baxın.
+MIT. Sumi-yə libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) və GitHub Linguist dil kataloqu (MIT) daxildir; [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) faylına baxın.

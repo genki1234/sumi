@@ -61,7 +61,6 @@
 "Terminal" = "터미널";
 "Swap Terminal and Project" = "터미널과 프로젝트 위치 바꾸기";
 "Maximize Terminal" = "터미널 최대화";
-"GPU Rendering" = "GPU 렌더링";
 "Soft-Wrap" = "자동 줄바꿈";
 "Toggle Preview" = "미리보기 전환";
 "Increase Font Size" = "서체 크기 늘리기";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "모두 앞으로 가져오기";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "로컬";
-"Local (%ld)" = "로컬 (%ld)";
 "Hide Terminal" = "터미널 가리기";
 "Close" = "닫기";
+"Local" = "로컬";
+"Local (%ld)" = "로컬 (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "실행 중인 터미널 세션을 닫겠습니까?";

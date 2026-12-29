@@ -32,7 +32,7 @@ Käivita agent sisseehitatud terminalis, ava tema kasutatavad failid klõpsuga j
 - Vaheta terminali ja projektivaate kohad (⌃⌘T), et asetada vasakule täiskõrguses terminal. Maksimeeri terminal klahvidega ⇧⌘↩.
 - Failid salvestatakse automaatselt pärast 500 ms pikkust kirjutamispausi ja enne sulgemist. Väliste muudatuste või salvestusvigade korral jäävad sinu muudatused kaardile ning saad salvestada koopia.
 - Töötavate käskudega terminali sulgemine küsib kinnitust, sealhulgas taustatööde ja rakendusest väljumise korral. Paneeli peitmisel jätkavad seansid tööd.
-- Terminalid kasutavad vaikimisi Metalit; menüüs Vaade on lüliti „GPU-ga renderdamine”. Otsi väljundist klahvidega ⌘F; uued kaardid pärivad praeguse töökataloogi.
+- Otsi väljundist klahvidega ⌘F; uued kaardid pärivad praeguse töökataloogi.
 - Shift+Enter võimaldab sisestada mitmerealisi juhiseid. Kleepida saab mitmerealist teksti, faile ja pilte; pildid säilitatakse ajutiste PNG-dena ning lisatakse jutumärkides teedena.
 - Markdowni ja HTML-i eelvaade teksti kõrval uueneb kirjutamise ajal (⇧⌘V või kaardi paremas ülanurgas olevad nupud).
   Markdowni renderdab cmark-gfm, mida kasutab ka GitHub: tabelid, ülesandeloendid, läbikriipsutatud tekst ja automaatsed lingid.
@@ -111,4 +111,4 @@ Veateated, parandused ja tõlked on teretulnud. Loe [CONTRIBUTING.md](CONTRIBUTI
 
 ## Litsents
 
-MIT. Sumi sisaldab SwiftTermi (MIT), cmark-gfm-i (BSD-2-Clause), Prismi (MIT) ja GitHub Linguisti keelekataloogi (MIT); vaata [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi sisaldab libghosttyi (MIT), cmark-gfm-i (BSD-2-Clause), Prismi (MIT) ja GitHub Linguisti keelekataloogi (MIT); vaata [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

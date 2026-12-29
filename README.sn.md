@@ -32,7 +32,7 @@ Mhanyisa mumiriri wako muterminal yakavakirwa mukati, tinya mafaira aanochinja k
 - Chinjanisa terminal nemuti weprojekiti (⌃⌘T) kuti terminal izare kureba kuruboshwe. Kurisa terminal ne ⇧⌘↩.
 - Mafaira anozvisevha mushure mekumira kutaipa kwe500 ms uye asati avharwa. Kana faira rachinjwa kunze kana kusevha kwakundikana, zvawagadzirisa zvinoramba mutabhu, paine mukana wekusevha kopi.
 - Kuvhara terminal ine mirairo iri kushanda kunokumbira kusimbisa, kusanganisira mabasa ekumashure nekubuda muapp. Kuviga panera hakumisi masesheni.
-- Terminal dzinoshandisa Metal pakutanga; bhatani rekuratidza neGPU riri muMaonero. Tsvaga mune zvakabuda ne⌘F; tabhu itsva dzinotora folda yekushandira yazvino.
+- Tsvaga mune zvakabuda ne⌘F; tabhu itsva dzinotora folda yekushandira yazvino.
 - Shift+Enter inochengeta kunyora chikumbiro pamitsetse yakawanda. Unogona kunamira mashoko ane mitsetse yakawanda, mafaira nemifananidzo; mifananidzo inochengetwa sePNG dzenguva pfupi, nzira dzacho dzichiiswa mumakotesheni.
 - Kufanoona Markdown neHTML kuri padivi pemashoko uye kunovandudzwa uchitaipa (⇧⌘V kana mabhatani ari kumusoro kurudyi kwetabhu). Markdown inogadzirwa necmark-gfm inoshandiswa neGitHub: matafura, mazita emabasa, mashoko akadhindwa mutsara uye ma link anozvigadzira.
 - Tsvaga pese: dzvanya Shift kaviri kuti uwane chero faira reprojekiti uchishandisa zita rinenge richifanana. Tabhu yayo yeZviito (⇧⌘A) inomhanyisa chero murairo wemenyu nezita rawo, uye tabhu yeMashoko (⇧⌘F) inotsvaga mumashoko emafaira ese eprojekiti.
@@ -109,4 +109,4 @@ Mishumo yezvikanganiso, zvigadziriso neshanduro zvinogamuchirwa. Verenga [CONTRI
 
 ## Rezinesi
 
-MIT. Sumi inosanganisira SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) nerondedzero yemitauro yeGitHub Linguist (MIT); ona [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi inosanganisira libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) nerondedzero yemitauro yeGitHub Linguist (MIT); ona [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

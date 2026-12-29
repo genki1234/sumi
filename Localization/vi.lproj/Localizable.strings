@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Đổi vị trí terminal và dự án";
 "Maximize Terminal" = "Phóng to terminal";
-"GPU Rendering" = "Kết xuất bằng GPU";
 "Soft-Wrap" = "Ngắt dòng theo chiều rộng";
 "Toggle Preview" = "Bật/tắt bản xem trước";
 "Increase Font Size" = "Tăng cỡ chữ";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Đưa mọi cửa sổ ra trước";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Cục bộ";
-"Local (%ld)" = "Cục bộ (%ld)";
 "Hide Terminal" = "Ẩn terminal";
 "Close" = "Đóng";
+"Local" = "Cục bộ";
+"Local (%ld)" = "Cục bộ (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Đóng các phiên terminal đang chạy?";

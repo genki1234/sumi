@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Badilishana nafasi za terminal na mradi";
 "Maximize Terminal" = "Panua terminal";
-"GPU Rendering" = "Uchoraji kwa GPU";
 "Soft-Wrap" = "Kunja mistari kulingana na upana";
 "Toggle Preview" = "Onyesha au ficha hakikisho";
 "Increase Font Size" = "Ongeza ukubwa wa herufi";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Leta madirisha yote mbele";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Ya kompyuta hii";
-"Local (%ld)" = "Ya kompyuta hii (%ld)";
 "Hide Terminal" = "Ficha terminal";
 "Close" = "Funga";
+"Local" = "Ya kompyuta hii";
+"Local (%ld)" = "Ya kompyuta hii (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Funga vipindi vya terminal vinavyoendelea?";

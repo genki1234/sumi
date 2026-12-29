@@ -32,7 +32,7 @@ Wakiilkaaga ku socodsii terminalka ku dhex jira, guji faylasha uu taabto si aad 
 - Isweydaari terminalka iyo muuqaalka mashruuca (⌃⌘T) si terminal dhererka oo dhan ahi bidix u yaallo. Weynee terminalka adigoo adeegsanaya ⇧⌘↩.
 - Faylasha si toos ah ayaa loo kaydiyaa ka dib 500 ms oo qoristu joogsato iyo ka hor xiritaanka. Isbeddel dibadeed ama kaydin fashilantay waxay wax ka beddelkaaga ku reebaan tabka, adigoo kaydin kara nuqul.
 - Xiritaanka terminal amarro ka socdaan wuxuu codsadaa xaqiijin, oo ay ku jiraan hawlaha gadaal iyo ka bixidda abka. Qarinta qaybtu ma joojiso fadhiyada.
-- Terminaladu asal ahaan waxay isticmaalaan Metal; badhanka Sawir ku samaynta GPU wuxuu ku yaal Muuqaal. Wax-soo-saarka ku raadi ⌘F; tababka cusub waxay dhaxlaan galka shaqada ee hadda.
+- Wax-soo-saarka ku raadi ⌘F; tababka cusub waxay dhaxlaan galka shaqada ee hadda.
 - Shift+Enter wuxuu ilaaliyaa gelinta codsi xariiqyo badan leh. Waxaa la dhejin karaa qoraal xariiqyo badan, faylal iyo sawirro; sawirrada waxaa loo hayaa PNG ku meel gaar ah, waddooyinkoodana waxaa lagu geliyaa calaamado xigasho.
 - Hordhaca Markdown iyo HTML wuxuu yaal qoraalka agtiisa, waana la cusboonaysiiyaa markaad qorto (⇧⌘V ama badhamada midigta sare ee tabka). Markdown waxaa sawira cmark-gfm ee GitHub adeegsado: miisas, liisaska hawlaha, qoraal xarriiq dul maray iyo xiriiriyeyaal otomaatig ah.
 - Meel kasta ka raadi: laba jeer riix Shift si fayl kasta oo mashruuca ah loogu helo magac qiyaas ahaan la mid ah. Tabkiisa Ficillo (⇧⌘A) wuxuu magaciisa ku fuliyaa amar kasta oo liisaska ku jira, tabkiisa Qoraal (⇧⌘F) wuxuuna ka raadiyaa qoraalka fayl kasta oo mashruuca ah.
@@ -109,4 +109,4 @@ Warbixinnada khaladka, sixitaannada iyo turjumaadaha waa la soo dhoweynayaa. Akh
 
 ## Shatiga
 
-MIT. Sumi waxaa ku jira SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) iyo diiwaanka luqadaha GitHub Linguist (MIT); eeg [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi waxaa ku jira libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) iyo diiwaanka luqadaha GitHub Linguist (MIT); eeg [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

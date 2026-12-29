@@ -61,7 +61,6 @@
 "Terminal" = "Терминал";
 "Swap Terminal and Project" = "Терминал мен жобаның орнын ауыстыру";
 "Maximize Terminal" = "Терминалды барынша үлкейту";
-"GPU Rendering" = "GPU арқылы бейнелеу";
 "Soft-Wrap" = "Жолдарды тасымалдау";
 "Toggle Preview" = "Алдын ала қарауды қосу/өшіру";
 "Increase Font Size" = "Қаріпті үлкейту";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Барлық терезелерді алға шығару";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Жергілікті";
-"Local (%ld)" = "Жергілікті (%ld)";
 "Hide Terminal" = "Терминалды жасыру";
 "Close" = "Жабу";
+"Local" = "Жергілікті";
+"Local (%ld)" = "Жергілікті (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Іске қосылған терминал сеанстары жабылсын ба?";

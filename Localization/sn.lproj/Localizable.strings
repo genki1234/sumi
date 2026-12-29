@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Chinjanisa terminal neprojekiti";
 "Maximize Terminal" = "Kurisa terminal";
-"GPU Rendering" = "Kuratidza neGPU";
 "Soft-Wrap" = "Putira mitsetse paupamhi";
 "Toggle Preview" = "Chinja kuratidza kufanoona";
 "Increase Font Size" = "Kurisa mavara";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Unza mahwindo ese kumberi";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Pakombiyuta ino";
-"Local (%ld)" = "Pakombiyuta ino (%ld)";
 "Hide Terminal" = "Viga terminal";
 "Close" = "Vhara";
+"Local" = "Pakombiyuta ino";
+"Local (%ld)" = "Pakombiyuta ino (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Kuvhara masesheni eterminal ari kushanda?";

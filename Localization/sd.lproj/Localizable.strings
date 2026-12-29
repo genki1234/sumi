@@ -61,7 +61,6 @@
 "Terminal" = "ٽرمينل";
 "Swap Terminal and Project" = "ٽرمينل ۽ منصوبي جون جايون مٽايو";
 "Maximize Terminal" = "ٽرمينل وڏو ڪريو";
-"GPU Rendering" = "GPU سان رينڊرنگ";
 "Soft-Wrap" = "سٽون ويڪر مطابق موڙيو";
 "Toggle Preview" = "اڳواٽ ڏيک کوليو يا لڪايو";
 "Increase Font Size" = "اکرن جي ماپ وڌايو";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "سڀ اڳيان آڻيو";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "مقامي";
-"Local (%ld)" = "مقامي (%ld)";
 "Hide Terminal" = "ٽرمينل لڪايو";
 "Close" = "بند ڪريو";
+"Local" = "مقامي";
+"Local (%ld)" = "مقامي (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "هلندڙ ٽرمينل سيشن بند ڪجن؟";

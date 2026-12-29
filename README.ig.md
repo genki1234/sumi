@@ -32,7 +32,7 @@ Gbaa onye nnọchi anya gị n'ọnụ iwu dị n'ime ya, pịa faịlụ ọ me
 - Gbanwee ọnọdụ ọnụ iwu na osisi faịlụ ọrụ (⌃⌘T) iji nweta ọnụ iwu dị elu ruo n'elu windo n'aka ekpe. Mee ọnụ iwu kacha nnukwu site na ⇧⌘↩.
 - A na-echekwa faịlụ na-akpaghị aka mgbe ịkwụsịrị ide ruo 500 ms nakwa tupu emechie ha. Mgbanwe sitere n'èzí ma ọ bụ ọdịda nchekwa na-ahapụ ndezi gị na taabụ, nwee nhọrọ ichekwa nnomi.
 - Imechi ọnụ iwu nwere iwu ka na-agba chọrọ nkwenye; nke a gụnyere ọrụ n'azụ na ịpụ na ngwa ahụ. Izobe ogwe anaghị akwụsị oge ọrụ ndị ahụ.
-- Ọnụ iwu na-eji Metal na ndabara, nwee ihe mgbanwe Jiri GPU See Ihe na Nlele. Jiri ⌘F chọọ ihe a bipụtara; taabụ ọhụrụ na-enweta folda ọrụ a na-eji ugbu a.
+- Jiri ⌘F chọọ ihe a bipụtara; taabụ ọhụrụ na-enweta folda ọrụ a na-eji ugbu a.
 - Shift+Enter na-edobe ntinye ntụziaka nwere ọtụtụ ahịrị. Ịtinye ihe akwadoro gụnyere ederede ọtụtụ ahịrị, faịlụ na onyonyo; a na-edobe onyonyo dị ka PNG nwa oge ma tinye ụzọ ha n'ime akara nhota.
 - Nlele mbụ Markdown na HTML dị n'akụkụ ederede na-agbanwe ka ị na-ede (⇧⌘V ma ọ bụ bọtịnụ dị n'elu aka nri taabụ). Markdown na-eji cmark-gfm, ihe GitHub ji egosi ya: tebụl, ndepụta ọrụ, ederede a kachara akara na njikọ akpaka.
 - Chọọ Ebe Niile: pịa Shift ugboro abụọ iji chọta faịlụ ọ bụla n'ọrụ site n'ịchọ aha yiri ya. Taabụ Omume ya (⇧⌘A) na-agba iwu menu ọ bụla site n'aha ya, taabụ Ederede ya (⇧⌘F) na-achọkwa n'ederede faịlụ ọ bụla dị n'ọrụ ahụ.
@@ -109,4 +109,4 @@ A nabatara akụkọ njehie, ndozi na ntụgharị asụsụ. Gụọ [CONTRIBUT
 
 ## Ikikere
 
-MIT. Sumi gụnyere SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) na katalọgụ asụsụ GitHub Linguist (MIT); lee [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi gụnyere libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) na katalọgụ asụsụ GitHub Linguist (MIT); lee [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

@@ -32,7 +32,7 @@ Spustite agenta vo vstavanom termináli, kliknutím otvárajte súbory, ktoré m
 - Vymeňte terminál a strom projektu (⌃⌘T), aby bol terminál vľavo na celú výšku. Maximalizujte ho pomocou ⇧⌘↩.
 - Súbory sa automaticky ukladajú po prestávke v písaní dlhej 500 ms a pred zatvorením. Pri vonkajších zmenách a zlyhaniach ukladania zostanú úpravy na karte; môžete uložiť kópiu.
 - Zatvorenie terminálu s bežiacimi príkazmi vyžaduje potvrdenie, aj pri úlohách na pozadí a ukončení aplikácie. Skrytie panela ponechá relácie spustené.
-- Terminály predvolene používajú Metal; prepínač Vykresľovanie cez GPU je v ponuke Zobraziť. Výstup prehľadáte cez ⌘F; nové karty preberajú aktuálny pracovný priečinok.
+- Výstup prehľadáte cez ⌘F; nové karty preberajú aktuálny pracovný priečinok.
 - Shift+Enter zachová viacriadkové zadávanie pokynov. Vložiť možno viacriadkový text, súbory a obrázky; obrázky sa uchovajú ako dočasné PNG a vložia sa ich cesty v úvodzovkách.
 - Náhľad Markdown a HTML vedľa textu sa aktualizuje počas písania (⇧⌘V alebo tlačidlá vpravo hore na karte). Markdown vykresľuje cmark-gfm používaný na GitHube: tabuľky, zoznamy úloh, prečiarknutie a automatické odkazy.
 - Hľadať všade: stlačte Shift dvakrát a nájdite ľubovoľný súbor projektu podľa približnej zhody názvu. Karta Akcie (⇧⌘A) spustí ľubovoľný príkaz ponuky podľa názvu a karta Text (⇧⌘F) prehľadá text všetkých súborov projektu.
@@ -109,4 +109,4 @@ Hlásenia chýb, opravy a preklady sú vítané. Prečítajte si [CONTRIBUTING.m
 
 ## Licencia
 
-MIT. Sumi obsahuje SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) a katalóg jazykov GitHub Linguist (MIT); pozrite [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi obsahuje libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) a katalóg jazykov GitHub Linguist (MIT); pozrite [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

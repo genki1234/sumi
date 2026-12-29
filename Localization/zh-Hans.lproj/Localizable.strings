@@ -61,7 +61,6 @@
 "Terminal" = "终端";
 "Swap Terminal and Project" = "交换终端与项目的位置";
 "Maximize Terminal" = "最大化终端";
-"GPU Rendering" = "GPU 渲染";
 "Soft-Wrap" = "自动折行";
 "Toggle Preview" = "显示或隐藏预览";
 "Increase Font Size" = "增大字号";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "将所有窗口置于前面";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "本地";
-"Local (%ld)" = "本地 (%ld)";
 "Hide Terminal" = "隐藏终端";
 "Close" = "关闭";
+"Local" = "本地";
+"Local (%ld)" = "本地 (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "关闭正在运行的终端会话？";

@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Ibdel il-Pożizzjoni tat-Terminal u tal-Proġett";
 "Maximize Terminal" = "Kabbar it-Terminal għall-Massimu";
-"GPU Rendering" = "Tpinġija bil-GPU";
 "Soft-Wrap" = "Tqassim tal-Linji fuq l-Iskrin";
 "Toggle Preview" = "Uri/Aħbi l-Previżjoni";
 "Increase Font Size" = "Kabbar it-Tipa";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Ġib it-Twieqi Kollha Quddiem";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Lokali";
-"Local (%ld)" = "Lokali (%ld)";
 "Hide Terminal" = "Aħbi t-Terminal";
 "Close" = "Agħlaq";
+"Local" = "Lokali";
+"Local (%ld)" = "Lokali (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Tagħlaq is-sessjonijiet tat-terminal li għadhom għaddejjin?";

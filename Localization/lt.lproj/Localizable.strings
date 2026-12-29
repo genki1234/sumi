@@ -61,7 +61,6 @@
 "Terminal" = "Terminalas";
 "Swap Terminal and Project" = "Sukeisti terminalą ir projektą";
 "Maximize Terminal" = "Išdidinti terminalą";
-"GPU Rendering" = "Atvaizdavimas su GPU";
 "Soft-Wrap" = "Eilučių laužymas";
 "Toggle Preview" = "Rodyti / slėpti peržiūrą";
 "Increase Font Size" = "Padidinti šriftą";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Iškelti visus langus į priekį";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Vietinis";
-"Local (%ld)" = "Vietinis (%ld)";
 "Hide Terminal" = "Slėpti terminalą";
 "Close" = "Užverti";
+"Local" = "Vietinis";
+"Local (%ld)" = "Vietinis (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Užverti veikiančius terminalo seansus?";

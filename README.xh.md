@@ -32,7 +32,7 @@ Sebenzisa iarhente yakho kwitheminali eyakhelwe ngaphakathi, cofa iifayile ezits
 - Tshintshanisa itheminali nemboniselo yeprojekthi (⌃⌘T) ukuze itheminali ibe ngasekhohlo ngobude obupheleleyo. Yandise nge ⇧⌘↩.
 - Iifayile zigcinwa ngokuzenzekelayo emva kwekhefu lokuchwetheza le-500 ms naphambi kokuvalwa. Utshintsho lwangaphandle okanye ukusilela ukugcina kushiya iinguqu zakho kwithebhu, unokugcina ikopi.
 - Ukuvala itheminali enemiyalelo esebenzayo kucela ukuqinisekiswa, kuquka imisebenzi yangasemva nokuphuma kwiapp. Ukufihla iphaneli kushiya iiseshoni zisebenza.
-- Iitheminali zisebenzisa iMetal ngokuzenzekelayo; iswitshi yokuzoba ngeGPU ikwiMboniselo. Khangela kwimveliso nge⌘F; iithebhu ezintsha zithatha ifolda yokusebenza yangoku.
+- Khangela kwimveliso nge⌘F; iithebhu ezintsha zithatha ifolda yokusebenza yangoku.
 - I-Shift+Enter igcina ukufaka izicelo ezinemigca emininzi. Ukuncamathisela kuxhasa okubhaliweyo okunemigca emininzi, iifayile nemifanekiso; imifanekiso igcinwa njengePNG yethutyana, iindlela zayo zifakwe kwiimpawu zocaphulo.
 - Imboniselo yangaphambili yeMarkdown neHTML ikufutshane nokubhaliweyo, ihlaziywa xa uchwetheza (⇧⌘V okanye amaqhosha angasentla ngasekunene kwithebhu). IMarkdown iboniswa ngecmark-gfm esetyenziswa yiGitHub: iitheyibhile, uluhlu lwemisebenzi, ukubhaliweyo okukrwelweyo namakhonkco azenzekelayo.
 - Khangela kuyo yonke indawo: cofa iShift kabini ukufumana nayiphi ifayile yeprojekthi ngegama elisondeleyo. Ithebhu yayo ethi Izenzo (⇧⌘A) iqhuba nawuphi na umyalelo wemenyu ngegama lawo, kwaye ithebhu ethi Okubhaliweyo (⇧⌘F) ikhangela okubhaliweyo kuzo zonke iifayile zeprojekthi.
@@ -109,4 +109,4 @@ Iingxelo zeempazamo, izilungiso neenguqulelo zamkelekile. Funda [CONTRIBUTING.md
 
 ## Ilayisenisi
 
-MIT. ISumi iquka SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) nekhathalogu yeelwimi yeGitHub Linguist (MIT); jonga [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. ISumi iquka libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) nekhathalogu yeelwimi yeGitHub Linguist (MIT); jonga [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

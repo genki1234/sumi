@@ -32,7 +32,7 @@ Exécutez votre agent dans le terminal intégré, ouvrez les fichiers qu’il mo
 - Échangez le terminal et l’arborescence du projet (⌃⌘T) pour disposer d’un terminal sur toute la hauteur à gauche. Agrandissez le terminal avec ⇧⌘↩.
 - Les fichiers sont enregistrés automatiquement après une pause de saisie de 500 ms et avant leur fermeture. En cas de modification externe ou d’échec d’enregistrement, vos changements restent dans l’onglet et vous pouvez en enregistrer une copie.
 - La fermeture d’un terminal contenant des commandes en cours demande confirmation, y compris pour les tâches en arrière-plan et lorsque vous quittez l’application. Masquer le panneau laisse les sessions actives.
-- Les terminaux utilisent Metal par défaut. L’option Rendu GPU du menu Affichage permet de changer ce réglage. Recherchez dans la sortie avec ⌘F ; les nouveaux onglets reprennent le répertoire de travail courant.
+- Recherchez dans la sortie avec ⌘F ; les nouveaux onglets reprennent le répertoire de travail courant.
 - Shift+Enter conserve la saisie des invites sur plusieurs lignes. Le collage accepte du texte multiligne, des fichiers et des images ; les images sont conservées dans des fichiers PNG temporaires dont les chemins sont insérés entre guillemets.
 - Les aperçus Markdown et HTML s’affichent à côté du texte et s’actualisent pendant la saisie (⇧⌘V ou les boutons en haut à droite de l’onglet).
   Le Markdown est rendu avec cmark-gfm, le moteur utilisé par GitHub : tableaux, listes de tâches, texte barré et liens automatiques sont pris en charge.
@@ -111,4 +111,4 @@ Les signalements de problèmes, les corrections et les traductions sont les bien
 
 ## Licence
 
-MIT. Sumi inclut SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) et le catalogue de langages de GitHub Linguist (MIT) ; voir [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi inclut libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) et le catalogue de langages de GitHub Linguist (MIT) ; voir [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

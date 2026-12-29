@@ -32,7 +32,7 @@ Agentiňizi içerki terminalda işlediň, onuň üýtgedýän faýllaryny basyp 
 - Terminal bilen taslama görnüşiniň ýerini çalşyň (⌃⌘T), şonda terminal çepde tutuş beýikligi eýelär. Terminaly ⇧⌘↩ bilen ulaldyň.
 - Faýllar ýazuwda 500 ms arakesmeden soň we ýapylmazdan öň awtomatik saklanýar. Daşarky üýtgeşmeler ýa-da saklamak şowsuz bolanda düzedişleriňiz goýma içinde galýar, nusga saklamak mümkinçiligi bolýar.
 - Buýruklary işleýän terminaly ýapmak tassyklama soraýar, şol sanda yzky işler we programmadan çykmak üçin. Paneli gizlemek sessiýalary işletmäge dowam edýär.
-- Terminal adaty ýagdaýda Metal ulanýar; GPU bilen şekillendiriş açary Görnüş menýusynda. Çykyşy ⌘F bilen gözläň; täze goýmalar häzirki iş bukjasyny alýar.
+- Çykyşy ⌘F bilen gözläň; täze goýmalar häzirki iş bukjasyny alýar.
 - Shift+Enter köp setirli sorag girizmegi saklaýar. Köp setirli tekst, faýl we surat ýelmemek bolýar; suratlar wagtlaýyn PNG bolup saklanýar we olaryň ýollary dyrnak içinde goýulýar.
 - Markdown we HTML öňünden görnüşi tekstiň ýanynda bolup, ýazanyňyzda täzelenýär (⇧⌘V ýa-da goýmanyň sag ýokarky düwmeleri). Markdown GitHub-yň ulanýan cmark-gfm-i bilen görkezilýär: tablisalar, iş sanawlary, üsti çyzylan tekst we awtomatik baglanyşyklar.
 - Ähli ýerde gözle: Shift-i iki gezek basyp taslamadaky islendik faýly takmynan gabat gelýän at bilen tapyň. Onuň Hereketler goýmasy (⇧⌘A) islendik menýu buýrugyny ady boýunça işledýär, Tekst goýmasy (⇧⌘F) bolsa taslamanyň ähli faýllarynyň tekstinde gözleýär.
@@ -109,4 +109,4 @@ open -a Sumi path/to/project
 
 ## Ygtyýarnama
 
-MIT. Sumi-de SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) we GitHub Linguist dil katalogy (MIT) bar; [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) serediň.
+MIT. Sumi-de libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) we GitHub Linguist dil katalogy (MIT) bar; [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) serediň.

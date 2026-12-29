@@ -32,7 +32,7 @@ Paleiskite agentą integruotame terminale, spustelėkite jo keičiamus failus, k
 - Sukeiskite terminalą ir projekto medį (⌃⌘T), kad kairėje būtų viso aukščio terminalas. Išdidinkite jį su ⇧⌘↩.
 - Failai automatiškai išsaugomi po 500 ms rašymo pauzės ir prieš užveriant. Esant išoriniams pakeitimams ar išsaugojimo klaidai jūsų pakeitimai lieka kortelėje ir galite išsaugoti kopiją.
 - Užveriant terminalą, kuriame vykdomos komandos, prašoma patvirtinti, įskaitant fonines užduotis ir programos užbaigimą. Paslėpus skydelį seansai veikia toliau.
-- Terminalai numatytai naudoja Metal; meniu Rodinys yra jungiklis Atvaizdavimas su GPU. Išvestyje ieškokite su ⌘F; naujos kortelės paveldi esamą darbinį aplanką.
+- Išvestyje ieškokite su ⌘F; naujos kortelės paveldi esamą darbinį aplanką.
 - Shift+Enter išlaiko kelių eilučių užklausos įvestį. Galima įklijuoti kelių eilučių tekstą, failus ir paveikslėlius; paveikslėliai laikomi laikinais PNG failais ir įterpiami kaip kabutėmis apgaubti keliai.
 - Markdown ir HTML peržiūra šalia teksto atnaujinama rašant (⇧⌘V arba kortelės viršutiniame dešiniajame kampe esančiais mygtukais). Markdown atvaizduoja GitHub naudojamas cmark-gfm: lentelės, užduočių sąrašai, perbraukimas ir automatinės nuorodos.
 - Ieškoti visur: dukart paspauskite Shift ir apytiksle pavadinimo paieška raskite bet kurį projekto failą. Kortelė Veiksmai (⇧⌘A) paleidžia bet kurią meniu komandą pagal pavadinimą, o kortelė Tekstas (⇧⌘F) ieško visų projekto failų tekste.
@@ -109,4 +109,4 @@ Laukiame pranešimų apie klaidas, pataisų ir vertimų. Skaitykite [CONTRIBUTIN
 
 ## Licencija
 
-MIT. Sumi apima SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) ir GitHub Linguist kalbų katalogą (MIT); žr. [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi apima libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) ir GitHub Linguist kalbų katalogą (MIT); žr. [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Ampifamadiho ny Terminal sy ny Tetikasa";
 "Maximize Terminal" = "Ampitomboy Hatrany ny Terminal";
-"GPU Rendering" = "Fanehoana amin'ny GPU";
 "Soft-Wrap" = "Famonosana Andalana";
 "Toggle Preview" = "Asehoy/Afeno ny Topi-maso";
 "Increase Font Size" = "Ampitomboy ny Haben'ny Soratra";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Ento Eo Aloha ny Varavarankely Rehetra";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Eto an-toerana";
-"Local (%ld)" = "Eto an-toerana (%ld)";
 "Hide Terminal" = "Afeno ny Terminal";
 "Close" = "Akatona";
+"Local" = "Eto an-toerana";
+"Local (%ld)" = "Eto an-toerana (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Hakatona ve ireo fotoam-piasana terminal mandeha?";

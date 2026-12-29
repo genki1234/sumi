@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Ijolake Terminal lan Proyek";
 "Maximize Terminal" = "Gedhekake Terminal Sakabehe";
-"GPU Rendering" = "Panggambaran GPU";
 "Soft-Wrap" = "Larik Otomatis";
 "Toggle Preview" = "Tampilake/Singidake Pratinjau";
 "Increase Font Size" = "Gedhekake Aksara";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Gawa Kabeh Jendhela menyang Ngarep";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Lokal";
-"Local (%ld)" = "Lokal (%ld)";
 "Hide Terminal" = "Singidake Terminal";
 "Close" = "Tutup";
+"Local" = "Lokal";
+"Local (%ld)" = "Lokal (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Tutup sesi terminal sing isih mlaku?";

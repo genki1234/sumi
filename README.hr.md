@@ -32,7 +32,7 @@ Pokrenite agenta u ugrađenom terminalu, kliknite datoteke koje mijenja da biste
 - Zamijenite mjesta terminala i prikaza projekta (⌃⌘T) za terminal pune visine s lijeve strane. Maksimizirajte ga prečacem ⇧⌘↩.
 - Datoteke se automatski spremaju nakon stanke u tipkanju od 500 ms i prije zatvaranja. Vanjske promjene i neuspješno spremanje zadržavaju vaše izmjene u kartici, uz mogućnost spremanja kopije.
 - Zatvaranje terminala s pokrenutim naredbama traži potvrdu, uključujući poslove u pozadini i izlazak iz aplikacije. Skrivanje ploče ne prekida sesije.
-- Terminali zadano koriste Metal, uz mogućnost Iscrtavanje pomoću GPU-a u izborniku Prikaz. Pretražite izlaz prečacem ⌘F; nove kartice nasljeđuju trenutačni radni direktorij.
+- Pretražite izlaz prečacem ⌘F; nove kartice nasljeđuju trenutačni radni direktorij.
 - Shift+Enter čuva višeredni unos upita. Lijepljenje podržava višeredni tekst, datoteke i slike; slike se čuvaju kao privremeni PNG-ovi i umeću kao putanje u navodnicima.
 - Pretpregled Markdowna i HTML-a uz tekst osvježava se tijekom tipkanja (⇧⌘V ili gumbi gore desno na kartici). Markdown prikazuje cmark-gfm, isti mehanizam koji koristi GitHub: tablice, popisi zadataka, precrtavanje i automatske poveznice.
 - Traži svugdje: dvaput pritisnite Shift za neizrazito traženje bilo koje datoteke u projektu prema nazivu. Kartica Radnje (⇧⌘A) pokreće bilo koju naredbu izbornika prema nazivu, a kartica Tekst (⇧⌘F) pretražuje tekst svih datoteka projekta.
@@ -109,4 +109,4 @@ Prijave grešaka, ispravci i prijevodi su dobrodošli. Pročitajte [CONTRIBUTING
 
 ## Licenca
 
-MIT. Sumi uključuje SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) i jezični katalog GitHub Linguist (MIT); pogledajte [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi uključuje libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) i jezični katalog GitHub Linguist (MIT); pogledajte [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

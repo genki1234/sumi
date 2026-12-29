@@ -61,7 +61,6 @@
 "Terminal" = "Terminālis";
 "Swap Terminal and Project" = "Samainīt termināli un projektu";
 "Maximize Terminal" = "Maksimizēt termināli";
-"GPU Rendering" = "Atveide ar GPU";
 "Soft-Wrap" = "Rindu aplaušana";
 "Toggle Preview" = "Rādīt/paslēpt priekšskatījumu";
 "Increase Font Size" = "Palielināt fontu";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Pārvietot visus logus priekšplānā";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Lokāls";
-"Local (%ld)" = "Lokāls (%ld)";
 "Hide Terminal" = "Paslēpt termināli";
 "Close" = "Aizvērt";
+"Local" = "Lokāls";
+"Local (%ld)" = "Lokāls (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Aizvērt aktīvās termināļa sesijas?";

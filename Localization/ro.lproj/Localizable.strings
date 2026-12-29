@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Interschimbă terminalul și proiectul";
 "Maximize Terminal" = "Maximizează terminalul";
-"GPU Rendering" = "Randare GPU";
 "Soft-Wrap" = "Încadrare pe lățime";
 "Toggle Preview" = "Comută previzualizarea";
 "Increase Font Size" = "Mărește fontul";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Adu toate ferestrele în față";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Local";
-"Local (%ld)" = "Local (%ld)";
 "Hide Terminal" = "Ascunde terminalul";
 "Close" = "Închide";
+"Local" = "Local";
+"Local (%ld)" = "Local (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Închideți sesiunile de terminal active?";

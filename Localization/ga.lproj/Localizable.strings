@@ -61,7 +61,6 @@
 "Terminal" = "Teirminéal";
 "Swap Terminal and Project" = "Malartaigh suíomh an teirminéil agus an tionscadail";
 "Maximize Terminal" = "Uasmhéadaigh an teirminéal";
-"GPU Rendering" = "Rindreáil le GPU";
 "Soft-Wrap" = "Timfhilleadh línte";
 "Toggle Preview" = "Taispeáin/folaigh an réamhamharc";
 "Increase Font Size" = "Méadaigh an clómhéid";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Tabhair gach fuinneog chun tosaigh";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Áitiúil";
-"Local (%ld)" = "Áitiúil (%ld)";
 "Hide Terminal" = "Folaigh an teirminéal";
 "Close" = "Dún";
+"Local" = "Áitiúil";
+"Local (%ld)" = "Áitiúil (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "An ndúnfar na seisiúin teirminéil atá ar siúl?";

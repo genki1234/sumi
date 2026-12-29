@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Intercanvia el terminal i el projecte";
 "Maximize Terminal" = "Maximitza el terminal";
-"GPU Rendering" = "Renderització amb GPU";
 "Soft-Wrap" = "Ajusta les línies";
 "Toggle Preview" = "Mostra/amaga la previsualització";
 "Increase Font Size" = "Augmenta la mida de lletra";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Porta totes les finestres al davant";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Local";
-"Local (%ld)" = "Local (%ld)";
 "Hide Terminal" = "Amaga el terminal";
 "Close" = "Tanca";
+"Local" = "Local";
+"Local (%ld)" = "Local (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Voleu tancar les sessions de terminal actives?";

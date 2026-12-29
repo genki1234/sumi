@@ -32,7 +32,7 @@ AI 코딩 에이전트와 함께 쓰기 위해 만든 가벼운 macOS 텍스트 
 - 터미널과 프로젝트의 위치를 바꾸면(⌃⌘T) 왼쪽 전체 높이를 쓰는 터미널을 배치할 수 있습니다. ⇧⌘↩로 터미널을 최대화합니다.
 - 입력이 500 ms 동안 멈추면 파일을 자동으로 저장하며, 닫기 직전에도 저장합니다. 외부 변경이나 저장 실패가 발생해도 편집 내용은 탭에 남으며 사본으로 저장할 수 있습니다.
 - 실행 중인 명령이 있는 터미널을 닫을 때 확인을 요청합니다. 백그라운드 작업과 앱 종료도 포함합니다. 패널을 숨겨도 세션은 계속 실행됩니다.
-- 터미널은 기본적으로 Metal을 사용합니다. 보기 메뉴의 GPU 렌더링 항목으로 전환할 수 있습니다. ⌘F로 출력을 검색하며 새 탭은 현재 작업 디렉터리를 이어받습니다.
+- ⌘F로 출력을 검색하며 새 탭은 현재 작업 디렉터리를 이어받습니다.
 - Shift+Enter로 프롬프트에 여러 줄을 입력할 수 있습니다. 여러 줄 텍스트, 파일, 이미지 붙여넣기를 지원합니다. 이미지는 임시 PNG로 보관하고 따옴표로 감싼 경로를 삽입합니다.
 - Markdown과 HTML 미리보기를 텍스트 옆에 표시하고 입력에 맞춰 갱신합니다(⇧⌘V 또는 탭 오른쪽 위 버튼).
   Markdown은 GitHub가 사용하는 cmark-gfm으로 렌더링하며 표, 작업 목록, 취소선, 자동 링크를 지원합니다.
@@ -111,4 +111,4 @@ open -a Sumi path/to/project
 
 ## 라이선스
 
-MIT입니다. Sumi에는 SwiftTerm(MIT), cmark-gfm(BSD-2-Clause), Prism(MIT), GitHub Linguist 언어 카탈로그(MIT)가 포함됩니다. [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)를 참고하세요.
+MIT입니다. Sumi에는 libghostty(MIT), cmark-gfm(BSD-2-Clause), Prism(MIT), GitHub Linguist 언어 카탈로그(MIT)가 포함됩니다. [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)를 참고하세요.

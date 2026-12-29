@@ -32,7 +32,7 @@ Lakokake agen ing terminal bawaan, klik berkas sing diowahi kanggo mbukak, lan w
 - Ijolake terminal lan wit proyek (⌃⌘T) supaya terminal sakdhuwure jendhela ana ing kiwa. Gedhekake terminal sakabehe nganggo ⇧⌘↩.
 - Berkas disimpen otomatis sawise leren ngetik 500 ms lan sadurunge ditutup. Owahan saka njaba lan gagal nyimpen njaga suntingan sampeyan ing tab, kanthi pilihan nyimpen salinan.
 - Nutup terminal sing isih nglakokake printah mbutuhake konfirmasi, kalebu tugas latar mburi lan nalika metu saka aplikasi. Ndhelikake panel tetep njaga sesi mlaku.
-- Terminal nggunakake Metal minangka gawan, kanthi saklar Panggambaran GPU ing Tampilan. Goleki output nganggo ⌘F; tab anyar marisi direktori kerja saiki.
+- Goleki output nganggo ⌘F; tab anyar marisi direktori kerja saiki.
 - Shift+Enter njaga input prompt pirang-pirang larik. Tempel ndhukung teks pirang-pirang larik, berkas, lan gambar; gambar disimpen dadi PNG sauntara lan dilebokake minangka path ing tandha petik.
 - Pratinjau Markdown lan HTML ing jejere teks dianyari nalika ngetik (⇧⌘V utawa tombol ing pojok tengen ndhuwur tab). Markdown ditampilake nganggo cmark-gfm, piranti sing digunakake GitHub: tabel, dhaptar tugas, teks dicoret, lan pranala otomatis.
 - Goleki ing Endi Wae: pencet Shift kaping pindho kanggo nemokake berkas apa wae ing proyek nganggo telusuran jeneng sing ora kudu pas. Tab Tindakan (⇧⌘A) nglakokake printah menu apa wae miturut jenenge, lan tab Teks (⇧⌘F) nggoleki teks ing saben berkas proyek.
@@ -109,4 +109,4 @@ Laporan bug, dandan, lan terjemahan ditampa. Waca [CONTRIBUTING.md](CONTRIBUTING
 
 ## Lisensi
 
-MIT. Sumi ngemot SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT), lan katalog basa GitHub Linguist (MIT); deleng [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi ngemot libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT), lan katalog basa GitHub Linguist (MIT); deleng [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

@@ -61,7 +61,6 @@
 "Terminal" = "Pääte";
 "Swap Terminal and Project" = "Vaihda päätteen ja projektin paikkoja";
 "Maximize Terminal" = "Suurenna pääte";
-"GPU Rendering" = "GPU-piirto";
 "Soft-Wrap" = "Rivitä ikkunan leveyteen";
 "Toggle Preview" = "Vaihda esikatselun näkyvyyttä";
 "Increase Font Size" = "Suurenna tekstikokoa";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Tuo kaikki etualalle";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Paikallinen";
-"Local (%ld)" = "Paikallinen (%ld)";
 "Hide Terminal" = "Kätke pääte";
 "Close" = "Sulje";
+"Local" = "Paikallinen";
+"Local (%ld)" = "Paikallinen (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Suljetaanko käynnissä olevat pääteistunnot?";

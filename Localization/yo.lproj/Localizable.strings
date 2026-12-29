@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Pààrọ̀ ipò terminal àti iṣẹ́ àkànṣe";
 "Maximize Terminal" = "Mú terminal tóbi";
-"GPU Rendering" = "Yíya àwòrán pẹ̀lú GPU";
 "Soft-Wrap" = "Yí àwọn ìlà padà sí ìbú ìwò";
 "Toggle Preview" = "Fi àwòtẹ́lẹ̀ hàn tàbí pamọ́";
 "Increase Font Size" = "Mú ìwọ̀n lẹ́tà pọ̀ sí i";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Mú gbogbo fèrèsé wá síwájú";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Lórí ẹ̀rọ yìí";
-"Local (%ld)" = "Lórí ẹ̀rọ yìí (%ld)";
 "Hide Terminal" = "Fi terminal pamọ́";
 "Close" = "Ti";
+"Local" = "Lórí ẹ̀rọ yìí";
+"Local (%ld)" = "Lórí ẹ̀rọ yìí (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Ṣé kí a ti àwọn àkókò terminal tó ń ṣiṣẹ́?";

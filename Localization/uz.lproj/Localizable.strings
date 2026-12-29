@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Terminal va loyiha o‘rnini almashtirish";
 "Maximize Terminal" = "Terminalni kattalashtirish";
-"GPU Rendering" = "GPU orqali chizish";
 "Soft-Wrap" = "Satrlarni eniga moslash";
 "Toggle Preview" = "Oldindan ko‘rishni ochish yoki yashirish";
 "Increase Font Size" = "Shriftni kattalashtirish";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Barcha oynalarni oldinga chiqarish";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Mahalliy";
-"Local (%ld)" = "Mahalliy (%ld)";
 "Hide Terminal" = "Terminalni yashirish";
 "Close" = "Yopish";
+"Local" = "Mahalliy";
+"Local (%ld)" = "Mahalliy (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Ishlayotgan terminal seanslari yopilsinmi?";

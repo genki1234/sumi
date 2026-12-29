@@ -61,7 +61,6 @@
 "Terminal" = "Kāpeka";
 "Swap Terminal and Project" = "Whakawhitia te Kāpeka me te Kaupapa";
 "Maximize Terminal" = "Whakarahi Mōrahi i te Kāpeka";
-"GPU Rendering" = "Tā Pikitia mā te GPU";
 "Soft-Wrap" = "Tākai Rārangi";
 "Toggle Preview" = "Whakaatu/Huna Arokite";
 "Increase Font Size" = "Whakanuia te Momotuhi";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Kawea Mai ngā Matapihi Katoa ki Mua";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Paetata";
-"Local (%ld)" = "Paetata (%ld)";
 "Hide Terminal" = "Hunaia te Kāpeka";
 "Close" = "Kati";
+"Local" = "Paetata";
+"Local (%ld)" = "Paetata (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Katia ngā wātū kāpeka e haere ana?";

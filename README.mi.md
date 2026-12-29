@@ -32,7 +32,7 @@ Whakahaerehia tō māngai ki te kāpeka kua whakaurua, pāwhiria ngā kōnae ka 
 - Whakawhitia te kāpeka me te rākau kaupapa (⌃⌘T) kia whiwhi kāpeka teitei katoa ki mauī. Whakanuia ki te mōrahi mā te ⇧⌘↩.
 - Ka tiakina aunoatia ngā kōnae i muri i te whakatā patopato 500 ms, ā, i mua i te kati. Ina rerekē i waho, ina rahua rānei te tiaki, ka mau tonu āu whakarerekētanga ki te ripa, me te kōwhiringa tiaki tārua.
 - Ka tono whakaū i te katinga o te kāpeka e whakahaere tonu ana i ngā tono, tae atu ki ngā mahi papamuri me te whakamutu i te taupānga. Ka haere tonu ngā wātū ina hunaia te paewhiri.
-- Ka whakamahi ngā kāpeka i te Metal hei taunoa, ā, he pana Tā Pikitia mā te GPU kei Tirohanga. Rapua te putanga mā te ⌘F; ka riro i ngā ripa hou te kōpaki mahi o nāianei.
+- Rapua te putanga mā te ⌘F; ka riro i ngā ripa hou te kōpaki mahi o nāianei.
 - Ka pupuri a Shift+Enter i te tāuru tohutohu rārangi maha. Ka taea te whakapiri kuputuhi rārangi maha, kōnae me ngā atahanga; ka puritia ngā atahanga hei PNG rangitahi, ā, ka whakaurua hei ara i roto i ngā tohukī.
 - Kei te taha o te kuputuhi te arokite Markdown me HTML, ka whakahōutia i a koe e patopato ana (⇧⌘V, ngā pātene rānei kei runga matau o te ripa). Ka whakaaturia te Markdown mā te cmark-gfm, te pūrere a GitHub: ripanga, rārangi mahi, kuputuhi kua tāraitia, me ngā hononga aunoa.
 - Rapu i Ngā Wāhi Katoa: pēhia te Shift kia rua hei kimi i tētahi kōnae o te kaupapa mā te rapu ingoa āhua ōrite. Mā tōna ripa Hohenga (⇧⌘A) e whakahaere tētahi whakahau tahua mā tōna ingoa, ā, mā tōna ripa Kuputuhi (⇧⌘F) e rapu te kuputuhi o ia kōnae o te kaupapa.
@@ -109,4 +109,4 @@ E manakohia ana ngā pūrongo hapa, whakatikanga me ngā whakamāoritanga. Pānu
 
 ## Raihana
 
-MIT. Kei roto i a Sumi a SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) me te rārangi reo GitHub Linguist (MIT); tirohia [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Kei roto i a Sumi a libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) me te rārangi reo GitHub Linguist (MIT); tirohia [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

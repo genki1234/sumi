@@ -32,7 +32,7 @@ Palaidiet aģentu iebūvētajā terminālī, klikšķiniet uz tā mainītajiem f
 - Samainiet termināli un projekta koku (⌃⌘T), lai pa kreisi iegūtu termināli visā augstumā. Maksimizējiet termināli ar ⇧⌘↩.
 - Faili tiek automātiski saglabāti pēc 500 ms rakstīšanas pauzes un pirms aizvēršanas. Ārēju izmaiņu vai saglabāšanas kļūmes gadījumā labojumi paliek cilnē, un var saglabāt kopiju.
 - Aizverot termināli ar aktīvām komandām, tiek prasīts apstiprinājums, arī fona uzdevumiem un izejot no lietotnes. Paslēpjot paneli, sesijas turpina darboties.
-- Termināļi pēc noklusējuma izmanto Metal; izvēlnē Skats ir slēdzis Atveide ar GPU. Meklējiet izvadē ar ⌘F; jaunās cilnes pārņem pašreizējo darba direktoriju.
+- Meklējiet izvadē ar ⌘F; jaunās cilnes pārņem pašreizējo darba direktoriju.
 - Shift+Enter saglabā vairākrindu uzvednes ievadi. Var ielīmēt vairākrindu tekstu, failus un attēlus; attēli tiek glabāti kā pagaidu PNG un ievietoti kā pēdiņās ietverti ceļi.
 - Markdown un HTML priekšskatījums blakus tekstam atjauninās rakstīšanas laikā (⇧⌘V vai pogas cilnes augšējā labajā stūrī). Markdown attēlo cmark-gfm, ko izmanto arī GitHub: tabulas, uzdevumu saraksti, pārsvītrojums un automātiskās saites.
 - Meklēt visur: divreiz nospiediet Shift, lai atrastu jebkuru projekta failu ar aptuvenu nosaukuma atbilstību. Cilne Darbības (⇧⌘A) palaiž jebkuru izvēlnes komandu pēc nosaukuma, bet cilne Teksts (⇧⌘F) meklē visu projekta failu tekstā.
@@ -109,4 +109,4 @@ Gaidām kļūdu ziņojumus, labojumus un tulkojumus. Lasiet [CONTRIBUTING.md](CO
 
 ## Licence
 
-MIT. Sumi ietver SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) un GitHub Linguist valodu katalogu (MIT); skatiet [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi ietver libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) un GitHub Linguist valodu katalogu (MIT); skatiet [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Isweydaari terminalka iyo mashruuca";
 "Maximize Terminal" = "Weynee terminalka";
-"GPU Rendering" = "Sawir ku samaynta GPU";
 "Soft-Wrap" = "Xariiqyada ku laab ballaca";
 "Toggle Preview" = "Muuji ama qari hordhaca";
 "Increase Font Size" = "Weynee farta";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Daaqadaha oo dhan hore keen";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Gudaha kombiyuutarkan";
-"Local (%ld)" = "Gudaha kombiyuutarkan (%ld)";
 "Hide Terminal" = "Qari terminalka";
 "Close" = "Xir";
+"Local" = "Gudaha kombiyuutarkan";
+"Local (%ld)" = "Gudaha kombiyuutarkan (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Ma la xiraa fadhiyada terminalka ee socda?";

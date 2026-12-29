@@ -61,7 +61,6 @@
 "Terminal" = "ტერმინალი";
 "Swap Terminal and Project" = "ტერმინალისა და პროექტის ადგილების გაცვლა";
 "Maximize Terminal" = "ტერმინალის გაშლა";
-"GPU Rendering" = "GPU-ით გამოსახვა";
 "Soft-Wrap" = "სტრიქონების გადატანა";
 "Toggle Preview" = "წინასწარი ხედის ჩვენება/დამალვა";
 "Increase Font Size" = "შრიფტის გადიდება";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "ყველა ფანჯრის წინ გამოტანა";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "ლოკალური";
-"Local (%ld)" = "ლოკალური (%ld)";
 "Hide Terminal" = "ტერმინალის დამალვა";
 "Close" = "დახურვა";
+"Local" = "ლოკალური";
+"Local (%ld)" = "ლოკალური (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "დაიხუროს ტერმინალის აქტიური სესიები?";

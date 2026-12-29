@@ -32,7 +32,7 @@ Voer je agent uit in de ingebouwde terminal, klik op de bestanden die hij wijzig
 - Verwissel de terminal en de projectweergave (⌃⌘T) om links een terminal over de volledige hoogte te krijgen. Maximaliseer de terminal met ⇧⌘↩.
 - Bestanden worden automatisch bewaard na een typepauze van 500 ms en vóór het sluiten. Bij externe wijzigingen of fouten tijdens het bewaren blijven je bewerkingen in de tab staan en kun je een kopie bewaren.
 - Voor het sluiten van een terminal met actieve opdrachten wordt om bevestiging gevraagd, ook bij achtergrondtaken en het afsluiten van de app. Het verbergen van het paneel laat sessies doorlopen.
-- Terminals gebruiken standaard Metal, met een optie GPU-weergave in het menu Weergave. Doorzoek de uitvoer met ⌘F; nieuwe tabs nemen de huidige werkmap over.
+- Doorzoek de uitvoer met ⌘F; nieuwe tabs nemen de huidige werkmap over.
 - Shift+Enter maakt invoer van meerdere regels in de prompt mogelijk. Plakken ondersteunt tekst met meerdere regels, bestanden en afbeeldingen; afbeeldingen worden als tijdelijke PNG-bestanden bewaard en hun paden worden tussen aanhalingstekens ingevoegd.
 - Voorvertoningen van Markdown en HTML verschijnen naast de tekst en worden tijdens het typen bijgewerkt (⇧⌘V of de knoppen rechtsboven in de tab).
   Markdown wordt weergegeven met cmark-gfm, de renderer die GitHub gebruikt, met tabellen, takenlijsten, doorhalingen en automatische links.
@@ -111,4 +111,4 @@ Foutmeldingen, verbeteringen en vertalingen zijn welkom. Lees [CONTRIBUTING.md](
 
 ## Licentie
 
-MIT. Sumi bevat SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) en de talencatalogus van GitHub Linguist (MIT); zie [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi bevat libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) en de talencatalogus van GitHub Linguist (MIT); zie [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

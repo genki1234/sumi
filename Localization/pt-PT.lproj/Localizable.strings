@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Trocar terminal e projeto";
 "Maximize Terminal" = "Maximizar terminal";
-"GPU Rendering" = "Renderização por GPU";
 "Soft-Wrap" = "Ajustar linhas à janela";
 "Toggle Preview" = "Alternar pré-visualização";
 "Increase Font Size" = "Aumentar tamanho da letra";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Trazer tudo para a frente";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Local";
-"Local (%ld)" = "Local (%ld)";
 "Hide Terminal" = "Ocultar terminal";
 "Close" = "Fechar";
+"Local" = "Local";
+"Local (%ld)" = "Local (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Fechar as sessões de terminal em execução?";

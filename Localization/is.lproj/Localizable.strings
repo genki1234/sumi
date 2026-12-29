@@ -61,7 +61,6 @@
 "Terminal" = "Skjáhermir";
 "Swap Terminal and Project" = "Víxla skjáhermi og verkefni";
 "Maximize Terminal" = "Hámarka skjáhermi";
-"GPU Rendering" = "GPU-teikning";
 "Soft-Wrap" = "Línuskipting á skjá";
 "Toggle Preview" = "Sýna/fela forskoðun";
 "Increase Font Size" = "Stækka letur";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Færa alla glugga fremst";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Staðbundið";
-"Local (%ld)" = "Staðbundið (%ld)";
 "Hide Terminal" = "Fela skjáhermi";
 "Close" = "Loka";
+"Local" = "Staðbundið";
+"Local (%ld)" = "Staðbundið (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Loka virkum skjáhermislotum?";

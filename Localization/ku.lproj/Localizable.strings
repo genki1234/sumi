@@ -61,7 +61,6 @@
 "Terminal" = "Termînal";
 "Swap Terminal and Project" = "Cihê Termînal û Projeyê Biguherîne";
 "Maximize Terminal" = "Termînalê Herî Mezin Bike";
-"GPU Rendering" = "Xêzkirina bi GPU";
 "Soft-Wrap" = "Pêçana Rêzan";
 "Toggle Preview" = "Pêşdîtinê Nîşan Bide/Veşêre";
 "Increase Font Size" = "Tîpan Mezin Bike";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Hemû Paceyan Bîne Pêş";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Herêmî";
-"Local (%ld)" = "Herêmî (%ld)";
 "Hide Terminal" = "Termînalê Veşêre";
 "Close" = "Bigire";
+"Local" = "Herêmî";
+"Local (%ld)" = "Herêmî (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Danişînên termînalê yên çalak bên girtin?";

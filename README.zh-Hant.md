@@ -32,7 +32,7 @@
 - 交換終端機與專案的位置（⌃⌘T），即可在左側配置佔滿整個高度的終端機。使用 ⇧⌘↩ 將終端機最大化。
 - 停止輸入 500 ms 後，以及關閉檔案前，會自動儲存。遇到外部變更或儲存失敗時，編輯內容仍保留於分頁中，並可儲存副本。
 - 關閉仍有指令執行中的終端機時會要求確認，背景工作和結束應用程式時也包含在內。隱藏面板會讓工作階段繼續執行。
-- 終端機預設使用 Metal，可透過「顯示」選單的「GPU 繪製」切換。使用 ⌘F 搜尋輸出；新分頁會沿用目前的工作目錄。
+- 使用 ⌘F 搜尋輸出；新分頁會沿用目前的工作目錄。
 - Shift+Enter 支援在提示輸入中換行。可貼上多行文字、檔案及圖片；圖片會保留為暫存 PNG，並插入加上引號的檔案路徑。
 - Markdown 和 HTML 預覽會顯示在文字旁，隨輸入即時更新（⇧⌘V 或分頁右上角的按鈕）。
   Markdown 使用 GitHub 採用的 cmark-gfm 繪製，支援表格、工作清單、刪除線和自動連結。
@@ -111,4 +111,4 @@ open -a Sumi path/to/project
 
 ## 授權條款
 
-MIT。Sumi 包含 SwiftTerm（MIT）、cmark-gfm（BSD-2-Clause）、Prism（MIT）及 GitHub Linguist 語言目錄（MIT）；請參閱 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+MIT。Sumi 包含 libghostty（MIT）、cmark-gfm（BSD-2-Clause）、Prism（MIT）及 GitHub Linguist 語言目錄（MIT）；請參閱 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

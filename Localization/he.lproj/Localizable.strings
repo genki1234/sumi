@@ -61,7 +61,6 @@
 "Terminal" = "מסוף";
 "Swap Terminal and Project" = "החלף את מיקומי המסוף והפרויקט";
 "Maximize Terminal" = "הגדל את המסוף";
-"GPU Rendering" = "ציור באמצעות GPU";
 "Soft-Wrap" = "גלישת שורות";
 "Toggle Preview" = "הצג/הסתר תצוגה מקדימה";
 "Increase Font Size" = "הגדל גופן";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "הבא את כל החלונות לחזית";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "מקומי";
-"Local (%ld)" = "מקומי (%ld)";
 "Hide Terminal" = "הסתר את המסוף";
 "Close" = "סגור";
+"Local" = "מקומי";
+"Local (%ld)" = "מקומי (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "לסגור את הפעלות המסוף הפעילות?";

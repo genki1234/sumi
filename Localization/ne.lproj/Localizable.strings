@@ -61,7 +61,6 @@
 "Terminal" = "टर्मिनल";
 "Swap Terminal and Project" = "टर्मिनल र परियोजनाको स्थान साट्नुहोस्";
 "Maximize Terminal" = "टर्मिनल अधिकतम पार्नुहोस्";
-"GPU Rendering" = "GPU रेन्डरिङ";
 "Soft-Wrap" = "पङ्क्ति बेर्नुहोस्";
 "Toggle Preview" = "पूर्वावलोकन देखाउनुहोस्/लुकाउनुहोस्";
 "Increase Font Size" = "अक्षरको आकार बढाउनुहोस्";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "सबै विन्डो अगाडि ल्याउनुहोस्";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "स्थानीय";
-"Local (%ld)" = "स्थानीय (%ld)";
 "Hide Terminal" = "टर्मिनल लुकाउनुहोस्";
 "Close" = "बन्द गर्नुहोस्";
+"Local" = "स्थानीय";
+"Local (%ld)" = "स्थानीय (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "चलिरहेका टर्मिनल सत्रहरू बन्द गर्ने?";

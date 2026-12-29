@@ -150,20 +150,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuItemValidation {
         projects.forEach { $0.applyFontSize() }
     }
 
-    @objc func toggleTerminalGPU(_ sender: Any?) {
-        Preferences.terminalGPU.toggle()
-        projects.forEach { $0.console.applyGPUSetting() }
-    }
-
     @objc func toggleSoftWrap(_ sender: Any?) {
         Preferences.softWrap.toggle()
         projects.forEach { $0.editorArea.applyWrap() }
     }
 
     func validateMenuItem(_ menuItem: NSMenuItem) -> Bool {
-        if menuItem.action == #selector(toggleTerminalGPU(_:)) {
-            menuItem.state = Preferences.terminalGPU ? .on : .off
-        }
         if menuItem.action == #selector(toggleSoftWrap(_:)) {
             menuItem.state = Preferences.softWrap ? .on : .off
         }

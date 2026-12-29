@@ -32,7 +32,7 @@ Esegui il tuo agente nel terminale integrato, fai clic sui file che modifica per
 - Scambia il terminale e l'albero del progetto (⌃⌘T) per avere un terminale a tutta altezza a sinistra. Ingrandiscilo con ⇧⌘↩.
 - I file vengono salvati automaticamente dopo una pausa di digitazione di 500 ms e prima della chiusura. In caso di modifiche esterne o errori di salvataggio, le tue modifiche restano nella scheda, con la possibilità di salvare una copia.
 - La chiusura di un terminale con comandi in esecuzione richiede conferma, anche per i processi in background e all'uscita dall'applicazione. Nascondere il pannello mantiene attive le sessioni.
-- I terminali usano Metal per impostazione predefinita, con l'opzione Rendering GPU nel menu Vista. Cerca nell'output con ⌘F; le nuove schede ereditano la directory di lavoro corrente.
+- Cerca nell'output con ⌘F; le nuove schede ereditano la directory di lavoro corrente.
 - Shift+Enter conserva l'immissione di prompt su più righe. È possibile incollare testo su più righe, file e immagini; le immagini vengono mantenute come PNG temporanei e inserite come percorsi tra virgolette.
 - L'anteprima Markdown e HTML accanto al testo si aggiorna mentre scrivi (⇧⌘V o i pulsanti in alto a destra nella scheda). Markdown è visualizzato con cmark-gfm, il motore usato da GitHub: tabelle, elenchi di attività, testo barrato e collegamenti automatici.
 - Cerca ovunque: premi Shift due volte per trovare qualsiasi file del progetto con una ricerca approssimativa del nome. La scheda Azioni (⇧⌘A) esegue qualsiasi comando dei menu per nome e la scheda Testo (⇧⌘F) cerca nel testo di tutti i file del progetto.
@@ -109,4 +109,4 @@ Segnalazioni di bug, correzioni e traduzioni sono benvenute. Leggi [CONTRIBUTING
 
 ## Licenza
 
-MIT. Sumi include SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) e il catalogo dei linguaggi GitHub Linguist (MIT); vedi [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi include libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) e il catalogo dei linguaggi GitHub Linguist (MIT); vedi [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

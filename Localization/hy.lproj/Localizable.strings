@@ -61,7 +61,6 @@
 "Terminal" = "Տերմինալ";
 "Swap Terminal and Project" = "Փոխանակել տերմինալն ու նախագիծը";
 "Maximize Terminal" = "Առավելացնել տերմինալը";
-"GPU Rendering" = "Արտապատկերում GPU-ով";
 "Soft-Wrap" = "Տողերի փաթաթում";
 "Toggle Preview" = "Միացնել կամ անջատել նախադիտումը";
 "Increase Font Size" = "Մեծացնել տառաչափը";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Բոլոր պատուհանները բերել առաջ";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Տեղային";
-"Local (%ld)" = "Տեղային (%ld)";
 "Hide Terminal" = "Թաքցնել տերմինալը";
 "Close" = "Փակել";
+"Local" = "Տեղային";
+"Local (%ld)" = "Տեղային (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Փակե՞լ տերմինալի գործող աշխատաշրջանները։";

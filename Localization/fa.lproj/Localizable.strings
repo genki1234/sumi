@@ -61,7 +61,6 @@
 "Terminal" = "ترمینال";
 "Swap Terminal and Project" = "جابه‌جایی جای ترمینال و پروژه";
 "Maximize Terminal" = "بزرگ کردن ترمینال";
-"GPU Rendering" = "رسم با GPU";
 "Soft-Wrap" = "شکستن نمایشی سطرها";
 "Toggle Preview" = "نمایش/پنهان کردن پیش‌نمایش";
 "Increase Font Size" = "افزایش اندازهٔ قلم";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "آوردن همهٔ پنجره‌ها به جلو";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "محلی";
-"Local (%ld)" = "محلی (%ld)";
 "Hide Terminal" = "پنهان کردن ترمینال";
 "Close" = "بستن";
+"Local" = "محلی";
+"Local (%ld)" = "محلی (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "نشست‌های در حال اجرای ترمینال بسته شوند؟";

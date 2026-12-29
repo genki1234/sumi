@@ -61,7 +61,6 @@
 "Terminal" = "טערמינאַל";
 "Swap Terminal and Project" = "אויסטוישן די ערטער פֿון טערמינאַל און פּראָיעקט";
 "Maximize Terminal" = "פֿאַרגרעסערן טערמינאַל";
-"GPU Rendering" = "צייכענען מיט GPU";
 "Soft-Wrap" = "אײַנברעכן שורות לויט דער ברייט";
 "Toggle Preview" = "ווײַזן אָדער באַהאַלטן פֿאָרויסווײַז";
 "Increase Font Size" = "פֿאַרגרעסערן שריפֿט";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "ברענגען אַלע פֿענצטער פֿאָרויס";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "לאָקאַל";
-"Local (%ld)" = "לאָקאַל (%ld)";
 "Hide Terminal" = "באַהאַלטן טערמינאַל";
 "Close" = "פֿאַרמאַכן";
+"Local" = "לאָקאַל";
+"Local (%ld)" = "לאָקאַל (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "פֿאַרמאַכן אַקטיווע טערמינאַל־סעסיעס?";

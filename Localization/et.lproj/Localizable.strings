@@ -61,7 +61,6 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Vaheta terminali ja projekti kohad";
 "Maximize Terminal" = "Maksimeeri terminal";
-"GPU Rendering" = "GPU-ga renderdamine";
 "Soft-Wrap" = "Reamurdmine";
 "Toggle Preview" = "Näita/peida eelvaade";
 "Increase Font Size" = "Suurenda kirja";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Too kõik aknad ette";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Kohalik";
-"Local (%ld)" = "Kohalik (%ld)";
 "Hide Terminal" = "Peida terminal";
 "Close" = "Sulge";
+"Local" = "Kohalik";
+"Local (%ld)" = "Kohalik (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Kas sulgeda töötavad terminaliseansid?";

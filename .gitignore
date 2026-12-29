@@ -1,6 +1,9 @@
 .build/
 build/
 .swiftpm/
+vendor/
+.tools/
+Frameworks/
 *.xcodeproj/
 xcuserdata/
 .DS_Store

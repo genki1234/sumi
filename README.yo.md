@@ -32,7 +32,7 @@ Olóòtú ọ̀rọ̀ macOS tí kò wuwo, tí a dá láti ṣiṣẹ́ pọ̀ p�
 - Pààrọ̀ ipò terminal àti ìwò iṣẹ́ àkànṣe (⌃⌘T) láti fi terminal tó gba gbogbo gíga sí òsì. Mú terminal tóbi pẹ̀lú ⇧⌘↩.
 - Fáìlì máa ń fi ara rẹ̀ pamọ́ lẹ́yìn ìsinmi títẹ̀ fún 500 ms àti kí a tó tì í. Tí ìyípadà láti òde tàbí ìkùnà fífipamọ́ bá ṣẹlẹ̀, àtúnṣe rẹ á wà nínú táàbù, ó sì ṣeé fi ẹ̀dà kan pamọ́.
 - Títí terminal tí àṣẹ ṣì ń ṣiṣẹ́ nínú rẹ ń béèrè ìmúdájú, pẹ̀lú iṣẹ́ abẹ́lẹ̀ àti jíjáde kúrò nínú ohun èlò. Fífi pánẹ́ẹ̀lì pamọ́ kò dá àwọn àkókò iṣẹ́ dúró.
-- Terminal ń lo Metal ní àiyipada; bọ́tìnì yíya àwòrán pẹ̀lú GPU wà nínú Ìwò. Wá nínú èsì pẹ̀lú ⌘F; táàbù tuntun gba fódà iṣẹ́ tó ń lò lọ́wọ́.
+- Wá nínú èsì pẹ̀lú ⌘F; táàbù tuntun gba fódà iṣẹ́ tó ń lò lọ́wọ́.
 - Shift+Enter pa ìbéèrè olópọ̀ ìlà mọ́. A lè lẹ ọ̀rọ̀ olópọ̀ ìlà, fáìlì àti àwòrán mọ́; àwòrán wà gẹ́gẹ́ bí PNG fún ìgbà díẹ̀, a sì fi ọ̀nà wọn sínú àmì àyọlò.
 - Àwòtẹ́lẹ̀ Markdown àti HTML wà lẹ́gbẹ̀ẹ́ ọ̀rọ̀, ó sì ń yí padà bí o ṣe ń tẹ̀ (⇧⌘V tàbí bọ́tìnì ní òkè ọ̀tún táàbù). Markdown ń lo cmark-gfm tí GitHub ń lò: tábìlì, àtòjọ iṣẹ́, ọ̀rọ̀ tí a la ìlà lé àti ìjápọ̀ aládàáṣiṣẹ́.
 - Wá níbi gbogbo: tẹ Shift lẹ́ẹ̀mejì láti rí fáìlì èyíkéyìí nínú iṣẹ́ àkànṣe nípa orúkọ tó fẹ́rẹ̀ẹ́ bá mu. Táàbù Àwọn ìgbésẹ̀ rẹ̀ (⇧⌘A) ń ṣiṣẹ́ àṣẹ àkójọ èyíkéyìí nípa orúkọ rẹ̀, táàbù Ọ̀rọ̀ rẹ̀ (⇧⌘F) sì ń wá ọ̀rọ̀ inú gbogbo fáìlì iṣẹ́ àkànṣe.
@@ -109,4 +109,4 @@ A gba ìròyìn àṣìṣe, àtúnṣe àti ìtumọ̀. Ka [CONTRIBUTING.md](CO
 
 ## Ìwé àṣẹ
 
-MIT. Sumi ní SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) àti àkójọ èdè GitHub Linguist (MIT); wo [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi ní libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) àti àkójọ èdè GitHub Linguist (MIT); wo [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

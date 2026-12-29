@@ -32,7 +32,7 @@ Ajanê xwe di termînala hundirîn de bimeşîne, ji bo vekirinê li pelên ku e
 - Cihê termînal û dara projeyê biguherîne (⌃⌘T) da termînalek bi bilindahiya tevahî li çepê hebe. Bi ⇧⌘↩ termînalê herî mezin bike.
 - Pel piştî rawestana nivîsandinê ya 500 ms û berî girtinê bixweber tên tomarkirin. Guherînên derve û têkçûna tomarkirinê sererastkirinên te di hilpekînê de dihêlin; tu dikarî kopiyekê tomar bikî.
 - Girtina termînalekê ku ferman tê de dimeşin erêkirinê dixwaze; karên paşperdeyê û derketina ji sepanê jî tê de ne. Veşartina panelê danişînan nawestîne.
-- Termînal bi bingehîn Metal bi kar tînin, bi guheroka Xêzkirina bi GPU di Dîtin de. Bi ⌘F di derketinê de bigere; hilpekînên nû peldanka xebatê ya heyî werdigirin.
+- Bi ⌘F di derketinê de bigere; hilpekînên nû peldanka xebatê ya heyî werdigirin.
 - Shift+Enter têketina daxwaza pirrêzî diparêze. Pêvekirin nivîsa pirrêzî, pel û wêneyan piştgirî dike; wêne wek PNG-yên demkî tên parastin û wek riyên di nav nîşaneyên jêgirtinê de tên têxistin.
 - Pêşdîtina Markdown û HTML li kêleka nivîsê dema nivîsandinê nû dibe (⇧⌘V an bişkojkên li jorê rastê yên hilpekînê). Markdown bi cmark-gfm tê pêşkêşkirin, amûra ku GitHub bi kar tîne: tablo, lîsteyên peywiran, nivîsa xêzkirî û girêdanên bixweber.
 - Li Her Derê Bigere: du caran Shift bitikîne da her pelekê di projeyê de bi lêgerîna navê ya nêzîk bibînî. Hilpekîna wê ya Çalakî (⇧⌘A) her fermana menuyê bi navê wê dimeşîne, û hilpekîna Nivîs (⇧⌘F) di nivîsa hemû pelên projeyê de digere.
@@ -109,4 +109,4 @@ Raporên çewtiyan, sererastkirin û werger tên pêşwazîkirin. [CONTRIBUTING.
 
 ## Lîsans
 
-MIT. Sumi SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) û kataloga zimanan a GitHub Linguist (MIT) dihewîne; binêre [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) û kataloga zimanan a GitHub Linguist (MIT) dihewîne; binêre [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

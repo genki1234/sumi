@@ -32,7 +32,7 @@ Rulați agentul în terminalul integrat, faceți clic pe fișierele pe care le m
 - Interschimbați terminalul și panoul proiectului (⌃⌘T) pentru un terminal pe toată înălțimea în stânga. Maximizați terminalul cu ⇧⌘↩.
 - Fișierele se salvează automat după o pauză de tastare de 500 ms și înainte de închidere. La modificări externe sau erori de salvare, editările rămân în filă, cu opțiunea de a salva o copie.
 - Închiderea unui terminal cu comenzi active cere confirmare, inclusiv pentru sarcini în fundal și la ieșirea din aplicație. Ascunderea panoului lasă sesiunile active.
-- Terminalele folosesc implicit Metal; comutatorul Randare GPU este în meniul Vizualizare. Căutați în ieșire cu ⌘F; filele noi moștenesc directorul de lucru curent.
+- Căutați în ieșire cu ⌘F; filele noi moștenesc directorul de lucru curent.
 - Shift+Enter păstrează introducerea prompturilor pe mai multe linii. Se pot lipi texte pe mai multe linii, fișiere și imagini; imaginile sunt păstrate ca PNG-uri temporare, iar căile lor sunt inserate între ghilimele.
 - Previzualizarea Markdown și HTML apare lângă text și se actualizează în timpul tastării (⇧⌘V sau butoanele din dreapta sus a filei). Markdown este randat cu cmark-gfm, motorul folosit de GitHub: tabele, liste de sarcini, text tăiat și linkuri automate.
 - Caută peste tot: apăsați Shift de două ori pentru a găsi orice fișier din proiect prin potrivire aproximativă a numelui. Fila Acțiuni (⇧⌘A) rulează orice comandă din meniu după nume, iar fila Text (⇧⌘F) caută în textul tuturor fișierelor din proiect.
@@ -109,4 +109,4 @@ Sunt binevenite rapoartele de erori, corecțiile și traducerile. Citiți [CONTR
 
 ## Licență
 
-MIT. Sumi include SwiftTerm (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) și catalogul de limbaje GitHub Linguist (MIT); vedeți [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT. Sumi include libghostty (MIT), cmark-gfm (BSD-2-Clause), Prism (MIT) și catalogul de limbaje GitHub Linguist (MIT); vedeți [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

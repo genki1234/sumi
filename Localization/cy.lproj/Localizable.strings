@@ -61,7 +61,6 @@
 "Terminal" = "Terfynell";
 "Swap Terminal and Project" = "Cyfnewid y derfynell a'r prosiect";
 "Maximize Terminal" = "Ehangu'r derfynell";
-"GPU Rendering" = "Rendro â GPU";
 "Soft-Wrap" = "Amlapio llinellau";
 "Toggle Preview" = "Dangos/cuddio'r rhagolwg";
 "Increase Font Size" = "Cynyddu maint y ffont";
@@ -82,10 +81,10 @@
 "Bring All to Front" = "Dod â phob ffenestr i'r blaen";
 
 /* Sources/Sumi/Console/ConsoleViewController.swift */
-"Local" = "Lleol";
-"Local (%ld)" = "Lleol (%ld)";
 "Hide Terminal" = "Cuddio'r derfynell";
 "Close" = "Cau";
+"Local" = "Lleol";
+"Local (%ld)" = "Lleol (%ld)";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Cau'r sesiynau terfynell sy'n rhedeg?";
