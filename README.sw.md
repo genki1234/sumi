@@ -33,6 +33,7 @@ Endesha wakala wako katika terminal iliyojumuishwa, bofya faili anazobadilisha i
 - Faili huhifadhiwa kiotomatiki baada ya pumziko la kuandika la 500 ms na kabla ya kufungwa. Mabadiliko ya nje au kushindwa kuhifadhi huacha mabadiliko yako kwenye kichupo, ukiwa na chaguo la kuhifadhi nakala.
 - Kufunga terminal yenye amri zinazoendelea huomba uthibitisho, ikiwemo kazi za nyuma na kuondoka kwenye programu. Kuficha paneli huacha vipindi vikiendelea.
 - Tafuta katika matokeo kwa ⌘F; vichupo vipya hurithi folda ya kazi ya sasa.
+- Kila kichupo cha terminali huonyesha kama wakala wake wa AI anafanya kazi au anakusubiri, na kiasi cha kumbukumbu anachotumia. Laza mawakala wasio na kazi ili kuachilia kumbukumbu hiyo; kuchagua kichupo hufungua tena mazungumzo yaleyale. Vichupo vya terminali hurudi unapofungua tena mradi.
 - Shift+Enter huhifadhi uingizaji wa maombi ya mistari mingi. Kubandika kunaruhusu maandishi ya mistari mingi, faili na picha; picha huhifadhiwa kama PNG za muda, na njia zake huingizwa ndani ya alama za kunukuu.
 - Hakikisho la Markdown na HTML kando ya maandishi husasishwa unapoandika (⇧⌘V au vitufe juu kulia mwa kichupo). Markdown huonyeshwa kwa cmark-gfm inayotumiwa na GitHub: majedwali, orodha za kazi, maandishi yaliyopigwa mstari na viungo vya kiotomatiki.
 - Tafuta kila mahali: bonyeza Shift mara mbili kupata faili yoyote katika mradi kwa jina linalokaribiana. Kichupo chake cha Vitendo (⇧⌘A) huendesha amri yoyote ya menyu kwa jina lake, na kichupo cha Maandishi (⇧⌘F) hutafuta maandishi ya kila faili ya mradi.

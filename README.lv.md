@@ -33,6 +33,7 @@ Palaidiet aģentu iebūvētajā terminālī, klikšķiniet uz tā mainītajiem f
 - Faili tiek automātiski saglabāti pēc 500 ms rakstīšanas pauzes un pirms aizvēršanas. Ārēju izmaiņu vai saglabāšanas kļūmes gadījumā labojumi paliek cilnē, un var saglabāt kopiju.
 - Aizverot termināli ar aktīvām komandām, tiek prasīts apstiprinājums, arī fona uzdevumiem un izejot no lietotnes. Paslēpjot paneli, sesijas turpina darboties.
 - Meklējiet izvadē ar ⌘F; jaunās cilnes pārņem pašreizējo darba direktoriju.
+- Katra termināļa cilne rāda, vai tās MI aģents strādā vai gaida jūs, un cik daudz atmiņas tas izmanto. Iemidziniet dīkstāvē esošos aģentus, lai atbrīvotu šo atmiņu; atlasot cilni, atkal tiek atvērta tā pati saruna. Termināļa cilnes atgriežas, kad projektu atverat no jauna.
 - Shift+Enter saglabā vairākrindu uzvednes ievadi. Var ielīmēt vairākrindu tekstu, failus un attēlus; attēli tiek glabāti kā pagaidu PNG un ievietoti kā pēdiņās ietverti ceļi.
 - Markdown un HTML priekšskatījums blakus tekstam atjauninās rakstīšanas laikā (⇧⌘V vai pogas cilnes augšējā labajā stūrī). Markdown attēlo cmark-gfm, ko izmanto arī GitHub: tabulas, uzdevumu saraksti, pārsvītrojums un automātiskās saites.
 - Meklēt visur: divreiz nospiediet Shift, lai atrastu jebkuru projekta failu ar aptuvenu nosaukuma atbilstību. Cilne Darbības (⇧⌘A) palaiž jebkuru izvēlnes komandu pēc nosaukuma, bet cilne Teksts (⇧⌘F) meklē visu projekta failu tekstā.

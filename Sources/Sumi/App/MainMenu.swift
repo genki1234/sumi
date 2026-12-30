@@ -134,6 +134,7 @@ enum MainMenu {
         menu.addItem(item(L("Terminal"), #selector(ProjectWindowController.toggleConsole(_:)), functionKey(NSF12FunctionKey), .option))
         menu.addItem(item(L("Swap Terminal and Project"), #selector(ProjectWindowController.swapConsoleAndProject(_:)), "t", [.command, .control]))
         menu.addItem(item(L("Maximize Terminal"), #selector(ProjectWindowController.toggleMaximizeConsole(_:)), "\r", [.command, .shift]))
+        menu.addItem(item(L("Sleep Idle AI Tabs"), #selector(ProjectWindowController.sleepIdleAgents(_:))))
         menu.addItem(.separator())
         menu.addItem(item(L("Soft-Wrap"), #selector(AppDelegate.toggleSoftWrap(_:))))
         menu.addItem(item(L("Toggle Preview"), #selector(ProjectWindowController.togglePreview(_:)), "v", [.command, .shift]))

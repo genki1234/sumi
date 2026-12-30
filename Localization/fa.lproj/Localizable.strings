@@ -61,6 +61,7 @@
 "Terminal" = "ترمینال";
 "Swap Terminal and Project" = "جابه‌جایی جای ترمینال و پروژه";
 "Maximize Terminal" = "بزرگ کردن ترمینال";
+"Sleep Idle AI Tabs" = "به خواب بردن زبانه‌های بیکار هوش مصنوعی";
 "Soft-Wrap" = "شکستن نمایشی سطرها";
 "Toggle Preview" = "نمایش/پنهان کردن پیش‌نمایش";
 "Increase Font Size" = "افزایش اندازهٔ قلم";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "پنهان کردن ترمینال";
 "Close" = "بستن";
-"Local" = "محلی";
-"Local (%ld)" = "محلی (%ld)";
+"Sleep Tab" = "به خواب بردن زبانه";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "نشست‌های در حال اجرای ترمینال بسته شوند؟";
 "These processes will be stopped:" = "این فرایندها متوقف می‌شوند:";
 "Cancel" = "لغو";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "در حال اجرای فرمان";
+"Working" = "در حال کار";
+"Waiting for Input" = "در انتظار ورودی";
+"Asleep" = "در خواب";
+"Local" = "محلی";
+"Local (%ld)" = "محلی (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "ذخیرهٔ یک نسخه…";

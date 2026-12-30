@@ -57,6 +57,16 @@ enum Preferences {
         return (dict["files"] as? [String] ?? [], dict["selected"] as? Int ?? 0)
     }
 
+    /// Terminal tabs of a project, restored when the project is reopened.
+    static func terminals(for root: URL) -> ConsoleViewController.SavedTabs {
+        defaults.data(forKey: "terminals:" + root.path)
+            .flatMap { try? JSONDecoder().decode(ConsoleViewController.SavedTabs.self, from: $0) } ?? .init()
+    }
+
+    static func saveTerminals(for root: URL, _ tabs: ConsoleViewController.SavedTabs) {
+        defaults.set(try? JSONEncoder().encode(tabs), forKey: "terminals:" + root.path)
+    }
+
     static func saveSession(for root: URL, files: [String], selected: Int) {
         defaults.set(["files": files, "selected": selected], forKey: "session:" + root.path)
     }

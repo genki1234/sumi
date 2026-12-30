@@ -33,6 +33,7 @@ Agentni ichki terminalda ishga tushiring, u o‘zgartirgan fayllarni bosib ochin
 - Fayllar yozishda 500 ms tanaffusdan so‘ng va yopilishdan oldin avtomatik saqlanadi. Tashqi o‘zgarishlar yoki saqlash xatosida tahrirlaringiz varaqda qoladi, nusxasini saqlash mumkin.
 - Buyruqlar ishlayotgan terminalni yopish tasdiq so‘raydi, jumladan fondagi ishlar va ilovadan chiqishda ham. Panelni yashirish seanslarni to‘xtatmaydi.
 - Chiqishda ⌘F bilan qidiring; yangi varaqlar joriy ish jildini oladi.
+- Har bir terminal varag‘i AI agenti ishlayotganini yoki sizni kutayotganini va qancha xotira ishlatayotganini ko‘rsatadi. Shu xotirani bo‘shatish uchun bo‘sh turgan agentlarni uxlating; varaqni tanlasangiz, o‘sha suhbat qayta ochiladi. Loyihani qayta ochganingizda terminal varaqlari qaytadi.
 - Shift+Enter ko‘p satrli so‘rov kiritishni saqlaydi. Ko‘p satrli matn, fayl va rasmlarni joylash mumkin; rasmlar vaqtincha PNG sifatida turadi, yo‘llari esa qo‘shtirnoqda kiritiladi.
 - Markdown va HTML oldindan ko‘rinishi matn yonida bo‘lib, yozganingizda yangilanadi (⇧⌘V yoki varaqning o‘ng yuqori tugmalari). Markdown GitHub ishlatadigan cmark-gfm bilan chiziladi: jadvallar, vazifa ro‘yxatlari, ustidan chizilgan matn va avtomatik havolalar.
 - Hamma joyda qidirish: Shift’ni ikki marta bosib, loyihadagi istalgan faylni taxminiy nom mosligi bilan toping. Uning Amallar varag‘i (⇧⌘A) istalgan menyu buyrug‘ini nomi bo‘yicha bajaradi, Matn varag‘i (⇧⌘F) esa loyihadagi barcha fayllar matnidan qidiradi.

@@ -61,6 +61,7 @@
 "Terminal" = "ٽرمينل";
 "Swap Terminal and Project" = "ٽرمينل ۽ منصوبي جون جايون مٽايو";
 "Maximize Terminal" = "ٽرمينل وڏو ڪريو";
+"Sleep Idle AI Tabs" = "بيڪار AI ٽيب سمهاريو";
 "Soft-Wrap" = "سٽون ويڪر مطابق موڙيو";
 "Toggle Preview" = "اڳواٽ ڏيک کوليو يا لڪايو";
 "Increase Font Size" = "اکرن جي ماپ وڌايو";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "ٽرمينل لڪايو";
 "Close" = "بند ڪريو";
-"Local" = "مقامي";
-"Local (%ld)" = "مقامي (%ld)";
+"Sleep Tab" = "ٽيب سمهاريو";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "هلندڙ ٽرمينل سيشن بند ڪجن؟";
 "These processes will be stopped:" = "هي عمل روڪيا ويندا:";
 "Cancel" = "رد ڪريو";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "حڪم هلي رهيو آهي";
+"Working" = "ڪم ڪري رهيو آهي";
+"Waiting for Input" = "ان پٽ جي انتظار ۾";
+"Asleep" = "ستل";
+"Local" = "مقامي";
+"Local (%ld)" = "مقامي (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "ڪاپي محفوظ ڪريو…";

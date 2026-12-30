@@ -61,6 +61,7 @@
 "Terminal" = "ਟਰਮੀਨਲ";
 "Swap Terminal and Project" = "ਟਰਮੀਨਲ ਅਤੇ ਪ੍ਰੋਜੈਕਟ ਦੀ ਥਾਂ ਬਦਲੋ";
 "Maximize Terminal" = "ਟਰਮੀਨਲ ਪੂਰਾ ਵੱਡਾ ਕਰੋ";
+"Sleep Idle AI Tabs" = "ਵਿਹਲੀਆਂ AI ਟੈਬਾਂ ਨੂੰ ਸੁਆਓ";
 "Soft-Wrap" = "ਲਾਈਨਾਂ ਲਪੇਟੋ";
 "Toggle Preview" = "ਝਲਕ ਦਿਖਾਓ/ਲੁਕਾਓ";
 "Increase Font Size" = "ਅੱਖਰਾਂ ਦਾ ਆਕਾਰ ਵਧਾਓ";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "ਟਰਮੀਨਲ ਲੁਕਾਓ";
 "Close" = "ਬੰਦ ਕਰੋ";
-"Local" = "ਸਥਾਨਕ";
-"Local (%ld)" = "ਸਥਾਨਕ (%ld)";
+"Sleep Tab" = "ਟੈਬ ਨੂੰ ਸੁਆਓ";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "ਚੱਲ ਰਹੇ ਟਰਮੀਨਲ ਸੈਸ਼ਨ ਬੰਦ ਕਰਨੇ ਹਨ?";
 "These processes will be stopped:" = "ਇਹ ਪ੍ਰਕਿਰਿਆਵਾਂ ਰੁਕ ਜਾਣਗੀਆਂ:";
 "Cancel" = "ਰੱਦ ਕਰੋ";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "ਕਮਾਂਡ ਚੱਲ ਰਹੀ ਹੈ";
+"Working" = "ਕੰਮ ਕਰ ਰਿਹਾ ਹੈ";
+"Waiting for Input" = "ਇਨਪੁੱਟ ਦੀ ਉਡੀਕ ਵਿੱਚ";
+"Asleep" = "ਸੁੱਤੀ ਹੋਈ";
+"Local" = "ਸਥਾਨਕ";
+"Local (%ld)" = "ਸਥਾਨਕ (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "ਕਾਪੀ ਸੰਭਾਲੋ…";

@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Bytt plass på terminal og prosjekt";
 "Maximize Terminal" = "Maksimer terminalen";
+"Sleep Idle AI Tabs" = "Sett inaktive KI-faner i dvale";
 "Soft-Wrap" = "Bryt linjer etter vindusbredden";
 "Toggle Preview" = "Vis/skjul forhåndsvisning";
 "Increase Font Size" = "Øk tekststørrelsen";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Skjul terminal";
 "Close" = "Lukk";
-"Local" = "Lokal";
-"Local (%ld)" = "Lokal (%ld)";
+"Sleep Tab" = "Sett fanen i dvale";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Lukke aktive terminaløkter?";
 "These processes will be stopped:" = "Disse prosessene blir stoppet:";
 "Cancel" = "Avbryt";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Kjører en kommando";
+"Working" = "Arbeider";
+"Waiting for Input" = "Venter på inndata";
+"Asleep" = "I dvale";
+"Local" = "Lokal";
+"Local (%ld)" = "Lokal (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Lagre en kopi…";

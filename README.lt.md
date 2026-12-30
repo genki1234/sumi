@@ -33,6 +33,7 @@ Paleiskite agentą integruotame terminale, spustelėkite jo keičiamus failus, k
 - Failai automatiškai išsaugomi po 500 ms rašymo pauzės ir prieš užveriant. Esant išoriniams pakeitimams ar išsaugojimo klaidai jūsų pakeitimai lieka kortelėje ir galite išsaugoti kopiją.
 - Užveriant terminalą, kuriame vykdomos komandos, prašoma patvirtinti, įskaitant fonines užduotis ir programos užbaigimą. Paslėpus skydelį seansai veikia toliau.
 - Išvestyje ieškokite su ⌘F; naujos kortelės paveldi esamą darbinį aplanką.
+- Kiekviena terminalo kortelė rodo, ar jos DI agentas dirba, ar laukia jūsų, ir kiek atminties jis naudoja. Užmigdykite neveiklius agentus, kad atlaisvintumėte tą atmintį; pasirinkus kortelę vėl atveriamas tas pats pokalbis. Terminalo kortelės sugrįžta, kai projektą atveriate iš naujo.
 - Shift+Enter išlaiko kelių eilučių užklausos įvestį. Galima įklijuoti kelių eilučių tekstą, failus ir paveikslėlius; paveikslėliai laikomi laikinais PNG failais ir įterpiami kaip kabutėmis apgaubti keliai.
 - Markdown ir HTML peržiūra šalia teksto atnaujinama rašant (⇧⌘V arba kortelės viršutiniame dešiniajame kampe esančiais mygtukais). Markdown atvaizduoja GitHub naudojamas cmark-gfm: lentelės, užduočių sąrašai, perbraukimas ir automatinės nuorodos.
 - Ieškoti visur: dukart paspauskite Shift ir apytiksle pavadinimo paieška raskite bet kurį projekto failą. Kortelė Veiksmai (⇧⌘A) paleidžia bet kurią meniu komandą pagal pavadinimą, o kortelė Tekstas (⇧⌘F) ieško visų projekto failų tekste.

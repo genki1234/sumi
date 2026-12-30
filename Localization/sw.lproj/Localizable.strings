@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Badilishana nafasi za terminal na mradi";
 "Maximize Terminal" = "Panua terminal";
+"Sleep Idle AI Tabs" = "Laza vichupo vya AI visivyo na kazi";
 "Soft-Wrap" = "Kunja mistari kulingana na upana";
 "Toggle Preview" = "Onyesha au ficha hakikisho";
 "Increase Font Size" = "Ongeza ukubwa wa herufi";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Ficha terminal";
 "Close" = "Funga";
-"Local" = "Ya kompyuta hii";
-"Local (%ld)" = "Ya kompyuta hii (%ld)";
+"Sleep Tab" = "Laza kichupo";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Funga vipindi vya terminal vinavyoendelea?";
 "These processes will be stopped:" = "Michakato hii itasimamishwa:";
 "Cancel" = "Ghairi";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Inaendesha amri";
+"Working" = "Inafanya kazi";
+"Waiting for Input" = "Inasubiri ingizo";
+"Asleep" = "Imelala";
+"Local" = "Ya kompyuta hii";
+"Local (%ld)" = "Ya kompyuta hii (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Hifadhi nakala…";

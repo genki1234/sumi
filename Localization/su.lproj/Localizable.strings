@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Tukeur posisi terminal jeung proyék";
 "Maximize Terminal" = "Gedékeun terminal";
+"Sleep Idle AI Tabs" = "Sarékeun tab AI nu nganggur";
 "Soft-Wrap" = "Bungkus baris nurutkeun lébar";
 "Toggle Preview" = "Témbongkeun atawa sumputkeun pratinjau";
 "Increase Font Size" = "Gedékeun aksara";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Sumputkeun terminal";
 "Close" = "Tutup";
-"Local" = "Lokal";
-"Local (%ld)" = "Lokal (%ld)";
+"Sleep Tab" = "Sarékeun tab";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Tutup sési terminal nu keur jalan?";
 "These processes will be stopped:" = "Prosés ieu bakal dieureunkeun:";
 "Cancel" = "Bolay";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Ngajalankeun paréntah";
+"Working" = "Keur digawé";
+"Waiting for Input" = "Nungguan asupan";
+"Asleep" = "Saré";
+"Local" = "Lokal";
+"Local (%ld)" = "Lokal (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Simpen salinan…";

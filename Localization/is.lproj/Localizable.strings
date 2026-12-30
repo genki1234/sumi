@@ -61,6 +61,7 @@
 "Terminal" = "Skjáhermir";
 "Swap Terminal and Project" = "Víxla skjáhermi og verkefni";
 "Maximize Terminal" = "Hámarka skjáhermi";
+"Sleep Idle AI Tabs" = "Svæfa óvirka gervigreindarflipa";
 "Soft-Wrap" = "Línuskipting á skjá";
 "Toggle Preview" = "Sýna/fela forskoðun";
 "Increase Font Size" = "Stækka letur";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Fela skjáhermi";
 "Close" = "Loka";
-"Local" = "Staðbundið";
-"Local (%ld)" = "Staðbundið (%ld)";
+"Sleep Tab" = "Svæfa flipa";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Loka virkum skjáhermislotum?";
 "These processes will be stopped:" = "Eftirfarandi ferli verða stöðvuð:";
 "Cancel" = "Hætta við";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Keyrir skipun";
+"Working" = "Vinnur";
+"Waiting for Input" = "Bíður eftir inntaki";
+"Asleep" = "Sefur";
+"Local" = "Staðbundið";
+"Local (%ld)" = "Staðbundið (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Vista afrit…";

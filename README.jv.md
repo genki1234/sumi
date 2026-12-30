@@ -33,6 +33,7 @@ Lakokake agen ing terminal bawaan, klik berkas sing diowahi kanggo mbukak, lan w
 - Berkas disimpen otomatis sawise leren ngetik 500 ms lan sadurunge ditutup. Owahan saka njaba lan gagal nyimpen njaga suntingan sampeyan ing tab, kanthi pilihan nyimpen salinan.
 - Nutup terminal sing isih nglakokake printah mbutuhake konfirmasi, kalebu tugas latar mburi lan nalika metu saka aplikasi. Ndhelikake panel tetep njaga sesi mlaku.
 - Goleki output nganggo ⌘F; tab anyar marisi direktori kerja saiki.
+- Saben tab terminal nuduhake apa agen AI-ne lagi nyambut gawe utawa ngenteni sampeyan, lan pira memori sing digunakake. Turokna agen sing nganggur kanggo mbebasake memori kuwi; milih tab mbukak maneh obrolan sing padha. Tab terminal bali nalika sampeyan mbukak maneh proyek.
 - Shift+Enter njaga input prompt pirang-pirang larik. Tempel ndhukung teks pirang-pirang larik, berkas, lan gambar; gambar disimpen dadi PNG sauntara lan dilebokake minangka path ing tandha petik.
 - Pratinjau Markdown lan HTML ing jejere teks dianyari nalika ngetik (⇧⌘V utawa tombol ing pojok tengen ndhuwur tab). Markdown ditampilake nganggo cmark-gfm, piranti sing digunakake GitHub: tabel, dhaptar tugas, teks dicoret, lan pranala otomatis.
 - Goleki ing Endi Wae: pencet Shift kaping pindho kanggo nemokake berkas apa wae ing proyek nganggo telusuran jeneng sing ora kudu pas. Tab Tindakan (⇧⌘A) nglakokake printah menu apa wae miturut jenenge, lan tab Teks (⇧⌘F) nggoleki teks ing saben berkas proyek.

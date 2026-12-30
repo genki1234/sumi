@@ -33,6 +33,7 @@ Rulați agentul în terminalul integrat, faceți clic pe fișierele pe care le m
 - Fișierele se salvează automat după o pauză de tastare de 500 ms și înainte de închidere. La modificări externe sau erori de salvare, editările rămân în filă, cu opțiunea de a salva o copie.
 - Închiderea unui terminal cu comenzi active cere confirmare, inclusiv pentru sarcini în fundal și la ieșirea din aplicație. Ascunderea panoului lasă sesiunile active.
 - Căutați în ieșire cu ⌘F; filele noi moștenesc directorul de lucru curent.
+- Fiecare filă a terminalului arată dacă agentul său IA lucrează sau vă așteaptă și câtă memorie folosește. Adormiți agenții inactivi pentru a elibera acea memorie; la selectarea filei se redeschide aceeași conversație. Filele terminalului revin când redeschideți un proiect.
 - Shift+Enter păstrează introducerea prompturilor pe mai multe linii. Se pot lipi texte pe mai multe linii, fișiere și imagini; imaginile sunt păstrate ca PNG-uri temporare, iar căile lor sunt inserate între ghilimele.
 - Previzualizarea Markdown și HTML apare lângă text și se actualizează în timpul tastării (⇧⌘V sau butoanele din dreapta sus a filei). Markdown este randat cu cmark-gfm, motorul folosit de GitHub: tabele, liste de sarcini, text tăiat și linkuri automate.
 - Caută peste tot: apăsați Shift de două ori pentru a găsi orice fișier din proiect prin potrivire aproximativă a numelui. Fila Acțiuni (⇧⌘A) rulează orice comandă din meniu după nume, iar fila Text (⇧⌘F) caută în textul tuturor fișierelor din proiect.

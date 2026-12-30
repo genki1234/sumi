@@ -33,6 +33,7 @@ Kør din agent i den indbyggede terminal, klik på de filer, den arbejder med, f
 - Filer gemmes automatisk efter en skrivepause på 500 ms og inden lukning. Eksterne ændringer og fejl under lagring lader dine rettelser blive i fanen med mulighed for at gemme en kopi.
 - Lukning af en terminal med aktive kommandoer kræver bekræftelse, også for baggrundsjob og ved afslutning af appen. Skjuler du panelet, fortsætter sessionerne.
 - Søg i output med ⌘F; nye faner overtager den aktuelle arbejdsmappe.
+- Hver terminalfane viser, om dens AI-agent arbejder eller venter på dig, og hvor meget hukommelse den bruger. Sæt inaktive agenter på vågeblus for at frigøre hukommelsen; når du vælger fanen, åbnes den samme samtale igen. Terminalfanerne vender tilbage, når du åbner et projekt igen.
 - Shift+Enter giver mulighed for at indtaste prompter over flere linjer. Du kan indsætte tekst med flere linjer, filer og billeder; billeder gemmes som midlertidige PNG-filer og indsættes som stier i anførselstegn.
 - Eksempelvisning af Markdown og HTML ved siden af teksten, opdateret mens du skriver (⇧⌘V eller knapperne øverst til højre i fanen).
   Markdown gengives med cmark-gfm, som GitHub også bruger: tabeller, opgavelister, gennemstreget tekst og automatiske links.

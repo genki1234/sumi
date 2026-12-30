@@ -61,6 +61,7 @@
 "Terminal" = "Itheminali";
 "Swap Terminal and Project" = "Shintshanisa izindawo zetheminali nephrojekthi";
 "Maximize Terminal" = "Khulisa itheminali";
+"Sleep Idle AI Tabs" = "Lalisa amathebhu e-AI angasebenzi";
 "Soft-Wrap" = "Songa imigqa ngobubanzi";
 "Toggle Preview" = "Bonisa noma ufihle ukubuka kuqala";
 "Increase Font Size" = "Khulisa usayizi wefonti";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Fihla itheminali";
 "Close" = "Vala";
-"Local" = "Kule khompyutha";
-"Local (%ld)" = "Kule khompyutha (%ld)";
+"Sleep Tab" = "Lalisa ithebhu";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Kuvalwe amaseshini etheminali asebenzayo?";
 "These processes will be stopped:" = "Lezi zinqubo zizomiswa:";
 "Cancel" = "Khansela";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Kusebenza umyalo";
+"Working" = "Iyasebenza";
+"Waiting for Input" = "Ilinde okokufaka";
+"Asleep" = "Ilele";
+"Local" = "Kule khompyutha";
+"Local (%ld)" = "Kule khompyutha (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Londoloza ikhophi…";

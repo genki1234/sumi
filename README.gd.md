@@ -33,6 +33,7 @@ Ruith an t-àidseant agad san tèirmineal thogte a-steach, briog air na faidhlic
 - Thèid faidhlichean a shàbhaladh gu fèin-obrachail an dèidh stad sgrìobhaidh de 500 ms agus mus dùinear iad. Ma thachras atharrachaidhean bhon taobh a-muigh no mearachdan sàbhalaidh, fanaidh na deasachaidhean agad san taba, le roghainn lethbhreac a shàbhaladh.
 - Iarraidh dùnadh tèirmineil le òrdughan a' ruith dearbhadh, a' gabhail a-steach obraichean sa chùlaibh agus fàgail na h-aplacaid. Cumaidh falach a' phanail na seiseanan a' ruith.
 - Lorg san às-chur le ⌘F; gheibh tabaichean ùra an t-eòlaire obrach làithreach.
+- Seallaidh gach taba tèirmineil a bheil an t-àidseant AI aige ag obair no a’ feitheamh riut, agus dè na tha e a’ cleachdadh de chuimhne. Cuir àidseantan nan tàmh a chadal gus a’ chuimhne sin a shaoradh; fosglaidh an aon chòmhradh a-rithist nuair a thaghas tu an taba. Thig na tabaichean tèirmineil air ais nuair a dh’fhosglas tu pròiseact às ùr.
 - Leigidh Shift+Enter leat iarrtasan ioma-loidhne a chur a-steach. Gabhaidh teacsa ioma-loidhne, faidhlichean agus dealbhan a chur ann; thèid dealbhan a chumail mar PNG sealach agus an cur a-steach mar shlighean ann an comharran-labhairt.
 - Ro-shealladh Markdown is HTML ri taobh an teacsa, air ùrachadh fhad 's a sgrìobhas tu (⇧⌘V no na putanan aig mullach deas an taba).
   Thèid Markdown a shealltainn le cmark-gfm, an t-einnsean a chleachdas GitHub: clàran, liostaichean ghnìomhan, teacsa le loidhne troimhe agus ceanglaichean fèin-obrachail.

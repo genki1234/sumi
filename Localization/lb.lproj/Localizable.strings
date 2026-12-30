@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Terminal a Projet tauschen";
 "Maximize Terminal" = "Terminal maximéieren";
+"Sleep Idle AI Tabs" = "Inaktiv KI-Tabs schlofe leeën";
 "Soft-Wrap" = "Zeilenëmbroch";
 "Toggle Preview" = "Virschau weisen/verstoppen";
 "Increase Font Size" = "Schrëft vergréisseren";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Terminal verstoppen";
 "Close" = "Zoumaachen";
-"Local" = "Lokal";
-"Local (%ld)" = "Lokal (%ld)";
+"Sleep Tab" = "Tab schlofe leeën";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Lafend Terminalsessiounen zoumaachen?";
 "These processes will be stopped:" = "Dës Prozesser gi gestoppt:";
 "Cancel" = "Ofbriechen";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Kommando leeft";
+"Working" = "Schafft";
+"Waiting for Input" = "Waart op Agab";
+"Asleep" = "Schléift";
+"Local" = "Lokal";
+"Local (%ld)" = "Lokal (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Eng Kopie späicheren…";

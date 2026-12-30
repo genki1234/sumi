@@ -33,6 +33,7 @@ Uruchom agenta we wbudowanym terminalu, klikaj modyfikowane przez niego pliki, a
 - Pliki zapisują się automatycznie po 500 ms przerwy w pisaniu oraz przed zamknięciem. Zewnętrzne zmiany i błędy zapisu pozostawiają Twoje edycje w karcie; możesz zapisać ich kopię.
 - Zamknięcie terminala z uruchomionymi poleceniami wymaga potwierdzenia. Dotyczy to także zadań w tle i zamykania aplikacji. Ukrycie panelu pozostawia sesje uruchomione.
 - Przeszukuj wyjście skrótem ⌘F; nowe karty dziedziczą bieżący katalog roboczy.
+- Każda karta terminala pokazuje, czy jej agent SI pracuje, czy czeka na Ciebie, oraz ile pamięci zużywa. Uśpij bezczynnych agentów, aby zwolnić tę pamięć; wybranie karty ponownie otwiera tę samą rozmowę. Karty terminala wracają po ponownym otwarciu projektu.
 - Shift+Enter umożliwia wpisywanie wielowierszowych poleceń. Wklejać można wielowierszowy tekst, pliki i obrazy; obrazy są przechowywane jako tymczasowe pliki PNG, a ich ścieżki wstawiane są w cudzysłowach.
 - Podgląd Markdown i HTML jest wyświetlany obok tekstu i aktualizowany podczas pisania (⇧⌘V lub przyciski w prawym górnym rogu karty).
   Markdown jest renderowany przez cmark-gfm, silnik używany przez GitHub: obsługuje tabele, listy zadań, przekreślenia i automatyczne odnośniki.

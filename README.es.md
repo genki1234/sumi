@@ -33,6 +33,7 @@ Ejecuta tu agente en el terminal integrado, abre con un clic los archivos con lo
 - Los archivos se guardan automáticamente tras una pausa de escritura de 500 ms y antes de cerrarse. Ante cambios externos o fallos al guardar, tus ediciones permanecen en la pestaña, con la opción de guardar una copia.
 - Cerrar un terminal con comandos en ejecución pide confirmación, incluidos los trabajos en segundo plano y la salida de la aplicación. Ocultar el panel mantiene las sesiones en ejecución.
 - Busca en la salida con ⌘F; las pestañas nuevas heredan el directorio de trabajo actual.
+- Cada pestaña del terminal muestra si su agente de IA está trabajando o esperándote, y cuánta memoria usa. Suspende los agentes inactivos para liberar esa memoria; al seleccionar la pestaña se vuelve a abrir la misma conversación. Las pestañas del terminal regresan cuando vuelves a abrir un proyecto.
 - Shift+Enter permite introducir instrucciones de varias líneas. Se pueden pegar textos de varias líneas, archivos e imágenes; las imágenes se conservan como PNG temporales y se insertan como rutas entre comillas.
 - Vista previa de Markdown y HTML junto al texto, actualizada al escribir (⇧⌘V o los botones de la esquina superior derecha de la pestaña).
   Markdown se representa con cmark-gfm, el motor que usa GitHub: tablas, listas de tareas, texto tachado y enlaces automáticos.

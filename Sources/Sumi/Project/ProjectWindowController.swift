@@ -137,6 +137,8 @@ final class ProjectWindowController: NSWindowController, NSWindowDelegate, NSToo
         console.onHide = { [weak self] in self?.setConsoleVisible(false) }
         console.onOpenLink = { [weak self] url in self?.openFromTerminal(url) }
 
+        // Before the layout, which opens the terminal's selected tab.
+        if restoreSession { console.restore(Preferences.terminals(for: rootURL)) }
         applyLayout()
         window.layoutIfNeeded()
         setDefaultPanelSizes()
@@ -364,6 +366,7 @@ final class ProjectWindowController: NSWindowController, NSWindowDelegate, NSToo
 
     func saveSession() {
         Preferences.saveSession(for: rootURL, files: editorArea.openFilePaths, selected: max(editorArea.selectedIndex, 0))
+        Preferences.saveTerminals(for: rootURL, console.save())
     }
 
     /// Saving never asks a routine question; errors keep the project open.
@@ -454,6 +457,8 @@ final class ProjectWindowController: NSWindowController, NSWindowDelegate, NSToo
         if !Preferences.consoleHidden { console.focus() }
     }
 
+    @objc func sleepIdleAgents(_ sender: Any?) { console.sleepIdleAgents() }
+
     /// ⇧⌘↩: the terminal fills the window; the same command restores the layout.
     @objc func toggleMaximizeConsole(_ sender: Any?) {
         if beforeMaximize != nil {
@@ -497,6 +502,7 @@ final class ProjectWindowController: NSWindowController, NSWindowDelegate, NSToo
         if item.action == #selector(togglePreview(_:)) { return editorArea.currentEditor?.hasPreview == true }
         // The terminal keeps ⌘L for itself.
         if item.action == #selector(goToLine(_:)) { return editorArea.currentEditor != nil && !console.isFocused }
+        if item.action == #selector(sleepIdleAgents(_:)) { return console.hasIdleAgents }
         if item.action == #selector(navigateBack(_:)) { return editorArea.canGoBack }
         if item.action == #selector(navigateForward(_:)) { return editorArea.canGoForward }
         if item.action == #selector(goToLastEditLocation(_:)) { return editorArea.lastEdit != nil }

@@ -33,6 +33,7 @@ Ekzekutoni agjentin në terminalin e integruar, klikoni skedarët që ai ndrysho
 - Skedarët ruhen automatikisht pas një pushimi shtypjeje prej 500 ms dhe para mbylljes. Ndryshimet e jashtme dhe dështimet e ruajtjes i mbajnë redaktimet në skedë, me mundësi për të ruajtur një kopje.
 - Mbyllja e një terminali me komanda aktive kërkon konfirmim, përfshirë punët në sfond dhe daljen nga aplikacioni. Fshehja e panelit i lë seancat aktive.
 - Kërkoni në dalje me ⌘F; skedat e reja trashëgojnë dosjen aktuale të punës.
+- Çdo skedë e terminalit tregon nëse agjenti i saj i IA-së po punon apo po ju pret, dhe sa memorie përdor. Vërini në gjumë agjentët pa punë për ta liruar atë memorie; zgjedhja e skedës e rihap të njëjtën bisedë. Skedat e terminalit kthehen kur e rihapni një projekt.
 - Shift+Enter ruan futjen e kërkesave me shumë rreshta. Ngjitja mbështet tekst me shumë rreshta, skedarë dhe figura; figurat ruhen si PNG të përkohshme dhe shtigjet e tyre futen në thonjëza.
 - Parapamja Markdown dhe HTML shfaqet pranë tekstit dhe përditësohet gjatë shtypjes (⇧⌘V ose butonat lart djathtas në skedë). Markdown paraqitet me cmark-gfm që përdor GitHub: tabela, lista detyrash, tekst i vijëzuar dhe lidhje automatike.
 - Kërko kudo: shtypni Shift dy herë për të gjetur çdo skedar në projekt me përputhje të përafërt të emrit. Skeda e tij Veprime (⇧⌘A) ekzekuton çdo komandë të menysë sipas emrit, ndërsa skeda Tekst (⇧⌘F) kërkon në tekstin e çdo skedari të projektit.

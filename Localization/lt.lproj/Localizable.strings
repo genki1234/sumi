@@ -61,6 +61,7 @@
 "Terminal" = "Terminalas";
 "Swap Terminal and Project" = "Sukeisti terminalą ir projektą";
 "Maximize Terminal" = "Išdidinti terminalą";
+"Sleep Idle AI Tabs" = "Užmigdyti neveiklias DI korteles";
 "Soft-Wrap" = "Eilučių laužymas";
 "Toggle Preview" = "Rodyti / slėpti peržiūrą";
 "Increase Font Size" = "Padidinti šriftą";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Slėpti terminalą";
 "Close" = "Užverti";
-"Local" = "Vietinis";
-"Local (%ld)" = "Vietinis (%ld)";
+"Sleep Tab" = "Užmigdyti kortelę";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Užverti veikiančius terminalo seansus?";
 "These processes will be stopped:" = "Šie procesai bus sustabdyti:";
 "Cancel" = "Atsisakyti";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Vykdoma komanda";
+"Working" = "Dirba";
+"Waiting for Input" = "Laukia įvesties";
+"Asleep" = "Miega";
+"Local" = "Vietinis";
+"Local (%ld)" = "Vietinis (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Išsaugoti kopiją…";

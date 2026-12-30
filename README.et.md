@@ -33,6 +33,7 @@ Käivita agent sisseehitatud terminalis, ava tema kasutatavad failid klõpsuga j
 - Failid salvestatakse automaatselt pärast 500 ms pikkust kirjutamispausi ja enne sulgemist. Väliste muudatuste või salvestusvigade korral jäävad sinu muudatused kaardile ning saad salvestada koopia.
 - Töötavate käskudega terminali sulgemine küsib kinnitust, sealhulgas taustatööde ja rakendusest väljumise korral. Paneeli peitmisel jätkavad seansid tööd.
 - Otsi väljundist klahvidega ⌘F; uued kaardid pärivad praeguse töökataloogi.
+- Iga terminalikaart näitab, kas selle AI-agent töötab või ootab sind, ja kui palju mälu see kasutab. Selle mälu vabastamiseks pane jõude agendid magama; kaardi valimisel avaneb sama vestlus uuesti. Terminalikaardid tulevad tagasi, kui avad projekti uuesti.
 - Shift+Enter võimaldab sisestada mitmerealisi juhiseid. Kleepida saab mitmerealist teksti, faile ja pilte; pildid säilitatakse ajutiste PNG-dena ning lisatakse jutumärkides teedena.
 - Markdowni ja HTML-i eelvaade teksti kõrval uueneb kirjutamise ajal (⇧⌘V või kaardi paremas ülanurgas olevad nupud).
   Markdowni renderdab cmark-gfm, mida kasutab ka GitHub: tabelid, ülesandeloendid, läbikriipsutatud tekst ja automaatsed lingid.

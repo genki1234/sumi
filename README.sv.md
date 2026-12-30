@@ -33,6 +33,7 @@ Kör agenten i den inbyggda terminalen, klicka på filerna den ändrar för att 
 - Filer sparas automatiskt efter 500 ms skrivpaus och innan de stängs. Vid externa ändringar eller misslyckad lagring finns dina ändringar kvar i fliken, med möjlighet att spara en kopia.
 - Att stänga en terminal med pågående kommandon kräver bekräftelse, även för bakgrundsjobb och när appen avslutas. Att gömma panelen låter sessionerna fortsätta.
 - Sök i utdata med ⌘F; nya flikar ärver den aktuella arbetskatalogen.
+- Varje terminalflik visar om dess AI-agent arbetar eller väntar på dig, och hur mycket minne den använder. Försätt inaktiva agenter i vila för att frigöra minnet; när du väljer fliken öppnas samma konversation igen. Terminalflikarna kommer tillbaka när du öppnar ett projekt på nytt.
 - Shift+Enter bevarar inmatning av flerradiga instruktioner. Inklistring stöder flerradig text, filer och bilder; bilder lagras som tillfälliga PNG-filer och deras sökvägar infogas inom citattecken.
 - Förhandsvisning av Markdown och HTML bredvid texten uppdateras medan du skriver (⇧⌘V eller knapparna uppe till höger i fliken). Markdown återges med cmark-gfm som GitHub använder: tabeller, uppgiftslistor, genomstrykning och automatiska länkar.
 - Sök överallt: tryck på Shift två gånger för att hitta valfri fil i projektet med ungefärlig namnmatchning. Fliken Åtgärder (⇧⌘A) kör valfritt menykommando via namnet, och fliken Text (⇧⌘F) söker i texten i alla projektfiler.

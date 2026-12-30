@@ -33,6 +33,7 @@ Execute o seu agente no terminal integrado, abra com um clique os ficheiros que 
 - Os ficheiros são guardados automaticamente após uma pausa de 500 ms na escrita e antes de fechar. Se houver alterações externas ou falhas ao guardar, as suas edições ficam no separador e pode guardar uma cópia.
 - Fechar um terminal com comandos em execução pede confirmação, incluindo tarefas em segundo plano e ao sair da aplicação. Ocultar o painel mantém as sessões em execução.
 - Pesquise na saída com ⌘F; os novos separadores herdam a pasta de trabalho atual.
+- Cada separador do terminal mostra se o seu agente de IA está a trabalhar ou à sua espera, e quanta memória utiliza. Suspenda os agentes inativos para libertar essa memória; ao selecionar o separador, a mesma conversa volta a abrir. Os separadores do terminal regressam quando reabre um projeto.
 - Shift+Enter permite introduzir quebras de linha no pedido. Pode colar texto com várias linhas, ficheiros e imagens; as imagens são mantidas como PNG temporários e inseridas como caminhos entre aspas.
 - A pré-visualização de Markdown e HTML aparece ao lado do texto e é atualizada à medida que escreve (⇧⌘V ou os botões no canto superior direito do separador).
   O Markdown é apresentado com cmark-gfm, o motor utilizado pelo GitHub, com tabelas, listas de tarefas, texto rasurado e ligações automáticas.

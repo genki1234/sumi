@@ -33,6 +33,7 @@ Run your agent in the built-in terminal, click the files it touches to open them
 - Files autosave after a 500 ms typing pause and before closing. External changes and save failures keep your edits in the tab, with an option to save a copy.
 - Closing a terminal with running commands asks for confirmation, including background jobs and application quit. Hiding the panel keeps sessions running.
 - Search output with ⌘F; new tabs inherit the current working directory.
+- Each terminal tab shows whether its AI agent is working or waiting for you, and how much memory it uses. Put idle agents to sleep to free that memory; selecting the tab opens the same conversation again. Terminal tabs come back when you reopen a project.
 - Shift+Enter preserves multiline prompt input. Paste supports multiline text, files, and images; images are kept as temporary PNGs and inserted as quoted paths.
 - Markdown and HTML preview next to the text, updated as you type (⇧⌘V, or the buttons at the top right of the tab).
   Markdown is rendered with cmark-gfm, the renderer GitHub uses: tables, task lists, strikethrough and autolinks.

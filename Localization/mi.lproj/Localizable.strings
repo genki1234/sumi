@@ -61,6 +61,7 @@
 "Terminal" = "Kāpeka";
 "Swap Terminal and Project" = "Whakawhitia te Kāpeka me te Kaupapa";
 "Maximize Terminal" = "Whakarahi Mōrahi i te Kāpeka";
+"Sleep Idle AI Tabs" = "Whakamoea ngā ripa AI kāore e mahi ana";
 "Soft-Wrap" = "Tākai Rārangi";
 "Toggle Preview" = "Whakaatu/Huna Arokite";
 "Increase Font Size" = "Whakanuia te Momotuhi";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Hunaia te Kāpeka";
 "Close" = "Kati";
-"Local" = "Paetata";
-"Local (%ld)" = "Paetata (%ld)";
+"Sleep Tab" = "Whakamoea te ripa";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Katia ngā wātū kāpeka e haere ana?";
 "These processes will be stopped:" = "Ka whakamutua ēnei tukanga:";
 "Cancel" = "Whakakore";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "E whakahaere tono ana";
+"Working" = "E mahi ana";
+"Waiting for Input" = "E tatari ana ki te tāuru";
+"Asleep" = "Kei te moe";
+"Local" = "Paetata";
+"Local (%ld)" = "Paetata (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Tiaki i tētahi Tārua…";

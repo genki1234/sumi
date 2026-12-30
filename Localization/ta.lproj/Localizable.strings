@@ -61,6 +61,7 @@
 "Terminal" = "முனையம்";
 "Swap Terminal and Project" = "முனையத்தையும் திட்டத்தையும் இடமாற்று";
 "Maximize Terminal" = "முனையத்தைப் பெரிதாக்கு";
+"Sleep Idle AI Tabs" = "செயலற்ற AI தாவல்களை உறங்கச் செய்";
 "Soft-Wrap" = "அகலத்திற்கேற்ப வரிகளை மடக்கு";
 "Toggle Preview" = "முன்னோட்டத்தைக் காட்டு அல்லது மறை";
 "Increase Font Size" = "எழுத்தளவை அதிகரி";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "முனையத்தை மறை";
 "Close" = "மூடு";
-"Local" = "உள்ளூர்";
-"Local (%ld)" = "உள்ளூர் (%ld)";
+"Sleep Tab" = "தாவலை உறங்கச் செய்";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "இயங்கும் முனைய அமர்வுகளை மூடவா?";
 "These processes will be stopped:" = "இந்தச் செயல்முறைகள் நிறுத்தப்படும்:";
 "Cancel" = "ரத்துசெய்";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "கட்டளை இயங்குகிறது";
+"Working" = "வேலை செய்கிறது";
+"Waiting for Input" = "உள்ளீட்டிற்குக் காத்திருக்கிறது";
+"Asleep" = "உறக்கத்தில்";
+"Local" = "உள்ளூர்";
+"Local (%ld)" = "உள்ளூர் (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "நகலைச் சேமி…";

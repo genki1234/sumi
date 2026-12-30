@@ -33,6 +33,7 @@ Gudanar da wakilinka a tashar umarni da ke ciki, danna fayilolin da yake aiki da
 - Ana ajiye fayiloli kai tsaye bayan hutun bugawa na 500 ms da kuma kafin rufewa. Canje-canje daga waje da gazawar ajiya suna barin gyare-gyarenka a shafin, tare da zaɓin ajiye kwafi.
 - Rufe tashar da ke gudanar da umarni yana neman tabbaci, har da ayyukan bayan fage da fita daga manhajar. Ɓoye bangaren yana barin zaman yana gudana.
 - Nema cikin abin da aka fitar da ⌘F; sababbin shafuka suna ɗaukar kundin aiki na yanzu.
+- Kowane shafin tasha yana nuna ko wakilin AI ɗinsa yana aiki ko yana jiran ka, da yawan ƙwaƙwalwar da yake amfani da ita. Sa wakilai marasa aiki su yi barci don ’yantar da wannan ƙwaƙwalwar; zaɓar shafin yana sake buɗe wannan tattaunawar. Shafukan tasha suna dawowa idan ka sake buɗe aikin.
 - Shift+Enter yana ba da damar shigar da buƙata mai layuka da yawa. Ana iya manna rubutu mai layuka da yawa, fayiloli da hotuna; ana riƙe hotuna a matsayin PNG na ɗan lokaci, a saka hanyoyinsu cikin alamomin zance.
 - Samfotin Markdown da HTML yana kusa da rubutu, yana sabuntawa yayin bugawa (⇧⌘V ko maɓallan saman dama na shafin).
   Ana nuna Markdown da cmark-gfm, injin da GitHub yake amfani da shi: jadawalai, jerin ayyuka, rubutu da aka ja layi a kansa da hanyoyin haɗi na atomatik.

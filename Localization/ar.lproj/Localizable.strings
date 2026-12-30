@@ -61,6 +61,7 @@
 "Terminal" = "الطرفية";
 "Swap Terminal and Project" = "تبديل موضعي الطرفية والمشروع";
 "Maximize Terminal" = "تكبير الطرفية";
+"Sleep Idle AI Tabs" = "إسبات علامات تبويب الذكاء الاصطناعي الخاملة";
 "Soft-Wrap" = "التفاف الأسطر";
 "Toggle Preview" = "إظهار/إخفاء المعاينة";
 "Increase Font Size" = "زيادة حجم الخط";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "إخفاء الطرفية";
 "Close" = "إغلاق";
-"Local" = "محلي";
-"Local (%ld)" = "محلي (%ld)";
+"Sleep Tab" = "إسبات علامة التبويب";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "إغلاق جلسات الطرفية قيد التشغيل؟";
 "These processes will be stopped:" = "سيتم إيقاف هذه العمليات:";
 "Cancel" = "إلغاء";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "يجري تشغيل أمر";
+"Working" = "يعمل";
+"Waiting for Input" = "في انتظار الإدخال";
+"Asleep" = "في وضع السبات";
+"Local" = "محلي";
+"Local (%ld)" = "محلي (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "حفظ نسخة…";

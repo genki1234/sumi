@@ -7,18 +7,28 @@ private final class OutputLinker: @unchecked Sendable {
     private let queue = DispatchQueue(label: "dev.sumi.terminal.output", qos: .userInitiated)
     private let startDirectory: URL
     private let directoryLock = NSLock()
-    private var reportedDirectory: URL?
+    private var reportedDirectory: URL?  // directoryLock also guards outputAt
 
     /// Guards the fields below, and keeps a held word in front of the output that follows it.
     private let lock = NSLock()
     private var linkifier = PathLinkifier()
     private var batch = 0
     private var closed = false
+    private var previousScreen: String?
+    private var outputAt = Date.distantPast
 
-    init(directory: URL) { startDirectory = directory }
+    init(directory: URL, previousScreen: String?) {
+        startDirectory = directory
+        self.previousScreen = previousScreen
+    }
 
     func received(_ bytes: UnsafeBufferPointer<UInt8>, from output: TerminalOutput) {
+        directoryLock.withLock { outputAt = Date() }
         lock.withLock {
+            if let screen = previousScreen {
+                previousScreen = nil
+                output.display(Array("\u{1b}[2m\(screen)\u{1b}[0m\r\n\r\n".utf8))
+            }
             let directories = searchDirectories(output)
             output.display(linkifier.process(Array(bytes)[...], holdTrailingWord: bytes.count >= 256) {
                 Self.resolve($0, in: directories)
@@ -36,6 +46,8 @@ private final class OutputLinker: @unchecked Sendable {
             output.display(linkifier.flush { Self.resolve($0, in: directories) })
         }
     }
+
+    var lastOutput: Date { directoryLock.withLock { outputAt } }
 
     func reportDirectory(_ directory: URL) {
         directoryLock.withLock { reportedDirectory = directory }
@@ -80,21 +92,24 @@ final class TerminalSession {
     private let linker: OutputLinker
     private let startDirectory: URL
     private var terminationTask: Task<Void, Never>?
-    private(set) var title: String
-    private var hasShellTitle = false
-    var number = 1
-    var onTitleChange: (() -> Void)?
+    private var snapshot: TerminalSnapshot?
+    private var programStatus: SurfaceView.ProgramStatus?
+    private(set) var lastInput = Date.distantPast
+    private var hasUnsentInput = false
+    private var outputSince: Date?
+    private(set) var activity = TerminalActivity.shell
+    var onTitleChange: ((String) -> Void)?
     var onExit: (() -> Void)?
     /// A path in the output was clicked. The URL fragment carries `line` or `line:column` when the output had one.
     var onOpenLink: ((URL) -> Void)?
 
-    init?(title: String, directory: URL) {
+    /// `command` is typed into the shell once it is ready; `previousScreen` is shown above its first prompt.
+    init?(directory: URL, command: String? = nil, previousScreen: String? = nil) {
         guard let app = TerminalRuntime.shared?.app else { return nil }
-        self.title = title
         startDirectory = directory
-        let linker = OutputLinker(directory: directory)
+        let linker = OutputLinker(directory: directory, previousScreen: previousScreen)
         self.linker = linker
-        var options = SurfaceOptions(workingDirectory: directory.path)
+        var options = SurfaceOptions(workingDirectory: directory.path, initialInput: command.map { $0 + "\n" })
         options.onOutput = { output, bytes in linker.received(bytes, from: output) }
         terminal = ConsoleTerminalView(app: app, options: options)
         guard terminal.surface != nil else { return nil }
@@ -113,52 +128,95 @@ final class TerminalSession {
             ])
         }
         terminal.onTitleChange = { [weak self] title in
-            guard let self, !title.isEmpty else { return }
-            self.title = title
-            self.hasShellTitle = true
-            self.onTitleChange?()
+            if !title.isEmpty { self?.onTitleChange?(title) }
         }
         terminal.onDirectoryChange = { path in
             linker.reportDirectory(URL(fileURLWithPath: path, isDirectory: true))
         }
         terminal.onExit = { [weak self] in self?.onExit?() }
         terminal.onOpenLink = { [weak self] link in self?.open(link) }
+        terminal.onProgramStatus = { [weak self] status in self?.programStatus = status }
+        terminal.onUserInput = { [weak self] in
+            self?.lastInput = Date()
+            self?.hasUnsentInput = true
+        }
+        terminal.onReturnKey = { [weak self] in self?.hasUnsentInput = false }
     }
 
     var isClosing: Bool { terminationTask != nil }
 
-    /// The engine starts the shell through login(1), which runs as root and cannot be inspected. The shell
-    /// is the process below one of Sumi's children that has this session's terminal device.
-    private var shell: TerminalProcess? {
-        var device = stat()
-        guard let path = terminal.ttyPath, stat(path, &device) == 0 else { return nil }
-        for child in TerminalProcess.children(of: getpid()) ?? [] {
-            for pid in [child] + (TerminalProcess.children(of: child) ?? []) {
-                if let process = TerminalProcess(pid), process.terminal == UInt32(bitPattern: device.st_rdev) { return process }
-            }
-        }
-        return nil
+    private var device: UInt32? {
+        var info = stat()
+        guard let path = terminal.ttyPath, stat(path, &info) == 0 else { return nil }
+        return UInt32(bitPattern: info.st_rdev)
     }
+
+    private var shell: TerminalProcess? { device.flatMap(TerminalProcess.shell(on:)) }
 
     var currentDirectory: URL {
         TerminalProcess.directory(of: terminal.foregroundPID)
             ?? shell.flatMap { TerminalProcess.directory(of: $0.pid) } ?? startDirectory
     }
 
-    var runningJobs: [String] {
+    /// Names of the running programs; nil when they cannot be listed.
+    var runningJobs: [String]? {
         guard !isClosing, let shell else { return [] }
-        guard let children = TerminalProcess.descendants(of: shell.pid) else { return [title] }
-        var names = children.map(\.name)
-        // `exec command` replaces the login shell without adding a child PID.
-        if !Self.loginShellNames.contains(shell.name) { names.append(shell.name) }
-        return Array(Set(names)).sorted().map { title + ": " + $0 }
+        guard let children = TerminalProcess.descendants(of: shell.pid) else { return nil }
+        return Array(Set(((shell.isLoginShell ? [] : [shell]) + children).map(\.displayName))).sorted()
     }
 
-    /// The engine starts the account's shell, or $SHELL when Sumi itself was started from a terminal.
-    private static let loginShellNames: Set<String> = {
-        let account = getpwuid(getuid()).flatMap { $0.pointee.pw_shell }.map { String(cString: $0) }
-        return Set([account, ProcessInfo.processInfo.environment["SHELL"]].compactMap { $0 }.map { ($0 as NSString).lastPathComponent })
-    }()
+    // MARK: What the tab is running
+
+    var memory: UInt64 { snapshot?.memory ?? 0 }
+    var agent: TerminalAgent? { snapshot?.agent }
+
+    var snapshotRequest: TerminalSnapshot.Request? {
+        guard !isClosing, let device else { return nil }
+        return .init(device: device, title: terminal.title, titleReceivedAt: terminal.titleReceivedAt, conversation: agent?.conversation)
+    }
+
+    func update(_ new: TerminalSnapshot) {
+        snapshot = new
+        guard let agent = new.agent else {
+            activity = new.hasOtherWork ? .command : .shell
+            return
+        }
+        let status = programStatus.flatMap { $0.at >= agent.startedAt && $0.state != .clear ? $0.state : nil }
+        let isWorking = agent.isWorking ?? status.map { $0 == .working } ?? isPrinting
+        activity = isWorking ? .working : .waiting
+    }
+
+    /// Reads the state now, for a decision that cannot wait for the next regular update.
+    func updateNow() {
+        if let request = snapshotRequest, let new = TerminalSnapshot.take(request) { update(new) }
+    }
+
+    /// An agent that does not say what it is doing counts as working while its output goes on. The echo of
+    /// typed keys and a single redraw do not count.
+    private var isPrinting: Bool {
+        let last = linker.lastOutput
+        guard Date().timeIntervalSince(last) < 4, last.timeIntervalSince(lastInput) > 1 else {
+            outputSince = nil
+            return false
+        }
+        let since = outputSince ?? last
+        outputSince = since
+        return last.timeIntervalSince(since) >= 2
+    }
+
+    /// The agent has finished, nothing it started is running, and the same conversation can be opened again.
+    var canSleepSafely: Bool {
+        guard let agent, agent.resumeCommand != nil, snapshot?.hasOtherWork == false, !hasUnsentInput else { return false }
+        let status = programStatus.flatMap { $0.at >= max(agent.startedAt, lastInput) ? $0.state : nil }
+        return agent.isIdle || (agent.kind == .codex && (status == .idle || status == .done))
+    }
+
+    /// The last lines as plain text, without the control characters that would act on the terminal again.
+    var screen: String {
+        terminal.screenText(rows: 100).split(separator: "\n", omittingEmptySubsequences: false).map { line in
+            String(String.UnicodeScalarView(line.unicodeScalars.filter { !CharacterSet.controlCharacters.contains($0) }))
+        }.joined(separator: "\r\n").trimmingCharacters(in: .whitespacesAndNewlines)
+    }
 
     @discardableResult
     func terminate() -> Task<Void, Never> {
@@ -194,10 +252,7 @@ final class TerminalSession {
         if FileManager.default.fileExists(atPath: url.path) { onOpenLink?(url) }
     }
 
-    func applyLocalization() {
-        terminal.setAccessibilityLabel(L("Terminal"))
-        if !hasShellTitle { title = number == 1 ? L("Local") : L("Local (%ld)", number) }
-    }
+    func applyLocalization() { terminal.setAccessibilityLabel(L("Terminal")) }
 }
 
 /// Native input, paste and focus stay on the terminal view; search UI belongs to Sumi.

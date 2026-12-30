@@ -61,6 +61,7 @@
 "Terminal" = "Terminali";
 "Swap Terminal and Project" = "Ndërro vendet e terminalit dhe projektit";
 "Maximize Terminal" = "Maksimizo terminalin";
+"Sleep Idle AI Tabs" = "Vë në gjumë skedat e IA-së pa punë";
 "Soft-Wrap" = "Mbështill rreshtat sipas gjerësisë";
 "Toggle Preview" = "Shfaq ose fshih parapamjen";
 "Increase Font Size" = "Zmadho shkrimin";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Fshih terminalin";
 "Close" = "Mbyll";
-"Local" = "Lokal";
-"Local (%ld)" = "Lokal (%ld)";
+"Sleep Tab" = "Vë skedën në gjumë";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Të mbyllen seancat aktive të terminalit?";
 "These processes will be stopped:" = "Këto procese do të ndalen:";
 "Cancel" = "Anulo";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Po ekzekutohet një komandë";
+"Working" = "Po punon";
+"Waiting for Input" = "Në pritje të hyrjes";
+"Asleep" = "Në gjumë";
+"Local" = "Lokal";
+"Local (%ld)" = "Lokal (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Ruaj një kopje…";

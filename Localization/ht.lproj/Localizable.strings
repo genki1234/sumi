@@ -61,6 +61,7 @@
 "Terminal" = "Tèminal";
 "Swap Terminal and Project" = "Chanje plas tèminal la ak pwojè a";
 "Maximize Terminal" = "Maksimize tèminal la";
+"Sleep Idle AI Tabs" = "Mete onglè IA ki pa aktif yo an dòmi";
 "Soft-Wrap" = "Pliye liy yo sou lajè a";
 "Toggle Preview" = "Montre/kache apèsi a";
 "Increase Font Size" = "Ogmante gwosè polis la";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Kache tèminal la";
 "Close" = "Fèmen";
-"Local" = "Lokal";
-"Local (%ld)" = "Lokal (%ld)";
+"Sleep Tab" = "Mete onglè a an dòmi";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Fèmen sesyon tèminal k ap mache yo?";
 "These processes will be stopped:" = "Pwosesis sa yo pral kanpe:";
 "Cancel" = "Anile";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Yon kòmand ap kouri";
+"Working" = "Ap travay";
+"Waiting for Input" = "Ap tann antre";
+"Asleep" = "An dòmi";
+"Local" = "Lokal";
+"Local (%ld)" = "Lokal (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Anrejistre yon kopi…";

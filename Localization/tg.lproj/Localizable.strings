@@ -61,6 +61,7 @@
 "Terminal" = "Терминал";
 "Swap Terminal and Project" = "Иваз кардани ҷойи терминал ва лоиҳа";
 "Maximize Terminal" = "Калон кардани терминал";
+"Sleep Idle AI Tabs" = "Хобондани варақаҳои бекори AI";
 "Soft-Wrap" = "Печонидани сатрҳо аз рӯи паҳно";
 "Toggle Preview" = "Намоиш ё пинҳон кардани пешнамоиш";
 "Increase Font Size" = "Калон кардани ҳуруф";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Пинҳон кардани терминал";
 "Close" = "Бастан";
-"Local" = "Маҳаллӣ";
-"Local (%ld)" = "Маҳаллӣ (%ld)";
+"Sleep Tab" = "Хобондани варақа";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Сеансҳои фаъоли терминал баста шаванд?";
 "These processes will be stopped:" = "Ин равандҳо қатъ мешаванд:";
 "Cancel" = "Бекор кардан";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Фармон иҷро мешавад";
+"Working" = "Кор мекунад";
+"Waiting for Input" = "Мунтазири вуруд";
+"Asleep" = "Хобида";
+"Local" = "Маҳаллӣ";
+"Local (%ld)" = "Маҳаллӣ (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Сабти нусха…";

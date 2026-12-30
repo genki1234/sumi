@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Ibdel il-Pożizzjoni tat-Terminal u tal-Proġett";
 "Maximize Terminal" = "Kabbar it-Terminal għall-Massimu";
+"Sleep Idle AI Tabs" = "Raqqad it-tabs tal-AI inattivi";
 "Soft-Wrap" = "Tqassim tal-Linji fuq l-Iskrin";
 "Toggle Preview" = "Uri/Aħbi l-Previżjoni";
 "Increase Font Size" = "Kabbar it-Tipa";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Aħbi t-Terminal";
 "Close" = "Agħlaq";
-"Local" = "Lokali";
-"Local (%ld)" = "Lokali (%ld)";
+"Sleep Tab" = "Raqqad it-tab";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Tagħlaq is-sessjonijiet tat-terminal li għadhom għaddejjin?";
 "These processes will be stopped:" = "Dawn il-proċessi se jitwaqqfu:";
 "Cancel" = "Ikkanċella";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Qed jitħaddem kmand";
+"Working" = "Qed jaħdem";
+"Waiting for Input" = "Qed jistenna input";
+"Asleep" = "Rieqed";
+"Local" = "Lokali";
+"Local (%ld)" = "Lokali (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Issejvja Kopja…";

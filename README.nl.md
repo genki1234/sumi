@@ -33,6 +33,7 @@ Voer je agent uit in de ingebouwde terminal, klik op de bestanden die hij wijzig
 - Bestanden worden automatisch bewaard na een typepauze van 500 ms en vóór het sluiten. Bij externe wijzigingen of fouten tijdens het bewaren blijven je bewerkingen in de tab staan en kun je een kopie bewaren.
 - Voor het sluiten van een terminal met actieve opdrachten wordt om bevestiging gevraagd, ook bij achtergrondtaken en het afsluiten van de app. Het verbergen van het paneel laat sessies doorlopen.
 - Doorzoek de uitvoer met ⌘F; nieuwe tabs nemen de huidige werkmap over.
+- Elk terminaltabblad laat zien of de AI-agent bezig is of op je wacht, en hoeveel geheugen die gebruikt. Zet inactieve agents in slaapstand om dat geheugen vrij te maken; als je het tabblad selecteert, gaat hetzelfde gesprek weer open. Terminaltabbladen komen terug wanneer je een project opnieuw opent.
 - Shift+Enter maakt invoer van meerdere regels in de prompt mogelijk. Plakken ondersteunt tekst met meerdere regels, bestanden en afbeeldingen; afbeeldingen worden als tijdelijke PNG-bestanden bewaard en hun paden worden tussen aanhalingstekens ingevoegd.
 - Voorvertoningen van Markdown en HTML verschijnen naast de tekst en worden tijdens het typen bijgewerkt (⇧⌘V of de knoppen rechtsboven in de tab).
   Markdown wordt weergegeven met cmark-gfm, de renderer die GitHub gebruikt, met tabellen, takenlijsten, doorhalingen en automatische links.

@@ -33,6 +33,7 @@ Käytä agenttiasi sisäänrakennetussa päätteessä, avaa sen muokkaamat tiedo
 - Tiedostot tallennetaan automaattisesti, kun kirjoittamisessa on 500 ms:n tauko, sekä ennen sulkemista. Ulkoisten muutosten tai tallennusvirheiden yhteydessä muokkaukset säilyvät välilehdessä, ja voit tallentaa niistä kopion.
 - Käynnissä olevia komentoja sisältävän päätteen sulkeminen pyytää vahvistuksen. Tämä koskee myös taustatöitä ja sovelluksen lopettamista. Paneelin kätkeminen jättää istunnot käyntiin.
 - Hae tulosteesta painamalla ⌘F; uudet välilehdet perivät nykyisen työhakemiston.
+- Jokainen päätevälilehti näyttää, työskenteleekö sen tekoälyagentti vai odottaako se sinua, ja kuinka paljon muistia se käyttää. Vapauta muistia asettamalla joutilaat agentit lepotilaan; välilehden valitseminen avaa saman keskustelun uudelleen. Päätevälilehdet palaavat, kun avaat projektin uudelleen.
 - Shift+Enter säilyttää monirivisen kehotteen syötön. Voit liittää monirivistä tekstiä, tiedostoja ja kuvia; kuvat säilytetään väliaikaisina PNG-tiedostoina ja niiden polut lisätään lainausmerkeissä.
 - Markdownin ja HTML:n esikatselu näkyy tekstin vieressä ja päivittyy kirjoitettaessa (⇧⌘V tai välilehden oikean yläkulman painikkeet).
   Markdown esitetään GitHubinkin käyttämällä cmark-gfm:llä, joka tukee taulukoita, tehtäväluetteloita, yliviivausta ja automaattisia linkkejä.

@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Terminal va loyiha o‘rnini almashtirish";
 "Maximize Terminal" = "Terminalni kattalashtirish";
+"Sleep Idle AI Tabs" = "Bo‘sh turgan AI varaqlarini uxlatish";
 "Soft-Wrap" = "Satrlarni eniga moslash";
 "Toggle Preview" = "Oldindan ko‘rishni ochish yoki yashirish";
 "Increase Font Size" = "Shriftni kattalashtirish";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Terminalni yashirish";
 "Close" = "Yopish";
-"Local" = "Mahalliy";
-"Local (%ld)" = "Mahalliy (%ld)";
+"Sleep Tab" = "Varaqni uxlatish";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Ishlayotgan terminal seanslari yopilsinmi?";
 "These processes will be stopped:" = "Bu jarayonlar to‘xtatiladi:";
 "Cancel" = "Bekor qilish";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Buyruq bajarilmoqda";
+"Working" = "Ishlamoqda";
+"Waiting for Input" = "Kiritishni kutmoqda";
+"Asleep" = "Uxlamoqda";
+"Local" = "Mahalliy";
+"Local (%ld)" = "Mahalliy (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Nusxasini saqlash…";

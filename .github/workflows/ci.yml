@@ -60,3 +60,4 @@ jobs:
             lipo build/Sumi.app/Contents/MacOS/Sumi -verify_arch "$arch"
           done
           codesign --verify --deep --strict build/Sumi.app
+          swift test

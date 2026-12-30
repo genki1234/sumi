@@ -33,6 +33,7 @@ Jalankeun agén anjeun dina terminal bawaan, klik berkas anu dirobahna pikeun mu
 - Berkas otomatis disimpen sanggeus eureun ngetik salila 500 ms sarta saméméh ditutup. Lamun aya parobahan ti luar atawa gagal nyimpen, éditan tetep dina tab, kalayan pilihan nyimpen salinan.
 - Nutup terminal anu keur ngajalankeun paréntah ménta konfirmasi, kaasup pagawéan latar jeung kaluar tina aplikasi. Nyumputkeun panel ngajaga sési tetep jalan.
 - Téangan kaluaran ku ⌘F; tab anyar nuturkeun diréktori gawé ayeuna.
+- Unggal tab terminal némbongkeun naha agén AI-na keur digawé atawa nungguan anjeun, jeung sabaraha mémori nu dipaké. Sarékeun agén nu nganggur pikeun ngosongkeun éta mémori; milih tab bakal muka deui obrolan nu sarua. Tab terminal balik deui nalika anjeun muka deui proyék.
 - Shift+Enter ngajaga input pamundut sababaraha baris. Témpél ngarojong téks sababaraha baris, berkas, jeung gambar; gambar disimpen jadi PNG samentara sarta jalurna diasupkeun dina tanda petik.
 - Pratinjau Markdown jeung HTML aya gigireun téks, diropéa nalika ngetik (⇧⌘V atawa tombol di luhur katuhu tab). Markdown dirénder ku cmark-gfm anu dipaké GitHub: tabél, daptar tugas, téks dicorét, jeung tautan otomatis.
 - Téangan di mana waé: pencét Shift dua kali pikeun manggihan sagala berkas proyék ngaliwatan ngaran anu kurang leuwih cocog. Tab Aksi na (⇧⌘A) ngajalankeun paréntah ménu mana waé dumasar ngaranna, sedengkeun tab Téks na (⇧⌘F) néangan téks dina sakabéh berkas proyék.

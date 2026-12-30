@@ -61,6 +61,7 @@
 "Terminal" = "Terminālis";
 "Swap Terminal and Project" = "Samainīt termināli un projektu";
 "Maximize Terminal" = "Maksimizēt termināli";
+"Sleep Idle AI Tabs" = "Iemidzināt dīkstāvē esošās MI cilnes";
 "Soft-Wrap" = "Rindu aplaušana";
 "Toggle Preview" = "Rādīt/paslēpt priekšskatījumu";
 "Increase Font Size" = "Palielināt fontu";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Paslēpt termināli";
 "Close" = "Aizvērt";
-"Local" = "Lokāls";
-"Local (%ld)" = "Lokāls (%ld)";
+"Sleep Tab" = "Iemidzināt cilni";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Aizvērt aktīvās termināļa sesijas?";
 "These processes will be stopped:" = "Šie procesi tiks apturēti:";
 "Cancel" = "Atcelt";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Tiek izpildīta komanda";
+"Working" = "Strādā";
+"Waiting for Input" = "Gaida ievadi";
+"Asleep" = "Iemidzināta";
+"Local" = "Lokāls";
+"Local (%ld)" = "Lokāls (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Saglabāt kopiju…";

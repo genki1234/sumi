@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Terminal bilen taslamanyň ýerini çalyş";
 "Maximize Terminal" = "Terminaly ulalt";
+"Sleep Idle AI Tabs" = "Boş duran AI goýmalaryny ukuda goý";
 "Soft-Wrap" = "Setirleri giňlige görä eple";
 "Toggle Preview" = "Öňünden görnüşi aç ýa-da gizle";
 "Increase Font Size" = "Harpy ulalt";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Terminaly gizle";
 "Close" = "Ýap";
-"Local" = "Ýerli";
-"Local (%ld)" = "Ýerli (%ld)";
+"Sleep Tab" = "Goýmany ukuda goý";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Işleýän terminal sessiýalary ýapylsynmy?";
 "These processes will be stopped:" = "Bu prosesler togtadylar:";
 "Cancel" = "Ýatyr";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Buýruk ýerine ýetirilýär";
+"Working" = "Işleýär";
+"Waiting for Input" = "Giriş garaşylýar";
+"Asleep" = "Ukuda";
+"Local" = "Ýerli";
+"Local (%ld)" = "Ýerli (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Nusgasyny ýatda sakla…";

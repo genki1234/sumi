@@ -33,6 +33,7 @@ Spustite agenta vo vstavanom termináli, kliknutím otvárajte súbory, ktoré m
 - Súbory sa automaticky ukladajú po prestávke v písaní dlhej 500 ms a pred zatvorením. Pri vonkajších zmenách a zlyhaniach ukladania zostanú úpravy na karte; môžete uložiť kópiu.
 - Zatvorenie terminálu s bežiacimi príkazmi vyžaduje potvrdenie, aj pri úlohách na pozadí a ukončení aplikácie. Skrytie panela ponechá relácie spustené.
 - Výstup prehľadáte cez ⌘F; nové karty preberajú aktuálny pracovný priečinok.
+- Každá karta terminálu ukazuje, či jej agent AI pracuje alebo čaká na vás a koľko pamäte používa. Nečinných agentov môžete uspať a túto pamäť uvoľniť; po výbere karty sa znova otvorí tá istá konverzácia. Karty terminálu sa vrátia, keď projekt znova otvoríte.
 - Shift+Enter zachová viacriadkové zadávanie pokynov. Vložiť možno viacriadkový text, súbory a obrázky; obrázky sa uchovajú ako dočasné PNG a vložia sa ich cesty v úvodzovkách.
 - Náhľad Markdown a HTML vedľa textu sa aktualizuje počas písania (⇧⌘V alebo tlačidlá vpravo hore na karte). Markdown vykresľuje cmark-gfm používaný na GitHube: tabuľky, zoznamy úloh, prečiarknutie a automatické odkazy.
 - Hľadať všade: stlačte Shift dvakrát a nájdite ľubovoľný súbor projektu podľa približnej zhody názvu. Karta Akcie (⇧⌘A) spustí ľubovoľný príkaz ponuky podľa názvu a karta Text (⇧⌘F) prehľadá text všetkých súborov projektu.

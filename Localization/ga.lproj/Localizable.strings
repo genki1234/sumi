@@ -61,6 +61,7 @@
 "Terminal" = "Teirminéal";
 "Swap Terminal and Project" = "Malartaigh suíomh an teirminéil agus an tionscadail";
 "Maximize Terminal" = "Uasmhéadaigh an teirminéal";
+"Sleep Idle AI Tabs" = "Cuir cluaisíní AI díomhaoine a chodladh";
 "Soft-Wrap" = "Timfhilleadh línte";
 "Toggle Preview" = "Taispeáin/folaigh an réamhamharc";
 "Increase Font Size" = "Méadaigh an clómhéid";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Folaigh an teirminéal";
 "Close" = "Dún";
-"Local" = "Áitiúil";
-"Local (%ld)" = "Áitiúil (%ld)";
+"Sleep Tab" = "Cuir an cluaisín a chodladh";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "An ndúnfar na seisiúin teirminéil atá ar siúl?";
 "These processes will be stopped:" = "Stopfar na próisis seo:";
 "Cancel" = "Cealaigh";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Ordú á rith";
+"Working" = "Ag obair";
+"Waiting for Input" = "Ag fanacht le hionchur";
+"Asleep" = "Ina chodladh";
+"Local" = "Áitiúil";
+"Local (%ld)" = "Áitiúil (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Sábháil cóip…";

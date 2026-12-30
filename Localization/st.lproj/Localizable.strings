@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Fapanyetsana terminal le projeke";
 "Maximize Terminal" = "Hodisa terminal";
+"Sleep Idle AI Tabs" = "Robatsa di-thebo tsa AI tse sa sebetseng";
 "Soft-Wrap" = "Phuthela mela bophareng ba pono";
 "Toggle Preview" = "Bontsha kapa pata ponelopele";
 "Increase Font Size" = "Hodisa ditlhaku";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Pata terminal";
 "Close" = "Kwala";
-"Local" = "Khomphuteng ena";
-"Local (%ld)" = "Khomphuteng ena (%ld)";
+"Sleep Tab" = "Robatsa thebo";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Na ho kwalwe diseshene tsa terminal tse sebetsang?";
 "These processes will be stopped:" = "Ditshebetso tsena di tla emiswa:";
 "Cancel" = "Hlakola";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Taelo e a sebetsa";
+"Working" = "E a sebetsa";
+"Waiting for Input" = "E emetse ho kengwa";
+"Asleep" = "E robetse";
+"Local" = "Khomphuteng ena";
+"Local (%ld)" = "Khomphuteng ena (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Boloka kopi…";

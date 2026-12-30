@@ -61,6 +61,7 @@
 "Terminal" = "終端機";
 "Swap Terminal and Project" = "交換終端機與專案的位置";
 "Maximize Terminal" = "最大化終端機";
+"Sleep Idle AI Tabs" = "讓閒置的 AI 分頁休眠";
 "Soft-Wrap" = "自動折行";
 "Toggle Preview" = "顯示或隱藏預覽";
 "Increase Font Size" = "放大字體";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "隱藏終端機";
 "Close" = "關閉";
-"Local" = "本機";
-"Local (%ld)" = "本機 (%ld)";
+"Sleep Tab" = "讓分頁休眠";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "關閉正在執行的終端機階段作業？";
 "These processes will be stopped:" = "下列程序將會停止：";
 "Cancel" = "取消";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "正在執行指令";
+"Working" = "工作中";
+"Waiting for Input" = "等待輸入";
+"Asleep" = "休眠中";
+"Local" = "本機";
+"Local (%ld)" = "本機 (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "儲存副本…";

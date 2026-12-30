@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Fesuiai le terminal ma le poloketi";
 "Maximize Terminal" = "Faatele le terminal";
+"Sleep Idle AI Tabs" = "Faamoe itulau AI o loo leai ni galuega";
 "Soft-Wrap" = "Afifi laina i le lautele";
 "Toggle Preview" = "Faaali pe nana le muai vaaiga";
 "Increase Font Size" = "Faatele mataitusi";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Nana le terminal";
 "Close" = "Tapuni";
-"Local" = "I lenei masini";
-"Local (%ld)" = "I lenei masini (%ld)";
+"Sleep Tab" = "Faamoe le itulau";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Tapuni sauniga terminal o loo galue?";
 "These processes will be stopped:" = "O le a taofia nei faagasologa:";
 "Cancel" = "Faaleaogā";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "O loo tamoʻe se poloaiga";
+"Working" = "O loo galue";
+"Waiting for Input" = "O loo faatali mo se faʻaofiina";
+"Asleep" = "O loo moe";
+"Local" = "I lenei masini";
+"Local (%ld)" = "I lenei masini (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Teu se kopi…";

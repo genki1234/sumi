@@ -33,6 +33,7 @@ Rith do ghníomhaire sa teirminéal ionsuite, cliceáil na comhaid lena n-oibrí
 - Sábháiltear comhaid go huathoibríoch tar éis sos clóscríofa 500 ms agus roimh dhúnadh. Má bhíonn athruithe seachtracha nó teip sábhála ann, fanann do chuid eagarthóireachta sa chluaisín, le rogha cóip a shábháil.
 - Iarrtar deimhniú agus teirminéal le horduithe ar siúl á dhúnadh, lena n-áirítear jabanna sa chúlra agus scor den fheidhmchlár. Leanann seisiúin ar aghaidh má fholaítear an painéal.
 - Cuardaigh san aschur le ⌘F; faigheann cluaisíní nua an chomhadlann oibre reatha.
+- Taispeánann gach cluaisín teirminéil an bhfuil a ghníomhaire AI ag obair nó ag fanacht leat, agus cé mhéad cuimhne atá in úsáid aige. Cuir gníomhairí díomhaoine a chodladh chun an chuimhne sin a shaoradh; osclaítear an comhrá céanna arís nuair a roghnaíonn tú an cluaisín. Tagann na cluaisíní teirminéil ar ais nuair a athosclaíonn tú tionscadal.
 - Ceadaíonn Shift+Enter ionchur leideanna thar línte éagsúla. Tacaítear le greamú téacs il-líne, comhad agus íomhánna; coinnítear íomhánna mar PNG sealadacha agus cuirtear isteach iad mar chonairí i gcomharthaí athfhriotail.
 - Réamhamharc Markdown agus HTML in aice leis an téacs, á nuashonrú agus tú ag clóscríobh (⇧⌘V nó na cnaipí ag barr ar dheis an chluaisín).
   Rindreáiltear Markdown le cmark-gfm, an t-inneall a úsáideann GitHub: táblaí, liostaí tascanna, téacs scriosta amach agus naisc uathoibríocha.

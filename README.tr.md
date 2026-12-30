@@ -33,6 +33,7 @@ Ajanınızı yerleşik terminalde çalıştırın, değiştirdiği dosyaları t�
 - Dosyalar, yazmaya 500 ms ara verildiğinde ve kapatılmadan önce otomatik kaydedilir. Dışarıdan yapılan değişikliklerde veya kaydetme hatalarında düzenlemeleriniz sekmede kalır ve bir kopya kaydedebilirsiniz.
 - Çalışan komutlar bulunan terminali kapatmak onay gerektirir. Buna arka plan işleri ve uygulamadan çıkış da dahildir. Paneli gizlemek oturumları durdurmaz.
 - ⌘F ile çıktıda arama yapın; yeni sekmeler geçerli çalışma dizinini devralır.
+- Her terminal sekmesi, yapay zekâ aracısının çalışıp çalışmadığını veya sizi bekleyip beklemediğini ve ne kadar bellek kullandığını gösterir. Bu belleği boşaltmak için boştaki aracıları uyutun; sekmeyi seçtiğinizde aynı konuşma yeniden açılır. Bir projeyi yeniden açtığınızda terminal sekmeleri geri gelir.
 - Shift+Enter, istem alanına birden fazla satır girmeyi sağlar. Çok satırlı metin, dosya ve görüntü yapıştırılabilir; görüntüler geçici PNG dosyaları olarak tutulur ve yolları tırnak içinde eklenir.
 - Markdown ve HTML önizlemesi metnin yanında görünür ve siz yazarken güncellenir (⇧⌘V veya sekmenin sağ üstündeki düğmeler).
   Markdown, GitHub’ın da kullandığı cmark-gfm ile işlenir; tabloları, görev listelerini, üstü çizili metni ve otomatik bağlantıları destekler.

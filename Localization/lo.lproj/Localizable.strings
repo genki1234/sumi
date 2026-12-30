@@ -61,6 +61,7 @@
 "Terminal" = "ເທີມິນອລ";
 "Swap Terminal and Project" = "ສະຫຼັບຕຳແໜ່ງເທີມິນອລແລະໂຄງການ";
 "Maximize Terminal" = "ຂະຫຍາຍເທີມິນອລໃຫ້ເຕັມ";
+"Sleep Idle AI Tabs" = "ໃຫ້ແຖບ AI ທີ່ວ່າງຢູ່ພັກການເຮັດວຽກ";
 "Soft-Wrap" = "ຕັດແຖວຕາມຄວາມກວ້າງ";
 "Toggle Preview" = "ສະແດງ/ເຊື່ອງຕົວຢ່າງ";
 "Increase Font Size" = "ເພີ່ມຂະໜາດຕົວອັກສອນ";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "ເຊື່ອງເທີມິນອລ";
 "Close" = "ປິດ";
-"Local" = "ພາຍໃນເຄື່ອງ";
-"Local (%ld)" = "ພາຍໃນເຄື່ອງ (%ld)";
+"Sleep Tab" = "ໃຫ້ແຖບພັກການເຮັດວຽກ";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "ປິດເຊດຊັນເທີມິນອລທີ່ກຳລັງເຮັດວຽກບໍ?";
 "These processes will be stopped:" = "ຂະບວນການເຫຼົ່ານີ້ຈະຖືກຢຸດ:";
 "Cancel" = "ຍົກເລີກ";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "ກຳລັງແລ່ນຄຳສັ່ງ";
+"Working" = "ກຳລັງເຮັດວຽກ";
+"Waiting for Input" = "ລໍຖ້າການປ້ອນ";
+"Asleep" = "ພັກຢູ່";
+"Local" = "ພາຍໃນເຄື່ອງ";
+"Local (%ld)" = "ພາຍໃນເຄື່ອງ (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "ບັນທຶກສຳເນົາ…";

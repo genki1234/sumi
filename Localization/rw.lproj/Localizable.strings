@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Hinduranya terminal n'umushinga";
 "Maximize Terminal" = "Agura terminal";
+"Sleep Idle AI Tabs" = "Siniriza udufishi twa AI tudakora";
 "Soft-Wrap" = "Gabanya imirongo ku bugari";
 "Toggle Preview" = "Erekana cyangwa uhishe igaragaza ribanza";
 "Increase Font Size" = "Ongera ingano y'inyuguti";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Hisha terminal";
 "Close" = "Funga";
-"Local" = "Kuri iyi mudasobwa";
-"Local (%ld)" = "Kuri iyi mudasobwa (%ld)";
+"Sleep Tab" = "Siniriza agafishi";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Gufunga terminal zirimo gukora?";
 "These processes will be stopped:" = "Izi porogaramu zirahagarikwa:";
 "Cancel" = "Reka";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Itegeko riri gukora";
+"Working" = "Irakora";
+"Waiting for Input" = "Itegereje icyinjizwa";
+"Asleep" = "Irasinziriye";
+"Local" = "Kuri iyi mudasobwa";
+"Local (%ld)" = "Kuri iyi mudasobwa (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Bika kopi…";

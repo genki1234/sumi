@@ -61,6 +61,7 @@
 "Terminal" = "Terminalo";
 "Swap Terminal and Project" = "Interŝanĝi terminalon kaj projekton";
 "Maximize Terminal" = "Maksimumigi terminalon";
+"Sleep Idle AI Tabs" = "Dormigi senokupajn AI-langetojn";
 "Soft-Wrap" = "Aŭtomata linifaldo";
 "Toggle Preview" = "Montri/kaŝi antaŭrigardon";
 "Increase Font Size" = "Pligrandigi tiparon";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Kaŝi terminalon";
 "Close" = "Fermi";
-"Local" = "Loka";
-"Local (%ld)" = "Loka (%ld)";
+"Sleep Tab" = "Dormigi langeton";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Ĉu fermi la aktivajn terminalajn seancojn?";
 "These processes will be stopped:" = "Ĉi tiuj procezoj estos haltigitaj:";
 "Cancel" = "Nuligi";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Komando ruliĝas";
+"Working" = "Laboras";
+"Waiting for Input" = "Atendas enigon";
+"Asleep" = "Dormas";
+"Local" = "Loka";
+"Local (%ld)" = "Loka (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Konservi kopion…";

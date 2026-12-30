@@ -61,6 +61,7 @@
 "Terminal" = "Termînal";
 "Swap Terminal and Project" = "Cihê Termînal û Projeyê Biguherîne";
 "Maximize Terminal" = "Termînalê Herî Mezin Bike";
+"Sleep Idle AI Tabs" = "Hilpekînên AI yên bêkar bixe xewê";
 "Soft-Wrap" = "Pêçana Rêzan";
 "Toggle Preview" = "Pêşdîtinê Nîşan Bide/Veşêre";
 "Increase Font Size" = "Tîpan Mezin Bike";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Termînalê Veşêre";
 "Close" = "Bigire";
-"Local" = "Herêmî";
-"Local (%ld)" = "Herêmî (%ld)";
+"Sleep Tab" = "Hilpekînê bixe xewê";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Danişînên termînalê yên çalak bên girtin?";
 "These processes will be stopped:" = "Ev pêvajo dê bên rawestandin:";
 "Cancel" = "Betal Bike";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Fermanek dixebite";
+"Working" = "Dixebite";
+"Waiting for Input" = "Li benda têketinê ye";
+"Asleep" = "Di xewê de";
+"Local" = "Herêmî";
+"Local (%ld)" = "Herêmî (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Kopiyekê Tomar Bike…";

@@ -33,6 +33,7 @@ Jalankan ejen anda dalam terminal terbina dalam, klik fail yang diubahnya untuk 
 - Fail disimpan secara automatik selepas jeda menaip selama 500 ms dan sebelum ditutup. Jika berlaku perubahan luaran atau kegagalan menyimpan, suntingan anda kekal dalam tab dan anda boleh menyimpan salinan.
 - Menutup terminal yang mempunyai arahan sedang berjalan memerlukan pengesahan, termasuk kerja latar belakang dan ketika keluar daripada aplikasi. Menyembunyikan panel membiarkan sesi terus berjalan.
 - Cari dalam output dengan ⌘F; tab baharu mewarisi direktori kerja semasa.
+- Setiap tab terminal menunjukkan sama ada ejen AI-nya sedang bekerja atau menunggu anda, dan jumlah memori yang digunakannya. Tidurkan ejen yang melahu untuk membebaskan memori itu; memilih tab membuka semula perbualan yang sama. Tab terminal kembali apabila anda membuka semula projek.
 - Shift+Enter membolehkan input berbilang baris dalam prom. Penampalan menyokong teks berbilang baris, fail dan imej; imej disimpan sebagai PNG sementara dan laluannya dimasukkan dalam tanda petikan.
 - Pratonton Markdown dan HTML dipaparkan bersebelahan teks dan dikemas kini semasa anda menaip (⇧⌘V atau butang di penjuru kanan atas tab).
   Markdown dipaparkan dengan cmark-gfm, enjin yang digunakan GitHub, dengan sokongan jadual, senarai tugasan, teks bergaris potong dan pautan automatik.

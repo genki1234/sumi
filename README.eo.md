@@ -33,6 +33,7 @@ Rulu vian agenton en la enkonstruita terminalo, alklaku la dosierojn kun kiuj ĝ
 - Dosieroj aŭtomate konserviĝas post tajpopaŭzo de 500 ms kaj antaŭ fermo. Ĉe eksteraj ŝanĝoj aŭ malsukcesa konservado, viaj redaktoj restas en la langeto kun eblo konservi kopion.
 - Fermi terminalon kun rulantaj komandoj postulas konfirmon, inkluzive de fonaj taskoj kaj eliro el la aplikaĵo. Kaŝi la panelon lasas la seancojn funkcii.
 - Serĉu en la eligo per ⌘F; novaj langetoj heredas la nunan labordosierujon.
+- Ĉiu terminala langeto montras, ĉu ĝia AI-agento laboras aŭ atendas vin, kaj kiom da memoro ĝi uzas. Dormigu senokupajn agentojn por liberigi tiun memoron; elekti la langeton remalfermas la saman konversacion. La terminalaj langetoj revenas, kiam vi remalfermas projekton.
 - Shift+Enter ebligas plurlinian enigon de instrukcioj. Algluo subtenas plurlinian tekston, dosierojn kaj bildojn; bildoj konserviĝas kiel provizoraj PNG-dosieroj kaj enmetiĝas kiel vojoj inter citiloj.
 - Antaŭrigardo de Markdown kaj HTML apud la teksto, ĝisdatigata dum tajpado (⇧⌘V aŭ la butonoj supre dekstre de la langeto).
   Markdown bildiĝas per cmark-gfm, la ilo uzata de GitHub: tabeloj, taskolistoj, trastrekita teksto kaj aŭtomataj ligiloj.

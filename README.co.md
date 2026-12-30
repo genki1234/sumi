@@ -33,6 +33,7 @@ Lanciate u vostru agente in u terminale integratu, cliccate nant'à i schedarii 
 - I schedarii sò salvati in autumaticu dopu una pausa di scrittura di 500 ms è prima di chjodeli. I cambiamenti esterni è i fiaschi di salvezza lascianu e vostre mudifiche in a linguetta, cù a pussibilità di salvà una copia.
 - Chjode un terminale cù cumandi in corsu dumanda cunferma, ancu per i travagli in fondu è l'uscita da l'applicazione. Piattà u pannellu lascia e sessioni in corsu.
 - Circate in l'uscita cù ⌘F; e linguette nove ripiglianu u cartulare di travagliu attuale.
+- Ogni linguetta di u terminale mostra s’è u so agente IA travaglia o vi aspetta, è quanta memoria impiega. Addurmintate l’agenti inattivi per liberà sta memoria; selezziunà a linguetta riapre a listessa cunversazione. E linguette di u terminale tornanu quandu riaprite un prughjettu.
 - Shift+Enter permette d'inserisce richieste nant'à parechje linee. Si ponu incollà testu multilinea, schedarii è immagini; l'immagini sò tenute cum'è PNG pruvisorii è inserite cum'è percorsi trà virgulette.
 - L'anteprima Markdown è HTML hè accantu à u testu è s'aghjorna mentre scrivite (⇧⌘V, o i buttoni in cima à diritta di a linguetta).
   U Markdown hè resu cù cmark-gfm, u mutore adupratu da GitHub: tavule, liste di compiti, testu barratu è ligami autumatichi.

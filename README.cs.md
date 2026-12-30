@@ -33,6 +33,7 @@ Spusťte agenta ve vestavěném terminálu, kliknutím otevírejte soubory, se k
 - Soubory se automaticky ukládají po 500 ms bez psaní a před zavřením. Při vnějších změnách nebo chybách ukládání zůstávají vaše úpravy v panelu a můžete uložit kopii.
 - Zavření terminálu se spuštěnými příkazy vyžaduje potvrzení, včetně úloh na pozadí a ukončení aplikace. Skrytí panelu ponechá relace spuštěné.
 - Výstup prohledáte pomocí ⌘F; nové panely přebírají aktuální pracovní adresář.
+- Každý panel terminálu ukazuje, zda jeho agent AI pracuje, nebo čeká na vás, a kolik paměti používá. Nečinné agenty můžete uspat a paměť uvolnit; po výběru panelu se znovu otevře stejná konverzace. Panely terminálu se vrátí, když projekt znovu otevřete.
 - Shift+Enter umožňuje víceřádkové zadávání pokynů. Vkládat lze víceřádkový text, soubory i obrázky; obrázky se uchovávají jako dočasné PNG a vkládají se jako cesty v uvozovkách.
 - Náhled Markdownu a HTML vedle textu se aktualizuje při psaní (⇧⌘V nebo tlačítka vpravo nahoře v panelu).
   Markdown vykresluje cmark-gfm, který používá i GitHub: tabulky, seznamy úkolů, přeškrtnutý text a automatické odkazy.

@@ -61,6 +61,7 @@
 "Terminal" = "Terminale";
 "Swap Terminal and Project" = "Scambia terminale e progetto";
 "Maximize Terminal" = "Ingrandisci terminale";
+"Sleep Idle AI Tabs" = "Sospendi le schede IA inattive";
 "Soft-Wrap" = "A capo automatico";
 "Toggle Preview" = "Mostra/nascondi anteprima";
 "Increase Font Size" = "Aumenta dimensione carattere";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Nascondi terminale";
 "Close" = "Chiudi";
-"Local" = "Locale";
-"Local (%ld)" = "Locale (%ld)";
+"Sleep Tab" = "Sospendi scheda";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Chiudere le sessioni terminale in esecuzione?";
 "These processes will be stopped:" = "Questi processi verranno arrestati:";
 "Cancel" = "Annulla";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Comando in esecuzione";
+"Working" = "Al lavoro";
+"Waiting for Input" = "In attesa di input";
+"Asleep" = "Sospesa";
+"Local" = "Locale";
+"Local (%ld)" = "Locale (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Salva una copia…";

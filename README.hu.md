@@ -33,6 +33,7 @@ Futtasd az ágenst a beépített terminálban, kattints az általa módosított 
 - A fájlok 500 ms gépelési szünet után és bezárás előtt automatikusan mentődnek. Külső változás vagy sikertelen mentés esetén a szerkesztéseid megmaradnak a lapon, és másolatot menthetsz.
 - Futó parancsokat tartalmazó terminál bezárásakor megerősítést kér, a háttérfeladatokat és az alkalmazásból való kilépést is beleértve. A panel elrejtése nem állítja le a munkameneteket.
 - A kimenetben ⌘F-fel kereshetsz; az új lapok öröklik az aktuális munkakönyvtárat.
+- Minden terminállap mutatja, hogy az MI-ügynöke dolgozik-e vagy önre vár, és mennyi memóriát használ. A tétlen ügynökök altatásával felszabadíthatja ezt a memóriát; a lap kiválasztásakor ugyanaz a beszélgetés nyílik meg újra. A terminállapok a projekt újbóli megnyitásakor visszatérnek.
 - A Shift+Enter megőrzi a többsoros promptbevitelt. Többsoros szöveg, fájl és kép is beilleszthető; a képek ideiglenes PNG-ként tárolódnak, és idézőjeles útvonalként kerülnek a bevitelbe.
 - A szöveg mellett látható Markdown- és HTML-előnézet gépelés közben frissül (⇧⌘V vagy a lap jobb felső gombjai). A Markdown megjelenítését a GitHub által is használt cmark-gfm végzi: táblázatok, feladatlisták, áthúzás és automatikus hivatkozások.
 - Keresés mindenhol: nyomd meg kétszer a Shiftet a projekt bármely fájljának közelítő név szerinti kereséséhez. A Műveletek lapon (⇧⌘A) bármely menüparancs név szerint futtatható, a Szöveg lap (⇧⌘F) pedig a projekt összes fájljának szövegében keres.

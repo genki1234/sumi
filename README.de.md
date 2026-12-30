@@ -33,6 +33,7 @@ Starte deinen Agenten im eingebauten Terminal, öffne die Dateien, mit denen er 
 - Dateien werden nach einer Schreibpause von 500 ms und vor dem Schließen automatisch gesichert. Bei externen Änderungen oder fehlgeschlagenem Sichern bleiben deine Bearbeitungen im Tab erhalten; du kannst eine Kopie sichern.
 - Das Schließen eines Terminals mit laufenden Befehlen erfordert eine Bestätigung. Das gilt auch für Hintergrundaufträge und das Beenden der App. Beim Ausblenden des Bereichs laufen die Sitzungen weiter.
 - Mit ⌘F durchsuchst du die Ausgabe; neue Tabs übernehmen das aktuelle Arbeitsverzeichnis.
+- Jeder Terminal-Tab zeigt, ob sein KI-Agent arbeitet oder auf Sie wartet und wie viel Speicher er belegt. Legen Sie untätige Agenten schlafen, um diesen Speicher freizugeben; beim Auswählen des Tabs öffnet sich dieselbe Unterhaltung wieder. Beim erneuten Öffnen eines Projekts sind die Terminal-Tabs wieder da.
 - Shift+Enter ermöglicht mehrzeilige Eingaben für Prompts. Du kannst mehrzeiligen Text, Dateien und Bilder einsetzen. Bilder werden als temporäre PNGs gespeichert und als Pfade in Anführungszeichen eingefügt.
 - Markdown- und HTML-Vorschau neben dem Text, beim Schreiben aktualisiert (⇧⌘V oder die Tasten oben rechts im Tab).
   Markdown wird mit cmark-gfm dargestellt, das auch GitHub verwendet: Tabellen, Aufgabenlisten, durchgestrichener Text und automatische Links.

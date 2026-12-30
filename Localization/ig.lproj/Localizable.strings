@@ -61,6 +61,7 @@
 "Terminal" = "Ọnụ Iwu";
 "Swap Terminal and Project" = "Gbanwee Ọnọdụ Ọnụ Iwu na Ọrụ";
 "Maximize Terminal" = "Mee Ọnụ Iwu Kacha Nnukwu";
+"Sleep Idle AI Tabs" = "Mee ka taabụ AI na-anọ nkịtị hie ụra";
 "Soft-Wrap" = "Kechie Ahịrị";
 "Toggle Preview" = "Gosi/Zoo Nlele Mbụ";
 "Increase Font Size" = "Mee Mkpụrụedemede Nnukwu";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Zoo Ọnụ Iwu";
 "Close" = "Mechie";
-"Local" = "Nke Ebe A";
-"Local (%ld)" = "Nke Ebe A (%ld)";
+"Sleep Tab" = "Mee ka taabụ hie ụra";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Mechie oge ọrụ ọnụ iwu ndị ka na-agba?";
 "These processes will be stopped:" = "A ga-akwụsị usoro ndị a:";
 "Cancel" = "Kagbuo";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Iwu na-agba";
+"Working" = "Na-arụ ọrụ";
+"Waiting for Input" = "Na-eche ntinye";
+"Asleep" = "Na-ehi ụra";
+"Local" = "Nke Ebe A";
+"Local (%ld)" = "Nke Ebe A (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Chekwaa Nnomi…";

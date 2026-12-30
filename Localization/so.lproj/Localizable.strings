@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Isweydaari terminalka iyo mashruuca";
 "Maximize Terminal" = "Weynee terminalka";
+"Sleep Idle AI Tabs" = "Seexi tabyada AI ee aan shaqaynayn";
 "Soft-Wrap" = "Xariiqyada ku laab ballaca";
 "Toggle Preview" = "Muuji ama qari hordhaca";
 "Increase Font Size" = "Weynee farta";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Qari terminalka";
 "Close" = "Xir";
-"Local" = "Gudaha kombiyuutarkan";
-"Local (%ld)" = "Gudaha kombiyuutarkan (%ld)";
+"Sleep Tab" = "Seexi tabka";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Ma la xiraa fadhiyada terminalka ee socda?";
 "These processes will be stopped:" = "Hawlahan waa la joojin doonaa:";
 "Cancel" = "Jooji";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Amar ayaa socda";
+"Working" = "Wuu shaqaynayaa";
+"Waiting for Input" = "Wuxuu sugayaa gelin";
+"Asleep" = "Wuu hurdaa";
+"Local" = "Gudaha kombiyuutarkan";
+"Local (%ld)" = "Gudaha kombiyuutarkan (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Kaydi nuqul…";

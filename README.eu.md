@@ -33,6 +33,7 @@ Exekutatu agentea terminal integratuan, ireki lantzen dituen fitxategiak klik eg
 - Fitxategiak automatikoki gordetzen dira idazteari 500 ms utzi ondoren eta itxi aurretik. Kanpoko aldaketak edo gordetze-akatsak gertatuz gero, zure aldaketak fitxan geratzen dira, kopia gordetzeko aukerarekin.
 - Komandoak exekutatzen dituen terminala ixteak berrespena eskatzen du, baita atzeko planoko lanekin eta aplikaziotik irtetean ere. Panela ezkutatzean saioek martxan jarraitzen dute.
 - Bilatu irteeran ⌘F bidez; fitxa berriek uneko lan-direktorioa hartzen dute.
+- Terminaleko fitxa bakoitzak erakusten du bere AA agentea lanean ari den ala zure zain dagoen, eta zenbat memoria erabiltzen duen. Jarri lotan inaktibo dauden agenteak memoria hori askatzeko; fitxa hautatzean elkarrizketa bera irekitzen da berriro. Terminaleko fitxak itzuli egiten dira proiektu bat berriro irekitzean.
 - Shift+Enter bidez lerro anitzeko aginduak sar daitezke. Lerro anitzeko testua, fitxategiak eta irudiak itsats daitezke; irudiak aldi baterako PNG gisa mantentzen dira eta komatxo arteko bide gisa txertatzen dira.
 - Markdown eta HTML aurrebista testuaren alboan, idatzi ahala eguneratua (⇧⌘V edo fitxaren goiko eskuineko botoiak).
   Markdowna cmark-gfm bidez bistaratzen da, GitHubek erabiltzen duen motorrarekin: taulak, zeregin-zerrendak, testu marratua eta esteka automatikoak.

@@ -14,6 +14,9 @@ Initial release candidate in preparation. This entry describes the candidate's c
 - Automatic saving after a 500 ms typing pause and before closing. Save conflicts and failures retain edits in the tab and offer saving a copy.
 - Confirmation before closing terminal sessions with running commands, including background jobs and application quit. Hiding a terminal panel leaves its sessions running.
 - A terminal built on libghostty, drawn on the GPU, with full input method support, a scroll bar, shell integration, output search, and new terminal tabs that inherit the working directory. Hidden terminals stop drawing and free their GPU memory.
+- Terminal tabs show whether an AI agent (Claude Code, Codex, Antigravity or OpenCode) is working or waiting for input, whether another command is running, and the memory in use.
+- Terminal tabs can sleep: their programs stop and free their memory, and selecting the tab opens the same AI conversation, or the folder with the last screen, again. "Sleep Idle AI Tabs" (View menu, or right-click a tab) does this for every background agent that has finished. A tab with anything else running asks first.
+- Terminal tabs return when a project is reopened. They stay asleep until selected.
 - Multiline prompt input with Shift+Enter and pasting of text, files and images. Pasted images are temporary PNG files inserted as quoted paths.
 - Live Markdown and HTML previews beside the source text. Markdown uses cmark-gfm with tables, task lists, strikethrough and autolinks.
 - Project-wide fuzzy file search by pressing Shift twice.

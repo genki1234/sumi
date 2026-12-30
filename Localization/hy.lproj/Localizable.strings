@@ -61,6 +61,7 @@
 "Terminal" = "Տերմինալ";
 "Swap Terminal and Project" = "Փոխանակել տերմինալն ու նախագիծը";
 "Maximize Terminal" = "Առավելացնել տերմինալը";
+"Sleep Idle AI Tabs" = "Քնեցնել անգործ ԱԲ ներդիրները";
 "Soft-Wrap" = "Տողերի փաթաթում";
 "Toggle Preview" = "Միացնել կամ անջատել նախադիտումը";
 "Increase Font Size" = "Մեծացնել տառաչափը";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Թաքցնել տերմինալը";
 "Close" = "Փակել";
-"Local" = "Տեղային";
-"Local (%ld)" = "Տեղային (%ld)";
+"Sleep Tab" = "Քնեցնել ներդիրը";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Փակե՞լ տերմինալի գործող աշխատաշրջանները։";
 "These processes will be stopped:" = "Այս գործընթացները կդադարեցվեն․";
 "Cancel" = "Չեղարկել";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Հրաման է կատարվում";
+"Working" = "Աշխատում է";
+"Waiting for Input" = "Սպասում է մուտքագրման";
+"Asleep" = "Քնած է";
+"Local" = "Տեղային";
+"Local (%ld)" = "Տեղային (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Պահել պատճենը…";

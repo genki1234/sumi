@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Interschimbă terminalul și proiectul";
 "Maximize Terminal" = "Maximizează terminalul";
+"Sleep Idle AI Tabs" = "Adoarme filele IA inactive";
 "Soft-Wrap" = "Încadrare pe lățime";
 "Toggle Preview" = "Comută previzualizarea";
 "Increase Font Size" = "Mărește fontul";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Ascunde terminalul";
 "Close" = "Închide";
-"Local" = "Local";
-"Local (%ld)" = "Local (%ld)";
+"Sleep Tab" = "Adoarme fila";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Închideți sesiunile de terminal active?";
 "These processes will be stopped:" = "Aceste procese vor fi oprite:";
 "Cancel" = "Renunță";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Se execută o comandă";
+"Working" = "Lucrează";
+"Waiting for Input" = "Așteaptă introducerea";
+"Asleep" = "Adormită";
+"Local" = "Local";
+"Local (%ld)" = "Local (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Salvează o copie…";

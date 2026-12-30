@@ -33,6 +33,7 @@ Agentinizi daxili terminalda işə salın, işlədiyi fayllara klikləyərək on
 - Yazmağa 500 ms fasilə verəndə və bağlamazdan əvvəl fayllar avtomatik saxlanılır. Xarici dəyişiklik və ya saxlama xətası baş verərsə, düzəlişləriniz vərəqdə qalır və nüsxə saxlamaq imkanı verilir.
 - Əmrlər işləyən terminalı bağlayarkən təsdiq tələb olunur. Bura arxa plan işləri və tətbiqdən çıxış da daxildir. Paneli gizlətmək seansları dayandırmır.
 - Çıxışda ⌘F ilə axtarın; yeni vərəqlər cari iş qovluğunu götürür.
+- Hər terminal vərəqi AI agentinin işlədiyini, yoxsa sizi gözlədiyini və nə qədər yaddaş istifadə etdiyini göstərir. Yaddaşı boşaltmaq üçün boşda olan agentləri yuxuya verin; vərəqi seçəndə eyni söhbət yenidən açılır. Layihəni yenidən açanda terminal vərəqləri geri qayıdır.
 - Shift+Enter çoxsətirli sorğu daxil etməyə imkan verir. Çoxsətirli mətn, fayl və şəkillər yapışdırıla bilər; şəkillər müvəqqəti PNG kimi saxlanılır və yolları dırnaq içində daxil edilir.
 - Markdown və HTML önizləməsi mətnin yanında göstərilir və yazdıqca yenilənir (⇧⌘V və ya vərəqin sağ yuxarısındakı düymələr).
   Markdown GitHub-un da istifadə etdiyi cmark-gfm ilə göstərilir: cədvəllər, tapşırıq siyahıları, üstündən xətt çəkilmiş mətn və avtomatik keçidlər.

@@ -33,6 +33,7 @@ Padagana ang imong agent sa built-in nga terminal, i-klik ang mga file nga iyang
 - Awtomatikong tipigan ang mga file human sa 500 ms nga paghunong sa pag-type ug sa dili pa isira. Kon adunay mga pag-usab gikan sa gawas o kapakyasan sa pagtipig, magpabilin ang imong mga pag-usab sa tab, uban sa kapilian nga magtipig og kopya.
 - Ang pagsira sa terminal nga adunay nagdagan nga mga sugo mangayo og kumpirmasyon, lakip ang mga trabaho sa background ug paggawas sa app. Kon tagoon ang panel, magpadayon ang mga sesyon.
 - Pangitaa ang output gamit ang ⌘F; ang bag-ong mga tab mogamit sa kasamtangang working directory.
+- Gipakita sa matag terminal tab kon nagtrabaho ba ang AI agent niini o naghulat kanimo, ug pila ka memorya ang gigamit niini. Patulga ang mga agent nga walay buhat aron mapagawas kana nga memorya; kon pilion ang tab, moabli pag-usab ang mao ra nga panag-istorya. Mobalik ang mga terminal tab kon ablihan nimo pag-usab ang proyekto.
 - Ang Shift+Enter motugot sa prompt nga adunay daghang linya. Mahimong ipapilit ang teksto nga daghang linya, mga file ug hulagway; tipigan ang mga hulagway isip temporaryong PNG ug isulod ang ilang path nga naa sa mga marka sa kinutlo.
 - Ang preview sa Markdown ug HTML anaa tupad sa teksto ug mausab samtang nag-type (⇧⌘V, o ang mga buton sa ibabaw nga tuo sa tab).
   Ang Markdown gipakita gamit ang cmark-gfm, nga gigamit usab sa GitHub: mga lamesa, lista sa buluhaton, kinurit nga teksto ug awtomatikong mga link.

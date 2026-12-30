@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Sinthanitsani Malo a Terminal ndi Pulojekiti";
 "Maximize Terminal" = "Kulitsani Terminal Mokwanira";
+"Sleep Idle AI Tabs" = "Gonetsani ma tabu a AI osagwira ntchito";
 "Soft-Wrap" = "Pindani Mizere";
 "Toggle Preview" = "Onetsani/Bisani Chithunzithunzi";
 "Increase Font Size" = "Kulitsani Zilembo";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Bisani Terminal";
 "Close" = "Tsekani";
-"Local" = "Ya pa Kompyutayi";
-"Local (%ld)" = "Ya pa Kompyutayi (%ld)";
+"Sleep Tab" = "Gonetsani tabu";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Mutseke magawo a terminal omwe akugwira ntchito?";
 "These processes will be stopped:" = "Ntchito izi ziyimitsidwa:";
 "Cancel" = "Letsani";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Lamulo likuyenda";
+"Working" = "Ikugwira ntchito";
+"Waiting for Input" = "Ikudikira zolowetsa";
+"Asleep" = "Yagona";
+"Local" = "Ya pa Kompyutayi";
+"Local (%ld)" = "Ya pa Kompyutayi (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Sungani Kope…";

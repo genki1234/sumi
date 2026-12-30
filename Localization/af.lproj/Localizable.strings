@@ -61,6 +61,7 @@
 "Terminal" = "Terminaal";
 "Swap Terminal and Project" = "Ruil terminaal en projek om";
 "Maximize Terminal" = "Maksimeer terminaal";
+"Sleep Idle AI Tabs" = "Laat ledige KI-oortjies slaap";
 "Soft-Wrap" = "Vou reëls om";
 "Toggle Preview" = "Wys/versteek voorskou";
 "Increase Font Size" = "Vergroot lettergrootte";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Versteek terminaal";
 "Close" = "Sluit";
-"Local" = "Plaaslik";
-"Local (%ld)" = "Plaaslik (%ld)";
+"Sleep Tab" = "Laat oortjie slaap";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Sluit lopende terminaalsessies?";
 "These processes will be stopped:" = "Hierdie prosesse sal gestop word:";
 "Cancel" = "Kanselleer";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Voer tans ’n opdrag uit";
+"Working" = "Werk tans";
+"Waiting for Input" = "Wag vir invoer";
+"Asleep" = "Slaap";
+"Local" = "Plaaslik";
+"Local (%ld)" = "Plaaslik (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Stoor 'n kopie…";

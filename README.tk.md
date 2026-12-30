@@ -33,6 +33,7 @@ Agentiňizi içerki terminalda işlediň, onuň üýtgedýän faýllaryny basyp 
 - Faýllar ýazuwda 500 ms arakesmeden soň we ýapylmazdan öň awtomatik saklanýar. Daşarky üýtgeşmeler ýa-da saklamak şowsuz bolanda düzedişleriňiz goýma içinde galýar, nusga saklamak mümkinçiligi bolýar.
 - Buýruklary işleýän terminaly ýapmak tassyklama soraýar, şol sanda yzky işler we programmadan çykmak üçin. Paneli gizlemek sessiýalary işletmäge dowam edýär.
 - Çykyşy ⌘F bilen gözläň; täze goýmalar häzirki iş bukjasyny alýar.
+- Her terminal goýmasy AI agentiniň işleýändigini ýa-da size garaşýandygyny we näçe ýat ulanýandygyny görkezýär. Şol ýady boşatmak üçin boş duran agentleri ukuda goýuň; goýmany saýlanyňyzda şol bir gepleşik gaýtadan açylýar. Taslamany gaýtadan açanyňyzda terminal goýmalary gaýdyp gelýär.
 - Shift+Enter köp setirli sorag girizmegi saklaýar. Köp setirli tekst, faýl we surat ýelmemek bolýar; suratlar wagtlaýyn PNG bolup saklanýar we olaryň ýollary dyrnak içinde goýulýar.
 - Markdown we HTML öňünden görnüşi tekstiň ýanynda bolup, ýazanyňyzda täzelenýär (⇧⌘V ýa-da goýmanyň sag ýokarky düwmeleri). Markdown GitHub-yň ulanýan cmark-gfm-i bilen görkezilýär: tablisalar, iş sanawlary, üsti çyzylan tekst we awtomatik baglanyşyklar.
 - Ähli ýerde gözle: Shift-i iki gezek basyp taslamadaky islendik faýly takmynan gabat gelýän at bilen tapyň. Onuň Hereketler goýmasy (⇧⌘A) islendik menýu buýrugyny ady boýunça işledýär, Tekst goýmasy (⇧⌘F) bolsa taslamanyň ähli faýllarynyň tekstinde gözleýär.

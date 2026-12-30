@@ -33,6 +33,7 @@ Laat jou agent in die ingeboude terminaal loop, klik op die lêers waarmee dit w
 - Lêers word outomaties gestoor ná 'n tikpouse van 500 ms en voordat hulle toegemaak word. Eksterne veranderinge en stoorfoute laat jou wysigings in die oortjie behoue bly, met 'n opsie om 'n kopie te stoor.
 - Wanneer jy 'n terminaal met lopende opdragte sluit, word bevestiging gevra. Dit sluit agtergrondtake en die afsluit van die toepassing in. As jy die paneel versteek, bly die sessies loop.
 - Soek in uitvoer met ⌘F; nuwe oortjies neem die huidige werksgids oor.
+- Elke terminaaloortjie wys of sy KI-agent werk of vir jou wag, en hoeveel geheue dit gebruik. Laat ledige agente slaap om daardie geheue vry te stel; kies die oortjie om dieselfde gesprek weer oop te maak. Terminaaloortjies kom terug wanneer jy ’n projek weer oopmaak.
 - Shift+Enter behou meerreëlige invoer vir jou opdrag. Jy kan meerreëlige teks, lêers en beelde plak. Beelde word as tydelike PNG-lêers gehou en as paaie tussen aanhalingstekens ingevoeg.
 - Voorskoue van Markdown en HTML verskyn langs die teks en werk by terwyl jy tik (⇧⌘V, of die knoppies regs bo in die oortjie).
   Markdown word met cmark-gfm vertoon, die weergawe-enjin wat GitHub gebruik: tabelle, taaklyste, deurgehaalde teks en outomatiese skakels.

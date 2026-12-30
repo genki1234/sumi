@@ -33,6 +33,7 @@ E holo i kāu ʻelele ma ka terminal i kūkulu ʻia i loko, e kaomi i nā faila 
 - Mālama ʻakomi ʻia nā faila ma hope o ka hoʻomaha kikokiko o 500 ms a ma mua o ka pani ʻana. Inā loli ka faila ma waho a i ʻole hāʻule ka mālama ʻana, noho kāu mau hoʻoponopono ma ke kapu, me ke koho e mālama i kope.
 - Pono ka hōʻoia ke pani i terminal e holo ana nā kauoha, me nā hana ma hope a me ka haʻalele ʻana i ka polokalamu. Ke hūnā i ka papa, hoʻomau nā kau i ka holo.
 - E huli ma ka hopena me ⌘F; loaʻa i nā kapu hou ka waihona hana o kēia manawa.
+- Hōʻike kēlā me kēia kapu pahu kauoha inā e hana ana kona ʻākena AI a i ʻole e kali ana iā ʻoe, a me ka nui o ka hoʻomanaʻo e hoʻohana ʻia nei. E hoʻomoe i nā ʻākena palaualelo e hoʻokuʻu i kēlā hoʻomanaʻo; ke koho ʻia ke kapu, wehe hou ʻia ka kamaʻilio like. Hoʻi mai nā kapu pahu kauoha ke wehe hou ʻoe i kahi papahana.
 - Na Shift+Enter e ʻae i ke komo ʻana o nā noi me nā lālani he nui. Hiki ke hoʻopili i ke kikokikona lālani nui, nā faila a me nā kiʻi; mālama ʻia nā kiʻi ma ke ʻano he PNG no ka manawa pōkole a hoʻokomo ʻia ko lākou ala i loko o nā kaha puanaʻī.
 - Aia ka nānā mua Markdown me HTML ma ka ʻaoʻao o ke kikokikona, a hōʻano hou ia i ka wā e kikokiko ai (⇧⌘V, a i ʻole nā pihi ma luna ʻākau o ke kapu).
   Hōʻike ʻia ka Markdown me cmark-gfm, ka mīkini i hoʻohana ʻia e GitHub: nā pākaukau, nā papa hana, ke kikokikona i kaha ʻia ma waena a me nā loulou ʻakomi.

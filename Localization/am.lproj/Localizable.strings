@@ -61,6 +61,7 @@
 "Terminal" = "ተርሚናል";
 "Swap Terminal and Project" = "ተርሚናልንና ፕሮጀክትን አቀያይር";
 "Maximize Terminal" = "ተርሚናልን አስፋ";
+"Sleep Idle AI Tabs" = "ስራ ፈት የAI ትሮችን አስተኛ";
 "Soft-Wrap" = "መስመሮችን በማሳያው ስፋት ልክ አስማማ";
 "Toggle Preview" = "ቅድመ እይታን አሳይ/ደብቅ";
 "Increase Font Size" = "የፊደል መጠን ጨምር";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "ተርሚናልን ደብቅ";
 "Close" = "ዝጋ";
-"Local" = "አካባቢያዊ";
-"Local (%ld)" = "አካባቢያዊ (%ld)";
+"Sleep Tab" = "ትሩን አስተኛ";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "እየሠሩ ያሉትን የተርሚናል ክፍለ ጊዜዎች ይዝጉ?";
 "These processes will be stopped:" = "እነዚህ ሂደቶች ይቆማሉ፦";
 "Cancel" = "ይቅር";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "ትዕዛዝ እየሄደ ነው";
+"Working" = "እየሰራ ነው";
+"Waiting for Input" = "ግቤት እየጠበቀ ነው";
+"Asleep" = "ተኝቷል";
+"Local" = "አካባቢያዊ";
+"Local (%ld)" = "አካባቢያዊ (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "ቅጂ አስቀምጥ…";

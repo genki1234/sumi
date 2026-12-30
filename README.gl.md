@@ -33,6 +33,7 @@ Executa o teu axente no terminal integrado, abre cun clic os ficheiros cos que t
 - Os ficheiros gárdanse automaticamente tras unha pausa de escritura de 500 ms e antes de pecharse. Ante cambios externos ou erros ao gardar, as túas modificacións quedan na lapela coa opción de gardar unha copia.
 - Pechar un terminal con ordes en execución pide confirmación, incluíndo tarefas en segundo plano e a saída da aplicación. Agochar o panel mantén as sesións en execución.
 - Busca na saída con ⌘F; as novas lapelas herdan o directorio de traballo actual.
+- Cada lapela do terminal mostra se o seu axente de IA está traballando ou agardando por ti, e canta memoria usa. Suspende os axentes inactivos para liberar esa memoria; ao seleccionar a lapela ábrese de novo a mesma conversa. As lapelas do terminal volven cando abres de novo un proxecto.
 - Shift+Enter permite introducir instrucións de varias liñas. Pódense pegar textos de varias liñas, ficheiros e imaxes; as imaxes consérvanse como PNG temporais e insírense como rutas entre comiñas.
 - Vista previa de Markdown e HTML xunto ao texto, actualizada mentres escribes (⇧⌘V ou os botóns da esquina superior dereita da lapela).
   Markdown represéntase con cmark-gfm, o motor que usa GitHub: táboas, listas de tarefas, texto riscado e ligazóns automáticas.

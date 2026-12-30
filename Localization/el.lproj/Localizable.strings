@@ -61,6 +61,7 @@
 "Terminal" = "Τερματικό";
 "Swap Terminal and Project" = "Εναλλαγή θέσεων τερματικού και έργου";
 "Maximize Terminal" = "Μεγιστοποίηση τερματικού";
+"Sleep Idle AI Tabs" = "Αναστολή αδρανών καρτελών AI";
 "Soft-Wrap" = "Αναδίπλωση γραμμών";
 "Toggle Preview" = "Εμφάνιση/απόκρυψη προεπισκόπησης";
 "Increase Font Size" = "Αύξηση μεγέθους γραμματοσειράς";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Απόκρυψη τερματικού";
 "Close" = "Κλείσιμο";
-"Local" = "Τοπικό";
-"Local (%ld)" = "Τοπικό (%ld)";
+"Sleep Tab" = "Αναστολή καρτέλας";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Να κλείσουν οι ενεργές συνεδρίες τερματικού;";
 "These processes will be stopped:" = "Αυτές οι διεργασίες θα διακοπούν:";
 "Cancel" = "Ακύρωση";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Εκτελείται εντολή";
+"Working" = "Εργάζεται";
+"Waiting for Input" = "Αναμονή για είσοδο";
+"Asleep" = "Σε αναστολή";
+"Local" = "Τοπικό";
+"Local (%ld)" = "Τοπικό (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Αποθήκευση αντιγράφου…";

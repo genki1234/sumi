@@ -33,6 +33,7 @@ Exécutez votre agent dans le terminal intégré, ouvrez les fichiers qu’il mo
 - Les fichiers sont enregistrés automatiquement après une pause de saisie de 500 ms et avant leur fermeture. En cas de modification externe ou d’échec d’enregistrement, vos changements restent dans l’onglet et vous pouvez en enregistrer une copie.
 - La fermeture d’un terminal contenant des commandes en cours demande confirmation, y compris pour les tâches en arrière-plan et lorsque vous quittez l’application. Masquer le panneau laisse les sessions actives.
 - Recherchez dans la sortie avec ⌘F ; les nouveaux onglets reprennent le répertoire de travail courant.
+- Chaque onglet du terminal indique si son agent IA travaille ou vous attend, et la mémoire qu’il utilise. Mettez en veille les agents inactifs pour libérer cette mémoire ; sélectionner l’onglet rouvre la même conversation. Les onglets du terminal reviennent quand vous rouvrez un projet.
 - Shift+Enter conserve la saisie des invites sur plusieurs lignes. Le collage accepte du texte multiligne, des fichiers et des images ; les images sont conservées dans des fichiers PNG temporaires dont les chemins sont insérés entre guillemets.
 - Les aperçus Markdown et HTML s’affichent à côté du texte et s’actualisent pendant la saisie (⇧⌘V ou les boutons en haut à droite de l’onglet).
   Le Markdown est rendu avec cmark-gfm, le moteur utilisé par GitHub : tableaux, listes de tâches, texte barré et liens automatiques sont pris en charge.

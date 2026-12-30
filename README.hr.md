@@ -33,6 +33,7 @@ Pokrenite agenta u ugrađenom terminalu, kliknite datoteke koje mijenja da biste
 - Datoteke se automatski spremaju nakon stanke u tipkanju od 500 ms i prije zatvaranja. Vanjske promjene i neuspješno spremanje zadržavaju vaše izmjene u kartici, uz mogućnost spremanja kopije.
 - Zatvaranje terminala s pokrenutim naredbama traži potvrdu, uključujući poslove u pozadini i izlazak iz aplikacije. Skrivanje ploče ne prekida sesije.
 - Pretražite izlaz prečacem ⌘F; nove kartice nasljeđuju trenutačni radni direktorij.
+- Svaka kartica terminala pokazuje radi li njezin AI agent ili čeka vas te koliko memorije koristi. Uspavajte neaktivne agente kako biste oslobodili tu memoriju; odabirom kartice ponovno se otvara isti razgovor. Kartice terminala vraćaju se kad ponovno otvorite projekt.
 - Shift+Enter čuva višeredni unos upita. Lijepljenje podržava višeredni tekst, datoteke i slike; slike se čuvaju kao privremeni PNG-ovi i umeću kao putanje u navodnicima.
 - Pretpregled Markdowna i HTML-a uz tekst osvježava se tijekom tipkanja (⇧⌘V ili gumbi gore desno na kartici). Markdown prikazuje cmark-gfm, isti mehanizam koji koristi GitHub: tablice, popisi zadataka, precrtavanje i automatske poveznice.
 - Traži svugdje: dvaput pritisnite Shift za neizrazito traženje bilo koje datoteke u projektu prema nazivu. Kartica Radnje (⇧⌘A) pokreće bilo koju naredbu izbornika prema nazivu, a kartica Tekst (⇧⌘F) pretražuje tekst svih datoteka projekta.

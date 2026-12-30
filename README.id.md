@@ -33,6 +33,7 @@ Jalankan agen di terminal bawaan, klik berkas yang disentuhnya untuk membukanya,
 - Berkas disimpan otomatis setelah jeda mengetik 500 ms dan sebelum ditutup. Perubahan eksternal dan kegagalan penyimpanan tetap mempertahankan edit Anda di tab, dengan pilihan menyimpan salinan.
 - Menutup terminal dengan perintah yang sedang berjalan memerlukan konfirmasi, termasuk tugas latar belakang dan saat keluar dari aplikasi. Menyembunyikan panel tetap membiarkan sesi berjalan.
 - Cari keluaran dengan ⌘F; tab baru mewarisi direktori kerja saat ini.
+- Setiap tab terminal menunjukkan apakah agen AI-nya sedang bekerja atau menunggu Anda, serta berapa memori yang digunakannya. Tidurkan agen yang menganggur untuk membebaskan memori itu; memilih tab akan membuka kembali percakapan yang sama. Tab terminal kembali saat Anda membuka ulang proyek.
 - Shift+Enter mempertahankan masukan prompt multibaris. Penempelan mendukung teks multibaris, berkas, dan gambar; gambar disimpan sebagai PNG sementara dan disisipkan sebagai jalur di dalam tanda kutip.
 - Pratinjau Markdown dan HTML di samping teks diperbarui saat mengetik (⇧⌘V atau tombol di kanan atas tab). Markdown dirender dengan cmark-gfm, perender yang dipakai GitHub: tabel, daftar tugas, coretan, dan tautan otomatis.
 - Cari di Mana Saja: tekan Shift dua kali untuk menemukan berkas apa pun dalam proyek melalui pencocokan nama secara samar. Tab Tindakan (⇧⌘A) menjalankan perintah menu apa pun berdasarkan namanya, dan tab Teks (⇧⌘F) mencari teks di setiap berkas proyek.

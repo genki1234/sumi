@@ -33,6 +33,7 @@ Start Ären Agent am agebauten Terminal, klickt op d'Dateien, déi e verännert,
 - Dateie ginn no enger Tipppaus vu 500 ms a virum Zoumaachen automatesch gespäichert. Bei externen Ännerungen oder Späicherfeeler bleiwen Är Ännerungen am Tab, mat der Méiglechkeet eng Kopie ze späicheren.
 - D'Zoumaache vun engem Terminal mat lafende Befeeler freet no Bestätegung, och bei Hannergrondaarbechten a beim Verloosse vun der App. Wann Dir de Panew verstoppt, lafen d'Sessioune weider.
 - Sicht am Output mat ⌘F; nei Tabs iwwerhuelen den aktuelle Schaffdossier.
+- All Terminal-Tab weist, ob säin KI-Agent schafft oder op Iech waart, a wéi vill Späicher hie benotzt. Leet inaktiv Agente schlofen, fir dee Späicher fräizeginn; wann Dir den Tab auswielt, geet datselwecht Gespréich erëm op. D’Terminal-Tabs kommen zréck, wann Dir e Projet nei opmaacht.
 - Shift+Enter behält d'Agab vu Prompts iwwer méi Zeilen. Apeche ënnerstëtzt méizeilegen Text, Dateien a Biller; Biller ginn als temporär PNG-Dateie gehalen an als Weeër an Zitatzeechen agesat.
 - D'Virschau vu Markdown an HTML nieft dem Text gëtt beim Tippen aktualiséiert (⇧⌘V oder d'Knäppercher uewe riets am Tab). Markdown gëtt mat cmark-gfm duergestallt, deem selwechte Renderer wéi bei GitHub: Tabellen, Aufgabelëschten, duerchgestrachenen Text an automatesch Linken.
 - Iwwerall sichen: dréckt zweemol op Shift, fir all Datei am Projet mat enger ongeféierer Nummssich ze fannen. Säin Tab Aktiounen (⇧⌘A) féiert all Menübefeel no sengem Numm aus, a säin Tab Text (⇧⌘F) sicht am Text vun all Datei vum Projet.

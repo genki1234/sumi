@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Pààrọ̀ ipò terminal àti iṣẹ́ àkànṣe";
 "Maximize Terminal" = "Mú terminal tóbi";
+"Sleep Idle AI Tabs" = "Mú àwọn táàbù AI tí kò ṣiṣẹ́ sùn";
 "Soft-Wrap" = "Yí àwọn ìlà padà sí ìbú ìwò";
 "Toggle Preview" = "Fi àwòtẹ́lẹ̀ hàn tàbí pamọ́";
 "Increase Font Size" = "Mú ìwọ̀n lẹ́tà pọ̀ sí i";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Fi terminal pamọ́";
 "Close" = "Ti";
-"Local" = "Lórí ẹ̀rọ yìí";
-"Local (%ld)" = "Lórí ẹ̀rọ yìí (%ld)";
+"Sleep Tab" = "Mú táàbù sùn";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Ṣé kí a ti àwọn àkókò terminal tó ń ṣiṣẹ́?";
 "These processes will be stopped:" = "Àwọn ìlànà wọ̀nyí yóò dá dúró:";
 "Cancel" = "Fagilé";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Àṣẹ kan ń ṣiṣẹ́";
+"Working" = "Ó ń ṣiṣẹ́";
+"Waiting for Input" = "Ó ń dúró de ìtẹ̀wọlé";
+"Asleep" = "Ó ń sùn";
+"Local" = "Lórí ẹ̀rọ yìí";
+"Local (%ld)" = "Lórí ẹ̀rọ yìí (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Fipamọ́ ẹ̀dà kan…";

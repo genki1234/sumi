@@ -61,6 +61,7 @@
 "Terminal" = "Terminál";
 "Swap Terminal and Project" = "Prohodit terminál a projekt";
 "Maximize Terminal" = "Maximalizovat terminál";
+"Sleep Idle AI Tabs" = "Uspat nečinné panely AI";
 "Soft-Wrap" = "Zalamování řádků";
 "Toggle Preview" = "Zobrazit/skrýt náhled";
 "Increase Font Size" = "Zvětšit písmo";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Skrýt terminál";
 "Close" = "Zavřít";
-"Local" = "Místní";
-"Local (%ld)" = "Místní (%ld)";
+"Sleep Tab" = "Uspat panel";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Zavřít běžící relace terminálu?";
 "These processes will be stopped:" = "Tyto procesy budou zastaveny:";
 "Cancel" = "Zrušit";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Běží příkaz";
+"Working" = "Pracuje";
+"Waiting for Input" = "Čeká na vstup";
+"Asleep" = "Uspáno";
+"Local" = "Místní";
+"Local (%ld)" = "Místní (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Uložit kopii…";

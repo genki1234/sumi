@@ -33,6 +33,7 @@ Execute seu agente no terminal integrado, clique nos arquivos que ele modifica p
 - Os arquivos são salvos automaticamente após uma pausa de 500 ms na digitação e antes de fechar. Em caso de alterações externas ou falhas ao salvar, suas edições permanecem na aba, com a opção de salvar uma cópia.
 - Fechar um terminal com comandos em execução exige confirmação, inclusive para tarefas em segundo plano e ao sair do aplicativo. Ocultar o painel mantém as sessões em execução.
 - Pesquise na saída com ⌘F; novas abas herdam o diretório de trabalho atual.
+- Cada aba do terminal mostra se o agente de IA está trabalhando ou esperando por você, e quanta memória ele usa. Suspenda agentes ociosos para liberar essa memória; selecionar a aba abre a mesma conversa novamente. As abas do terminal voltam quando você reabre um projeto.
 - Shift+Enter permite inserir quebras de linha no prompt. É possível colar texto com várias linhas, arquivos e imagens; as imagens são mantidas como PNGs temporários e inseridas como caminhos entre aspas.
 - A pré-visualização de Markdown e HTML aparece ao lado do texto e é atualizada durante a digitação (⇧⌘V ou os botões no canto superior direito da aba).
   O Markdown é renderizado com cmark-gfm, o mecanismo usado pelo GitHub, com tabelas, listas de tarefas, texto tachado e links automáticos.

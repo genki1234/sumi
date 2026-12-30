@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Ampifamadiho ny Terminal sy ny Tetikasa";
 "Maximize Terminal" = "Ampitomboy Hatrany ny Terminal";
+"Sleep Idle AI Tabs" = "Ampatorio ireo kiheba AI tsy miasa";
 "Soft-Wrap" = "Famonosana Andalana";
 "Toggle Preview" = "Asehoy/Afeno ny Topi-maso";
 "Increase Font Size" = "Ampitomboy ny Haben'ny Soratra";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Afeno ny Terminal";
 "Close" = "Akatona";
-"Local" = "Eto an-toerana";
-"Local (%ld)" = "Eto an-toerana (%ld)";
+"Sleep Tab" = "Ampatorio ny kiheba";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Hakatona ve ireo fotoam-piasana terminal mandeha?";
 "These processes will be stopped:" = "Hatsahatra ireto zotram-piasana ireto:";
 "Cancel" = "Aoka Ihany";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Mandeha ny baiko";
+"Working" = "Miasa";
+"Waiting for Input" = "Miandry fampidirana";
+"Asleep" = "Matory";
+"Local" = "Eto an-toerana";
+"Local (%ld)" = "Eto an-toerana (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Tehirizo ny Dika Mitovy…";

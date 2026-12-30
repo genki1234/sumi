@@ -61,6 +61,7 @@
 "Terminal" = "Tashar umarni";
 "Swap Terminal and Project" = "Musanya wuraren tashar umarni da aiki";
 "Maximize Terminal" = "Faɗaɗa tashar umarni";
+"Sleep Idle AI Tabs" = "Sa shafukan AI marasa aiki su yi barci";
 "Soft-Wrap" = "Nannaɗe layuka";
 "Toggle Preview" = "Nuna/ɓoye samfoti";
 "Increase Font Size" = "Ƙara girman rubutu";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Ɓoye tashar umarni";
 "Close" = "Rufe";
-"Local" = "Na gida";
-"Local (%ld)" = "Na gida (%ld)";
+"Sleep Tab" = "Sa shafin ya yi barci";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "A rufe zaman tashar umarni da ke gudana?";
 "These processes will be stopped:" = "Za a dakatar da waɗannan matakai:";
 "Cancel" = "Soke";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Ana gudanar da umarni";
+"Working" = "Yana aiki";
+"Waiting for Input" = "Yana jiran shigarwa";
+"Asleep" = "Yana barci";
+"Local" = "Na gida";
+"Local (%ld)" = "Na gida (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Ajiye kwafi…";

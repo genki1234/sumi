@@ -61,6 +61,7 @@
 "Terminal" = "Terminál";
 "Swap Terminal and Project" = "Terminál és projekt helyének felcserélése";
 "Maximize Terminal" = "Terminál maximalizálása";
+"Sleep Idle AI Tabs" = "Tétlen MI-lapok altatása";
 "Soft-Wrap" = "Sortördelés";
 "Toggle Preview" = "Előnézet megjelenítése/elrejtése";
 "Increase Font Size" = "Betűméret növelése";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Terminál elrejtése";
 "Close" = "Bezárás";
-"Local" = "Helyi";
-"Local (%ld)" = "Helyi (%ld)";
+"Sleep Tab" = "Lap altatása";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Bezárja a futó terminál-munkameneteket?";
 "These processes will be stopped:" = "A következő folyamatok leállnak:";
 "Cancel" = "Mégse";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Parancs fut";
+"Working" = "Dolgozik";
+"Waiting for Input" = "Bemenetre vár";
+"Asleep" = "Alszik";
+"Local" = "Helyi";
+"Local (%ld)" = "Helyi (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Másolat mentése…";

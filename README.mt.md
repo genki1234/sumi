@@ -33,6 +33,7 @@ Editur tat-test ħafif għal macOS, mibni biex jaħdem flimkien ma' aġenti tal-
 - Il-fajls jiġu ssejvjati awtomatikament wara pawża ta' 500 ms fit-tajpjar u qabel jingħalqu. Bidliet esterni u fallimenti fis-sejvjar iħallu l-bidliet tiegħek fit-tab, bl-għażla li tissejvja kopja.
 - L-għeluq ta' terminal bi kmandi għaddejjin jitlob konferma, inklużi xogħlijiet fl-isfond u meta toħroġ mill-applikazzjoni. Meta taħbi l-panew, is-sessjonijiet jibqgħu għaddejjin.
 - Fittex fl-output b'⌘F; tabs ġodda jirtu d-direttorju tax-xogħol attwali.
+- Kull tab tat-terminal turi jekk l-aġent tal-AI tagħha hux qed jaħdem jew qed jistenniek, u kemm qed juża memorja. Raqqad l-aġenti inattivi biex teħles dik il-memorja; meta tagħżel it-tab terġa’ tinfetaħ l-istess konversazzjoni. It-tabs tat-terminal jerġgħu lura meta terġa’ tiftaħ proġett.
 - Shift+Enter iżomm l-input ta' struzzjonijiet fuq diversi linji. Tista' twaħħal test b'diversi linji, fajls u stampi; l-istampi jinżammu bħala PNG temporanji u jiddaħħlu bħala mogħdijiet bejn il-virgoletti.
 - Il-previżjoni ta' Markdown u HTML ħdejn it-test tiġġedded waqt it-tajpjar (⇧⌘V jew il-buttuni fuq il-lemin nett tat-tab). Markdown jintwera b'cmark-gfm, l-istess magna li juża GitHub: tabelli, listi ta' kompiti, test maqtugħ u links awtomatiċi.
 - Fittex Kullimkien: agħfas Shift darbtejn biex issib kwalunkwe fajl fil-proġett permezz ta' tqabbil approssimattiv tal-isem. It-tab Azzjonijiet tiegħu (⇧⌘A) tħaddem kwalunkwe kmand tal-menu bl-isem, u t-tab Test (⇧⌘F) tfittex fit-test ta' kull fajl tal-proġett.

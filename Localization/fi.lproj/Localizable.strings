@@ -61,6 +61,7 @@
 "Terminal" = "Pääte";
 "Swap Terminal and Project" = "Vaihda päätteen ja projektin paikkoja";
 "Maximize Terminal" = "Suurenna pääte";
+"Sleep Idle AI Tabs" = "Aseta joutilaat tekoälyvälilehdet lepotilaan";
 "Soft-Wrap" = "Rivitä ikkunan leveyteen";
 "Toggle Preview" = "Vaihda esikatselun näkyvyyttä";
 "Increase Font Size" = "Suurenna tekstikokoa";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Kätke pääte";
 "Close" = "Sulje";
-"Local" = "Paikallinen";
-"Local (%ld)" = "Paikallinen (%ld)";
+"Sleep Tab" = "Aseta välilehti lepotilaan";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Suljetaanko käynnissä olevat pääteistunnot?";
 "These processes will be stopped:" = "Seuraavat prosessit pysäytetään:";
 "Cancel" = "Peruuta";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Suorittaa komentoa";
+"Working" = "Työskentelee";
+"Waiting for Input" = "Odottaa syötettä";
+"Asleep" = "Lepotilassa";
+"Local" = "Paikallinen";
+"Local (%ld)" = "Paikallinen (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Tallenna kopio…";

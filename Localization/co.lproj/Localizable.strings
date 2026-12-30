@@ -61,6 +61,7 @@
 "Terminal" = "Terminale";
 "Swap Terminal and Project" = "Scambià terminale è prughjettu";
 "Maximize Terminal" = "Ingrandisce u terminale";
+"Sleep Idle AI Tabs" = "Addurmintà e linguette IA inattive";
 "Soft-Wrap" = "Ripiegà e linee";
 "Toggle Preview" = "Mustrà/piattà l'anteprima";
 "Increase Font Size" = "Ingrandisce i caratteri";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Piattà u terminale";
 "Close" = "Chjode";
-"Local" = "Lucale";
-"Local (%ld)" = "Lucale (%ld)";
+"Sleep Tab" = "Addurmintà a linguetta";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Chjode e sessioni di terminale in corsu?";
 "These processes will be stopped:" = "Sti prucessi seranu firmati:";
 "Cancel" = "Annullà";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Un cumandu hè in corsu";
+"Working" = "In travagliu";
+"Waiting for Input" = "In attesa di una entrata";
+"Asleep" = "Addurmintata";
+"Local" = "Lucale";
+"Local (%ld)" = "Lucale (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Salvà una copia…";

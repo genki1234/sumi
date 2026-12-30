@@ -33,6 +33,7 @@ Kjør agenten i den innebygde terminalen, klikk på filene den endrer for å åp
 - Filer lagres automatisk etter en skrivepause på 500 ms og før de lukkes. Ved eksterne endringer eller lagringsfeil blir redigeringene værende i fanen, med mulighet til å lagre en kopi.
 - Lukking av en terminal med kommandoer som kjører, krever bekreftelse. Dette gjelder også bakgrunnsjobber og avslutning av programmet. Å skjule panelet lar øktene fortsette.
 - Søk i utdata med ⌘F; nye faner overtar den gjeldende arbeidsmappen.
+- Hver terminalfane viser om KI-agenten arbeider eller venter på deg, og hvor mye minne den bruker. Sett inaktive agenter i dvale for å frigjøre minnet; når du velger fanen, åpnes den samme samtalen igjen. Terminalfanene kommer tilbake når du åpner et prosjekt på nytt.
 - Shift+Enter gjør det mulig å skrive ledetekster over flere linjer. Du kan lime inn tekst med flere linjer, filer og bilder; bilder beholdes som midlertidige PNG-filer og settes inn som baner i anførselstegn.
 - Forhåndsvisning av Markdown og HTML vises ved siden av teksten og oppdateres mens du skriver (⇧⌘V eller knappene øverst til høyre i fanen).
   Markdown gjengis med cmark-gfm, som også brukes av GitHub, med støtte for tabeller, oppgavelister, gjennomstreking og automatiske lenker.

@@ -33,6 +33,7 @@ Kouri ajan ou nan tèminal entegre a, klike sou fichye li manyen yo pou ouvri yo
 - Fichye yo anrejistre otomatikman apre yon poz 500 ms nan sezisman epi anvan yo fèmen. Si gen chanjman deyò oswa anrejistreman an echwe, modifikasyon ou yo rete nan onglet la, avèk yon opsyon pou anrejistre yon kopi.
 - Lè w ap fèmen yon tèminal ki gen kòmand k ap mache, li mande konfimasyon; sa gen ladan travay an aryè-plan ak lè w ap kite aplikasyon an. Kache panèl la pa sispann sesyon yo.
 - Chèche nan sòti a ak ⌘F; nouvo onglet yo eritye repètwa travay aktyèl la.
+- Chak onglè tèminal montre si ajan IA li a ap travay oswa ap tann ou, ak konbyen memwa li itilize. Mete ajan ki pa aktif yo an dòmi pou libere memwa sa a; lè ou chwazi onglè a, menm konvèsasyon an louvri ankò. Onglè tèminal yo tounen lè ou relouvri yon pwojè.
 - Shift+Enter kenbe antre enstriksyon sou plizyè liy. Kole sipòte tèks sou plizyè liy, fichye ak imaj; imaj yo rete kòm PNG tanporè epi yo antre kòm chemen ant gimè.
 - Apèsi Markdown ak HTML bò kote tèks la mete ajou pandan w ap ekri (⇧⌘V oswa bouton anwo adwat onglet la). Markdown sèvi ak cmark-gfm, motè rann GitHub sèvi avè l la: tablo, lis travay, tèks bare ak lyen otomatik.
 - Chèche tout kote: peze Shift de fwa pou jwenn nenpòt fichye nan pwojè a ak yon rechèch non ki aksepte matche apwoksimatif. Onglet Aksyon li (⇧⌘A) lanse nenpòt kòmand meni pa non l, epi onglet Tèks li (⇧⌘F) chèche nan tèks tout fichye pwojè a.

@@ -38,6 +38,11 @@ let package = Package(
             ],
             path: "Sources/Sumi",
             resources: [.copy("Highlight/Resources")]
+        ),
+        .testTarget(
+            name: "SumiTests",
+            dependencies: ["Sumi"],
+            path: "Tests/SumiTests"
         )
     ]
 )

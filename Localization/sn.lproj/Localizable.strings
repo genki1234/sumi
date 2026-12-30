@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Chinjanisa terminal neprojekiti";
 "Maximize Terminal" = "Kurisa terminal";
+"Sleep Idle AI Tabs" = "Rarisa matabhu eAI asiri kushanda";
 "Soft-Wrap" = "Putira mitsetse paupamhi";
 "Toggle Preview" = "Chinja kuratidza kufanoona";
 "Increase Font Size" = "Kurisa mavara";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Viga terminal";
 "Close" = "Vhara";
-"Local" = "Pakombiyuta ino";
-"Local (%ld)" = "Pakombiyuta ino (%ld)";
+"Sleep Tab" = "Rarisa tabhu";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Kuvhara masesheni eterminal ari kushanda?";
 "These processes will be stopped:" = "Maitiro aya achamiswa:";
 "Cancel" = "Kanzura";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Murairo uri kushanda";
+"Working" = "Iri kushanda";
+"Waiting for Input" = "Yakamirira kuiswa";
+"Asleep" = "Yakarara";
+"Local" = "Pakombiyuta ino";
+"Local (%ld)" = "Pakombiyuta ino (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Sevha kopi…";

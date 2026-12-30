@@ -4,9 +4,11 @@ import AppKit
 /// It sits at the bottom by default and can be swapped with the Project view to the left side.
 final class ConsoleViewController: NSViewController {
     let directory: URL
-    private var sessions: [TerminalSession] = []
+    private var tabs: [TerminalTab] = []
     private var selectedIndex = -1
-    private var sessionCounter = 0
+    private var tabCounter = 0
+    private var monitor: Task<Void, Never>?
+    private var savedConversations: [String?] = []
     private let tabStrip = NSStackView()
     private let container = NSView()
     private let titleLabel = NSTextField(labelWithString: "")
@@ -16,7 +18,7 @@ final class ConsoleViewController: NSViewController {
     private let searchBar = NSStackView()
     private var searchButtons: [NSButton] = []
     private var headerButtons: [NSButton] = []
-    /// The last session ended (e.g. `exit`); the window hides the console.
+    /// No tab is running any more: the last one was closed, ended (e.g. `exit`) or put to sleep. The window hides the console.
     var onAllSessionsClosed: (() -> Void)?
     var onSwap: (() -> Void)?
     var onToggleMaximize: (() -> Void)?
@@ -105,11 +107,8 @@ final class ConsoleViewController: NSViewController {
         return button
     }
 
-    var hasSessions: Bool { !sessions.isEmpty }
-
-    var currentSession: TerminalSession? {
-        sessions.indices.contains(selectedIndex) ? sessions[selectedIndex] : nil
-    }
+    private var currentTab: TerminalTab? { tabs.indices.contains(selectedIndex) ? tabs[selectedIndex] : nil }
+    var currentSession: TerminalSession? { currentTab?.session }
 
     /// True when keyboard focus is inside the console (⌘W / tab switching then act on terminal tabs).
     var isFocused: Bool {
@@ -117,32 +116,52 @@ final class ConsoleViewController: NSViewController {
         return responder.isDescendant(of: view)
     }
 
+    /// Called when the console becomes visible: wakes the selected tab, or opens a first one.
     func ensureSession() {
-        if sessions.isEmpty { newSession(in: directory) }
+        if tabs.isEmpty { newSession(in: directory) } else if currentSession == nil { select(selectedIndex) }
     }
 
-    func newSession(in directory: URL) {
-        _ = view
-        sessionCounter += 1
-        let title = sessionCounter == 1 ? L("Local") : L("Local (%ld)", sessionCounter)
-        guard let session = TerminalSession(title: title, directory: directory) else { return }
-        session.number = sessionCounter
+    func newSession(in directory: URL) { addTab(.init(directory: directory)); select(tabs.count - 1) }
+
+    private func addTab(_ saved: TerminalTab.Saved) {
+        tabCounter += 1
+        let tab = TerminalTab(number: tabCounter, saved: saved)
+        tab.onTitleChange = { [weak self] in self?.updateTabs() }
+        tabs.append(tab)
+    }
+
+    /// Tabs of the last time this project was open. They stay asleep until they are selected.
+    func restore(_ saved: SavedTabs) {
+        saved.tabs.forEach(addTab)
+        selectedIndex = min(max(saved.selected, 0), tabs.count - 1)
+    }
+
+    struct SavedTabs: Codable {
+        var tabs: [TerminalTab.Saved] = []
+        var selected = 0
+    }
+
+    func save() -> SavedTabs { SavedTabs(tabs: tabs.map { $0.save() }, selected: max(selectedIndex, 0)) }
+
+    private func wake(_ tab: TerminalTab) -> TerminalSession? {
+        if let session = tab.session { return session }
+        guard let session = tab.wake(fallback: directory) else { return nil }
         session.terminal.onFindAction = { [weak self] action in self?.performFindAction(action) }
-        session.onTitleChange = { [weak self] in self?.rebuildTabs() }
         session.onOpenLink = { [weak self] url in self?.onOpenLink?(url) }
-        session.onExit = { [weak self, weak session] in
-            guard let self, let session else { return }
-            self.close(session)
+        session.onExit = { [weak self, weak tab] in
+            guard let self, let tab else { return }
+            self.close(tab)
         }
-        sessions.append(session)
-        select(sessions.count - 1)
+        startMonitor()
+        return session
     }
 
     func select(_ index: Int) {
-        guard sessions.indices.contains(index) else { return }
+        guard tabs.indices.contains(index) else { return }
+        _ = view
         currentSession?.view.removeFromSuperview()
         selectedIndex = index
-        let terminal = sessions[index].view
+        guard let terminal = wake(tabs[index])?.view else { return updateTabs() }
         terminal.translatesAutoresizingMaskIntoConstraints = false
         container.addSubview(terminal)
         NSLayoutConstraint.activate([
@@ -151,19 +170,19 @@ final class ConsoleViewController: NSViewController {
             terminal.leadingAnchor.constraint(equalTo: container.leadingAnchor),
             terminal.trailingAnchor.constraint(equalTo: container.trailingAnchor),
         ])
-        rebuildTabs()
+        updateTabs()
         if !searchBar.isHidden { searchChanged() }
         focus()
     }
 
     func selectNext() {
-        guard !sessions.isEmpty else { return }
-        select((selectedIndex + 1) % sessions.count)
+        guard !tabs.isEmpty else { return }
+        select((selectedIndex + 1) % tabs.count)
     }
 
     func selectPrevious() {
-        guard !sessions.isEmpty else { return }
-        select((selectedIndex - 1 + sessions.count) % sessions.count)
+        guard !tabs.isEmpty else { return }
+        select((selectedIndex - 1 + tabs.count) % tabs.count)
     }
 
     func focus() {
@@ -171,39 +190,116 @@ final class ConsoleViewController: NSViewController {
         view.window?.makeFirstResponder(terminal)
     }
 
-    var runningJobs: [String] { sessions.flatMap(\.runningJobs) }
+    var runningJobs: [String] { tabs.flatMap(\.runningJobs) }
     var hasPendingCloseConfirmation: Bool { closeConfirmationPending }
 
     func closeCurrentSession() {
-        guard let session = currentSession else { return }
-        requestClose(session)
+        if let tab = currentTab { requestClose(tab) }
     }
 
-    private func requestClose(_ session: TerminalSession) {
-        guard !session.isClosing, !closeConfirmationPending else { return }
-        guard let alert = TerminalCloseConfirmation.alert(jobs: session.runningJobs), let window = view.window else {
-            close(session)
-            return
-        }
+    private func requestClose(_ tab: TerminalTab) { confirm(stopping: tab.runningJobs) { [weak self] in self?.close(tab) } }
+
+    /// Asks first when the programs in `jobs` are going to be stopped.
+    private func confirm(stopping jobs: [String], then action: @escaping () -> Void) {
+        guard !closeConfirmationPending else { return }
+        guard let alert = TerminalCloseConfirmation.alert(jobs: jobs), let window = view.window else { return action() }
         closeConfirmationPending = true
-        alert.beginSheetModal(for: window) { [weak self, weak session] response in
-            guard let self else { return }
-            self.closeConfirmationPending = false
-            if response == .alertSecondButtonReturn, let session { self.close(session) }
+        alert.beginSheetModal(for: window) { [weak self] response in
+            self?.closeConfirmationPending = false
+            if response == .alertSecondButtonReturn { action() }
         }
     }
 
-    private func close(_ session: TerminalSession) {
-        guard !session.isClosing else { return }
-        closingTasks.append(session.terminate())
-        remove(session)
+    private func close(_ tab: TerminalTab) {
+        guard let index = tabs.firstIndex(where: { $0 === tab }) else { return }
+        if let session = tab.session {
+            closingTasks.append(session.terminate())
+            session.view.removeFromSuperview()
+        }
+        tabs.remove(at: index)
+        if index == selectedIndex {
+            selectNearestAwake(to: index)
+        } else {
+            if index < selectedIndex { selectedIndex -= 1 }
+            updateTabs()
+        }
     }
 
-    func terminateAll() { closingTasks.append(contentsOf: sessions.map { $0.terminate() }) }
+    /// The selected tab has been closed or put to sleep. Another one is not woken just to be shown.
+    private func selectNearestAwake(to index: Int) {
+        let awake = tabs.indices.filter { tabs[$0].session != nil }
+        if let nearest = awake.min(by: { abs($0 - index) < abs($1 - index) }) {
+            selectedIndex = -1
+            select(nearest)
+        } else {
+            selectedIndex = min(index, tabs.count - 1)
+            updateTabs()
+            onAllSessionsClosed?()
+        }
+    }
+
+    func terminateAll() { closingTasks.append(contentsOf: tabs.compactMap { $0.session?.terminate() }) }
 
     func terminateAllAndWait() async {
-        let tasks = closingTasks + sessions.map { $0.terminate() }
+        let tasks = closingTasks + tabs.compactMap { $0.session?.terminate() }
         for task in tasks { await task.value }
+    }
+
+    // MARK: Sleep
+
+    /// An agent that has finished, and whose conversation opens again later, is stopped without asking.
+    private func requestSleep(_ tab: TerminalTab) {
+        tab.session?.updateNow()
+        confirm(stopping: tab.session?.canSleepSafely == true ? [] : tab.runningJobs) { [weak self] in self?.sleep([tab]) }
+    }
+
+    private var idleAgentTabs: [TerminalTab] {
+        tabs.enumerated().filter { $0.offset != selectedIndex && $0.element.session?.canSleepSafely == true }.map(\.element)
+    }
+    var hasIdleAgents: Bool { !idleAgentTabs.isEmpty }
+
+    /// Every tab but the selected one in which an agent has nothing left to do.
+    @objc func sleepIdleAgents() {
+        tabs.forEach { $0.session?.updateNow() }
+        sleep(idleAgentTabs)
+    }
+
+    private func sleep(_ sleeping: [TerminalTab]) {
+        for tab in sleeping {
+            tab.session?.view.removeFromSuperview()
+            if let task = tab.sleep() { closingTasks.append(task) }
+        }
+        if currentTab?.session == nil { selectNearestAwake(to: selectedIndex) } else { updateTabs() }
+    }
+
+    /// Keeps the state and memory shown on the tabs up to date while they can be seen.
+    private func startMonitor() {
+        guard monitor == nil else { return }
+        monitor = Task { [weak self] in
+            while await self?.refresh() == true { try? await Task.sleep(for: .seconds(3)) }
+        }
+    }
+
+    private func refresh() async -> Bool {
+        // Saved as they change, so that a crash does not lose them. Closing the project saves everything.
+        let conversations = tabs.map { $0.session?.agent?.conversation }
+        if conversations != savedConversations {
+            savedConversations = conversations
+            Preferences.saveTerminals(for: directory, save())
+        }
+        let running = tabs.compactMap(\.session)
+        guard !running.isEmpty else {
+            monitor = nil
+            return false
+        }
+        guard !view.isHiddenOrHasHiddenAncestor, view.window?.occlusionState.contains(.visible) == true else { return true }
+        let requests = running.map(\.snapshotRequest)
+        let snapshots = await Task.detached(priority: .utility) { requests.map { $0.flatMap(TerminalSnapshot.take) } }.value
+        for (session, snapshot) in zip(running, snapshots) {
+            if let snapshot, !session.isClosing { session.update(snapshot) }
+        }
+        updateTabs()
+        return true
     }
 
     func performFindAction(_ action: NSTextFinder.Action) {
@@ -252,38 +348,21 @@ final class ConsoleViewController: NSViewController {
             button.toolTip = tip
             button.setAccessibilityLabel(tip)
         }
-        sessions.forEach { $0.applyLocalization() }
-        rebuildTabs()
+        tabs.forEach { $0.session?.applyLocalization() }
+        updateTabs()
     }
 
-    private func remove(_ session: TerminalSession) {
-        guard let index = sessions.firstIndex(where: { $0 === session }) else { return }
-        let wasSelected = index == selectedIndex
-        session.view.removeFromSuperview()
-        sessions.remove(at: index)
-        if sessions.isEmpty {
-            selectedIndex = -1
-            rebuildTabs()
-            onAllSessionsClosed?()
-        } else if wasSelected {
-            selectedIndex = -1
-            select(min(index, sessions.count - 1))
-        } else {
-            if index < selectedIndex { selectedIndex -= 1 }
-            rebuildTabs()
-        }
-    }
-
-    private func rebuildTabs() {
-        tabStrip.arrangedSubviews.forEach { $0.removeFromSuperview() }
-        for (index, session) in sessions.enumerated() {
-            let tab = ConsoleTabButton(title: session.title, selected: index == selectedIndex)
-            tab.onSelect = { [weak self] in self?.select(index) }
-            tab.onClose = { [weak self, weak session] in
-                guard let self, let session else { return }
-                self.requestClose(session)
-            }
-            tabStrip.addArrangedSubview(tab)
+    /// Tab buttons are reused, so that an update does not interrupt a click on one of them.
+    private func updateTabs() {
+        for extra in tabStrip.arrangedSubviews.dropFirst(tabs.count) { extra.removeFromSuperview() }
+        while tabStrip.arrangedSubviews.count < tabs.count { tabStrip.addArrangedSubview(ConsoleTabButton()) }
+        for (index, tab) in tabs.enumerated() {
+            guard let button = tabStrip.arrangedSubviews[index] as? ConsoleTabButton else { continue }
+            button.show(tab, selected: index == selectedIndex)
+            button.onSelect = { [weak self] in self?.select(index) }
+            button.onClose = { [weak self, weak tab] in tab.map { self?.requestClose($0) } }
+            button.onSleep = { [weak self, weak tab] in tab.map { self?.requestSleep($0) } }
+            button.onSleepIdle = { [weak self] in self?.sleepIdleAgents() }
         }
     }
 
@@ -306,23 +385,28 @@ private final class AppearanceObservingView: NSView {
 private final class ConsoleTabButton: NSView {
     var onSelect: (() -> Void)?
     var onClose: (() -> Void)?
-    private let isSelected: Bool
+    var onSleep: (() -> Void)?
+    var onSleepIdle: (() -> Void)?
+    private var isSelected = false
+    private var isAsleep = false
+    private let icon = NSImageView()
+    private let label = NSTextField(labelWithString: "")
+    private let memory = NSTextField(labelWithString: "")
+    private let close = NSButton()
 
-    init(title: String, selected: Bool) {
-        isSelected = selected
+    init() {
         super.init(frame: .zero)
-        let label = NSTextField(labelWithString: title)
+        icon.symbolConfiguration = .init(pointSize: 9, weight: .regular)
         label.font = .systemFont(ofSize: 12)
-        label.textColor = selected ? .labelColor : .secondaryLabelColor
         label.lineBreakMode = .byTruncatingMiddle
         label.widthAnchor.constraint(lessThanOrEqualToConstant: 200).isActive = true
-        let close = NSButton(image: NSImage(systemSymbolName: "xmark", accessibilityDescription: L("Close Tab"))?
-            .withSymbolConfiguration(.init(pointSize: 8, weight: .semibold)) ?? NSImage(), target: nil, action: nil)
+        memory.font = .monospacedDigitSystemFont(ofSize: 10, weight: .regular)
+        memory.textColor = .tertiaryLabelColor
         close.isBordered = false
         close.contentTintColor = .tertiaryLabelColor
         close.target = self
         close.action = #selector(closeClicked)
-        let row = NSStackView(views: [label, close])
+        let row = NSStackView(views: [icon, label, memory, close])
         row.spacing = 4
         row.edgeInsets = NSEdgeInsets(top: 3, left: 8, bottom: 3, right: 6)
         row.translatesAutoresizingMaskIntoConstraints = false
@@ -341,6 +425,44 @@ private final class ConsoleTabButton: NSView {
         fatalError("init(coder:) is not supported")
     }
 
+    func show(_ tab: TerminalTab, selected: Bool) {
+        if isSelected != selected { needsDisplay = true }
+        isSelected = selected
+        let activity = tab.activity
+        isAsleep = activity == .asleep
+        label.stringValue = tab.title
+        label.textColor = selected ? .labelColor : isAsleep ? .tertiaryLabelColor : .secondaryLabelColor
+        icon.isHidden = activity.symbol == nil
+        if let symbol = activity.symbol {
+            icon.image = NSImage(systemSymbolName: symbol.name, accessibilityDescription: activity.label)
+            icon.contentTintColor = symbol.color
+        }
+        let bytes = activity == .shell ? 0 : tab.session?.memory ?? 0
+        memory.isHidden = bytes == 0
+        memory.stringValue = Self.format(bytes)
+        toolTip = [tab.title, activity.label].compactMap { $0 }.joined(separator: "\n")
+        close.image = NSImage(systemSymbolName: "xmark", accessibilityDescription: L("Close Tab"))?
+            .withSymbolConfiguration(.init(pointSize: 8, weight: .semibold))
+    }
+
+    /// Whole megabytes below a gigabyte, so that the tabs do not keep changing their width.
+    private static func format(_ bytes: UInt64) -> String {
+        let megabyte: UInt64 = 1 << 20
+        let rounded = bytes < 1 << 30 ? max(1, bytes / megabyte) * megabyte : bytes
+        return ByteCountFormatter.string(fromByteCount: Int64(rounded), countStyle: .memory)
+    }
+
+    override func menu(for event: NSEvent) -> NSMenu? {
+        let menu = NSMenu()
+        menu.userInterfaceLayoutDirection = AppLocalization.isRightToLeft ? .rightToLeft : .leftToRight
+        if !isAsleep { menu.addItem(withTitle: L("Sleep Tab"), action: #selector(sleepClicked), keyEquivalent: "") }
+        menu.addItem(withTitle: L("Sleep Idle AI Tabs"), action: #selector(sleepIdleClicked), keyEquivalent: "")
+        menu.addItem(.separator())
+        menu.addItem(withTitle: L("Close Tab"), action: #selector(closeClicked), keyEquivalent: "")
+        menu.items.forEach { $0.target = self }
+        return menu
+    }
+
     override func updateLayer() {
         layer?.backgroundColor = isSelected ? Theme.tabHover.cgColor : NSColor.clear.cgColor
     }
@@ -349,6 +471,8 @@ private final class ConsoleTabButton: NSView {
 
     override func mouseDown(with event: NSEvent) { onSelect?() }
     @objc private func closeClicked() { onClose?() }
+    @objc private func sleepClicked() { onSleep?() }
+    @objc private func sleepIdleClicked() { onSleepIdle?() }
 }
 
 extension ConsoleViewController: NSSearchFieldDelegate {

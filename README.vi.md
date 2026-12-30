@@ -33,6 +33,7 @@ Chạy tác nhân trong terminal tích hợp, bấm vào các tệp mà tác nh�
 - Tệp được lưu tự động sau khi ngừng gõ 500 ms và trước khi đóng. Khi có thay đổi từ bên ngoài hoặc lỗi lưu, các chỉnh sửa vẫn nằm trong thẻ và bạn có thể lưu một bản sao.
 - Khi đóng terminal đang chạy lệnh, ứng dụng yêu cầu xác nhận, kể cả với tác vụ chạy nền và khi thoát ứng dụng. Ẩn bảng vẫn giữ các phiên tiếp tục chạy.
 - Tìm trong đầu ra bằng ⌘F; thẻ mới kế thừa thư mục làm việc hiện tại.
+- Mỗi thẻ terminal cho biết tác nhân AI của nó đang làm việc hay đang chờ bạn, và dùng bao nhiêu bộ nhớ. Cho các tác nhân đang rảnh ngủ để giải phóng bộ nhớ đó; khi chọn thẻ, cuộc trò chuyện cũ sẽ mở lại. Các thẻ terminal trở lại khi bạn mở lại dự án.
 - Shift+Enter cho phép nhập nhiều dòng trong lời nhắc. Có thể dán văn bản nhiều dòng, tệp và hình ảnh; hình ảnh được giữ dưới dạng PNG tạm thời, rồi chèn đường dẫn trong dấu ngoặc kép.
 - Bản xem trước Markdown và HTML hiện cạnh văn bản và cập nhật khi bạn gõ (⇧⌘V hoặc các nút ở góc trên bên phải của thẻ).
   Markdown được kết xuất bằng cmark-gfm, bộ kết xuất GitHub sử dụng, hỗ trợ bảng, danh sách công việc, chữ gạch ngang và liên kết tự động.

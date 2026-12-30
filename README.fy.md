@@ -33,6 +33,7 @@ Lit dyn agent yn de ynboude terminal rinne, iepenje de bestannen dêr't er oan w
 - Bestannen wurde automatysk bewarre nei in typpauze fan 500 ms en foar it sluten. By eksterne feroarings of opslachflaters bliuwe dyn bewurkingen yn de ljepper stean, mei de mooglikheid in kopy te bewarjen.
 - It sluten fan in terminal mei rinnende opdrachten freget befêstiging, ek foar eftergrûntaken en it ôfsluten fan de app. It ferbergjen fan it paniel lit sesjes trochrinne.
 - Sykje yn de útfier mei ⌘F; nije ljeppers nimme de aktive wurkmap oer.
+- Elke terminalljepper lit sjen oft de AI-agint wurket of op jo wachtet, en hoefolle ûnthâld er brûkt. Lit net-aktive aginten sliepe om dat ûnthâld frij te meitsjen; as jo de ljepper selektearje, giet itselde petear wer iepen. Terminalljeppers komme werom as jo in projekt opnij iepenje.
 - Shift+Enter makket ynfier fan opdrachten oer mear rigels mooglik. Plakke stipet tekst oer mear rigels, bestannen en ôfbyldingen; ôfbyldingen wurde as tydlike PNG's bewarre en as paden tusken oanhellingstekens ynfoege.
 - Foarbylden fan Markdown en HTML njonken de tekst wurde bywurke wylstst typst (⇧⌘V of de knoppen rjochtsboppe yn de ljepper).
   Markdown wurdt werjûn mei cmark-gfm, dat GitHub ek brûkt: tabellen, taaklisten, trochhelle tekst en automatyske keppelings.

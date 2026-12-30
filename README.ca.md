@@ -33,6 +33,7 @@ Executeu l'agent al terminal integrat, obriu amb un clic els fitxers amb què tr
 - Els fitxers es desen automàticament després d'una pausa d'escriptura de 500 ms i abans de tancar-los. Els canvis externs i els errors en desar mantenen les modificacions a la pestanya, amb l'opció de desar-ne una còpia.
 - Tancar un terminal amb ordres en execució demana confirmació, incloent-hi les tasques en segon pla i la sortida de l'aplicació. Amagar el tauler manté les sessions en execució.
 - Cerqueu a la sortida amb ⌘F; les pestanyes noves hereten el directori de treball actual.
+- Cada pestanya del terminal mostra si el seu agent d’IA està treballant o us està esperant, i quanta memòria fa servir. Adormiu els agents inactius per alliberar aquesta memòria; en seleccionar la pestanya es torna a obrir la mateixa conversa. Les pestanyes del terminal tornen quan reobriu un projecte.
 - Shift+Enter permet introduir indicacions de diverses línies. Es poden enganxar textos de diverses línies, fitxers i imatges; les imatges es desen com a PNG temporals i s'insereixen com a camins entre cometes.
 - Previsualització de Markdown i HTML al costat del text, actualitzada mentre escriviu (⇧⌘V o els botons de la part superior dreta de la pestanya).
   El Markdown es representa amb cmark-gfm, el motor que fa servir GitHub: taules, llistes de tasques, text ratllat i enllaços automàtics.

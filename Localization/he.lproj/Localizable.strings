@@ -61,6 +61,7 @@
 "Terminal" = "מסוף";
 "Swap Terminal and Project" = "החלף את מיקומי המסוף והפרויקט";
 "Maximize Terminal" = "הגדל את המסוף";
+"Sleep Idle AI Tabs" = "הרדמת לשוניות AI לא פעילות";
 "Soft-Wrap" = "גלישת שורות";
 "Toggle Preview" = "הצג/הסתר תצוגה מקדימה";
 "Increase Font Size" = "הגדל גופן";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "הסתר את המסוף";
 "Close" = "סגור";
-"Local" = "מקומי";
-"Local (%ld)" = "מקומי (%ld)";
+"Sleep Tab" = "הרדמת הלשונית";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "לסגור את הפעלות המסוף הפעילות?";
 "These processes will be stopped:" = "התהליכים הבאים ייעצרו:";
 "Cancel" = "ביטול";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "פקודה פועלת";
+"Working" = "בעבודה";
+"Waiting for Input" = "בהמתנה לקלט";
+"Asleep" = "רדומה";
+"Local" = "מקומי";
+"Local (%ld)" = "מקומי (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "שמור עותק…";

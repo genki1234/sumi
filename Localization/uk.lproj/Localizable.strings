@@ -61,6 +61,7 @@
 "Terminal" = "Термінал";
 "Swap Terminal and Project" = "Поміняти місцями термінал і проєкт";
 "Maximize Terminal" = "Розгорнути термінал";
+"Sleep Idle AI Tabs" = "Приспати неактивні вкладки ШІ";
 "Soft-Wrap" = "Перенесення за шириною";
 "Toggle Preview" = "Увімкнути або сховати перегляд";
 "Increase Font Size" = "Збільшити шрифт";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Сховати термінал";
 "Close" = "Закрити";
-"Local" = "Локальний";
-"Local (%ld)" = "Локальний (%ld)";
+"Sleep Tab" = "Приспати вкладку";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Закрити активні сеанси термінала?";
 "These processes will be stopped:" = "Ці процеси буде зупинено:";
 "Cancel" = "Скасувати";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Виконується команда";
+"Working" = "Працює";
+"Waiting for Input" = "Очікує введення";
+"Asleep" = "Спить";
+"Local" = "Локальний";
+"Local (%ld)" = "Локальний (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Зберегти копію…";

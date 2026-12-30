@@ -61,6 +61,7 @@
 "Terminal" = "ტერმინალი";
 "Swap Terminal and Project" = "ტერმინალისა და პროექტის ადგილების გაცვლა";
 "Maximize Terminal" = "ტერმინალის გაშლა";
+"Sleep Idle AI Tabs" = "უმოქმედო AI ჩანართების დაძინება";
 "Soft-Wrap" = "სტრიქონების გადატანა";
 "Toggle Preview" = "წინასწარი ხედის ჩვენება/დამალვა";
 "Increase Font Size" = "შრიფტის გადიდება";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "ტერმინალის დამალვა";
 "Close" = "დახურვა";
-"Local" = "ლოკალური";
-"Local (%ld)" = "ლოკალური (%ld)";
+"Sleep Tab" = "ჩანართის დაძინება";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "დაიხუროს ტერმინალის აქტიური სესიები?";
 "These processes will be stopped:" = "შემდეგი პროცესები შეჩერდება:";
 "Cancel" = "გაუქმება";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "სრულდება ბრძანება";
+"Working" = "მუშაობს";
+"Waiting for Input" = "ელოდება შეყვანას";
+"Asleep" = "სძინავს";
+"Local" = "ლოკალური";
+"Local (%ld)" = "ლოკალური (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "ასლის შენახვა…";

@@ -33,6 +33,7 @@ Rhedwch eich asiant yn y derfynell fewnol, cliciwch y ffeiliau y mae'n gweithio 
 - Caiff ffeiliau eu cadw'n awtomatig ar ôl saib teipio o 500 ms a chyn eu cau. Mae newidiadau allanol a methiannau cadw yn gadael eich golygiadau yn y tab, gydag opsiwn i gadw copi.
 - Mae cau terfynell sydd â gorchmynion yn rhedeg yn gofyn am gadarnhad, gan gynnwys tasgau cefndir a gadael y rhaglen. Mae cuddio'r panel yn gadael y sesiynau'n rhedeg.
 - Chwiliwch yr allbwn gyda ⌘F; mae tabiau newydd yn etifeddu'r cyfeiriadur gwaith presennol.
+- Mae pob tab terfynell yn dangos a yw ei asiant AI yn gweithio neu’n aros amdanoch, a faint o gof y mae’n ei ddefnyddio. Rhowch asiantau segur i gysgu i ryddhau’r cof hwnnw; mae dewis y tab yn agor yr un sgwrs eto. Daw’r tabiau terfynell yn ôl pan fyddwch yn ailagor prosiect.
 - Mae Shift+Enter yn caniatáu mewnbwn anogiad aml-linell. Gellir gludo testun aml-linell, ffeiliau a delweddau; cedwir delweddau fel PNG dros dro a mewnosodir eu llwybrau mewn dyfynodau.
 - Rhagolwg Markdown a HTML wrth ochr y testun, yn diweddaru wrth i chi deipio (⇧⌘V, neu'r botymau ar frig ochr dde'r tab).
   Mae Markdown yn cael ei rendro gyda cmark-gfm, y peiriant y mae GitHub yn ei ddefnyddio: tablau, rhestrau tasgau, testun wedi'i groesi allan a dolenni awtomatig.

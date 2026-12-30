@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Vaheta terminali ja projekti kohad";
 "Maximize Terminal" = "Maksimeeri terminal";
+"Sleep Idle AI Tabs" = "Pane jõude AI-kaardid magama";
 "Soft-Wrap" = "Reamurdmine";
 "Toggle Preview" = "Näita/peida eelvaade";
 "Increase Font Size" = "Suurenda kirja";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Peida terminal";
 "Close" = "Sulge";
-"Local" = "Kohalik";
-"Local (%ld)" = "Kohalik (%ld)";
+"Sleep Tab" = "Pane kaart magama";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Kas sulgeda töötavad terminaliseansid?";
 "These processes will be stopped:" = "Need protsessid peatatakse:";
 "Cancel" = "Tühista";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Käsk töötab";
+"Working" = "Töötab";
+"Waiting for Input" = "Ootab sisendit";
+"Asleep" = "Magab";
+"Local" = "Kohalik";
+"Local (%ld)" = "Kohalik (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Salvesta koopia…";

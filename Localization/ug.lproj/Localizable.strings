@@ -61,6 +61,7 @@
 "Terminal" = "تېرمىنال";
 "Swap Terminal and Project" = "تېرمىنال بىلەن تۈرنىڭ ئورنىنى ئالماشتۇرۇش";
 "Maximize Terminal" = "تېرمىنالنى چوڭايتىش";
+"Sleep Idle AI Tabs" = "بىكار AI بەتكۈچلىرىنى ئۇخلاتقۇزۇش";
 "Soft-Wrap" = "قۇرلارنى كەڭلىككە ماس قاتلاش";
 "Toggle Preview" = "ئالدىن كۆرۈشنى كۆرسىتىش ياكى يوشۇرۇش";
 "Increase Font Size" = "خەتنى چوڭايتىش";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "تېرمىنالنى يوشۇرۇش";
 "Close" = "تاقاش";
-"Local" = "يەرلىك";
-"Local (%ld)" = "يەرلىك (%ld)";
+"Sleep Tab" = "بەتكۈچنى ئۇخلاتقۇزۇش";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "ئىشلەۋاتقان تېرمىنال سۆھبەتلىرى تاقالسۇنمۇ؟";
 "These processes will be stopped:" = "بۇ جەريانلار توختىتىلىدۇ:";
 "Cancel" = "ۋاز كېچىش";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "بۇيرۇق ئىجرا بولۇۋاتىدۇ";
+"Working" = "ئىشلەۋاتىدۇ";
+"Waiting for Input" = "كىرگۈزۈشنى كۈتۈۋاتىدۇ";
+"Asleep" = "ئۇخلاۋاتىدۇ";
+"Local" = "يەرلىك";
+"Local (%ld)" = "يەرلىك (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "كۆپەيتىلمە ساقلاش…";

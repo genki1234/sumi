@@ -61,6 +61,7 @@
 "Terminal" = "Terminal";
 "Swap Terminal and Project" = "Terminal ve Projenin Yerini Değiştir";
 "Maximize Terminal" = "Terminali Büyüt";
+"Sleep Idle AI Tabs" = "Boştaki yapay zekâ sekmelerini uyut";
 "Soft-Wrap" = "Genişliğe Göre Satır Kaydır";
 "Toggle Preview" = "Önizlemeyi Aç/Kapat";
 "Increase Font Size" = "Yazı Boyutunu Artır";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Terminali Gizle";
 "Close" = "Kapat";
-"Local" = "Yerel";
-"Local (%ld)" = "Yerel (%ld)";
+"Sleep Tab" = "Sekmeyi uyut";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Çalışan terminal oturumları kapatılsın mı?";
 "These processes will be stopped:" = "Şu işlemler durdurulacak:";
 "Cancel" = "Vazgeç";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Komut çalışıyor";
+"Working" = "Çalışıyor";
+"Waiting for Input" = "Girdi bekliyor";
+"Asleep" = "Uykuda";
+"Local" = "Yerel";
+"Local (%ld)" = "Yerel (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Kopyasını Kaydet…";

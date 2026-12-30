@@ -61,6 +61,7 @@
 "Terminal" = "Терминал";
 "Swap Terminal and Project" = "Замени места терминала и пројекта";
 "Maximize Terminal" = "Увећај терминал";
+"Sleep Idle AI Tabs" = "Успавај неактивне картице са ВИ";
 "Soft-Wrap" = "Преломи према ширини";
 "Toggle Preview" = "Укључи или искључи преглед";
 "Increase Font Size" = "Повећај фонт";
@@ -83,13 +84,20 @@
 /* Sources/Sumi/Console/ConsoleViewController.swift */
 "Hide Terminal" = "Сакриј терминал";
 "Close" = "Затвори";
-"Local" = "Локално";
-"Local (%ld)" = "Локално (%ld)";
+"Sleep Tab" = "Успавај картицу";
 
 /* Sources/Sumi/Console/TerminalJobs.swift */
 "Close running terminal sessions?" = "Затворити активне сесије терминала?";
 "These processes will be stopped:" = "Ови процеси ће бити заустављени:";
 "Cancel" = "Откажи";
+
+/* Sources/Sumi/Console/TerminalTab.swift */
+"Running a Command" = "Извршава се команда";
+"Working" = "Ради";
+"Waiting for Input" = "Чека унос";
+"Asleep" = "Успавана";
+"Local" = "Локално";
+"Local (%ld)" = "Локално (%ld)";
 
 /* Sources/Sumi/Editor/EditorAreaViewController.swift */
 "Save a Copy…" = "Сачувај копију…";
